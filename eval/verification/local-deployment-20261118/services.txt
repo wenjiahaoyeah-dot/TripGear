@@ -1,0 +1,4 @@
+chat: 监听中 (11434)
+embeddings: 监听中 (11435)
+backend: 监听中 (8000)
+frontend: 监听中 (5173)

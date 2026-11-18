@@ -1,0 +1,109 @@
+{
+  "scope": "fixed normalized preference fixtures, real local embeddings, reopened SQLite",
+  "model": "qwen3-embedding-0.6b",
+  "preferences_reopened": 8,
+  "queries": 12,
+  "top1_hits": 12,
+  "negative_constraints_retained": 12,
+  "median_recall_ms": 35.34,
+  "cross_buyer_isolated": true,
+  "deleted_fact_not_recalled_with_stale_list": true,
+  "cases": [
+    {
+      "query": "想买一个适合雨天上班的双肩包",
+      "expected": "喜欢卷口防水通勤背包",
+      "top1": "喜欢卷口防水通勤背包",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 53.7
+    },
+    {
+      "query": "找个能淋小雨的上下班书包",
+      "expected": "喜欢卷口防水通勤背包",
+      "top1": "喜欢卷口防水通勤背包",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 42.65
+    },
+    {
+      "query": "徒步露营想带轻便的煮锅",
+      "expected": "喜欢轻量钛合金露营锅",
+      "top1": "喜欢轻量钛合金露营锅",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 40.24
+    },
+    {
+      "query": "户外做饭用的超轻炉上锅",
+      "expected": "喜欢轻量钛合金露营锅",
+      "top1": "喜欢轻量钛合金露营锅",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 37.59
+    },
+    {
+      "query": "办公室想买打字声很小的键盘",
+      "expected": "喜欢静音机械键盘",
+      "top1": "喜欢静音机械键盘",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 32.34
+    },
+    {
+      "query": "推荐不吵人的机械轴打字设备",
+      "expected": "喜欢静音机械键盘",
+      "top1": "喜欢静音机械键盘",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 33.1
+    },
+    {
+      "query": "想在家做花香果味的滤杯咖啡",
+      "expected": "喜欢浅烘焙手冲咖啡豆",
+      "top1": "喜欢浅烘焙手冲咖啡豆",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 48.39
+    },
+    {
+      "query": "找适合手冲的轻度烘焙豆子",
+      "expected": "喜欢浅烘焙手冲咖啡豆",
+      "top1": "喜欢浅烘焙手冲咖啡豆",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 47.99
+    },
+    {
+      "query": "夏天想买透气的蓝色上衣",
+      "expected": "喜欢蓝色亚麻衬衫",
+      "top1": "喜欢蓝色亚麻衬衫",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 31.71
+    },
+    {
+      "query": "找一款蓝色天然纤维的有领上衣",
+      "expected": "喜欢蓝色亚麻衬衫",
+      "top1": "喜欢蓝色亚麻衬衫",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 32.59
+    },
+    {
+      "query": "洗手后皮肤干想买无香味护手乳",
+      "expected": "喜欢无香保湿护手霜",
+      "top1": "喜欢无香保湿护手霜",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 31.57
+    },
+    {
+      "query": "推荐没有香精气味的滋润手霜",
+      "expected": "喜欢无香保湿护手霜",
+      "top1": "喜欢无香保湿护手霜",
+      "hit": true,
+      "negative_constraints_retained": true,
+      "elapsed_ms": 25.67
+    }
+  ]
+}

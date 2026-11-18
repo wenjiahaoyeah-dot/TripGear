@@ -1,0 +1,304 @@
+{
+  "k": 3,
+  "cases": 15,
+  "recall_denominator": 12,
+  "pure_vector_recall": 0.8333333333333334,
+  "application_recall": 0.9166666666666666,
+  "policy_rejections": 0,
+  "policy_cases": 1,
+  "rows": [
+    {
+      "case_id": "kb-015",
+      "expected_unanswerable": false,
+      "query": "选购旅行装备 参数判断时，应该优先核对哪些可验证字段？",
+      "relevant": [
+        "eval-travel-gear-参数判断.md"
+      ],
+      "retrieved": [
+        "eval-travel-gear-参数判断.md",
+        "eval-travel-gear-价格与预算.md",
+        "eval-travel-gear-避坑与合规.md"
+      ],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [
+        "eval-travel-gear-参数判断.md",
+        "eval-travel-gear-价格与预算.md",
+        "eval-travel-gear-避坑与合规.md"
+      ],
+      "baseline_recall": 1.0,
+      "application_recall": 1.0
+    },
+    {
+      "case_id": "kb-016",
+      "expected_unanswerable": false,
+      "query": "选购旅行装备 价格与预算时，应该优先核对哪些可验证字段？",
+      "relevant": [
+        "eval-travel-gear-价格与预算.md"
+      ],
+      "retrieved": [
+        "eval-travel-gear-价格与预算.md",
+        "eval-travel-gear-避坑与合规.md",
+        "eval-travel-gear-参数判断.md"
+      ],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [
+        "eval-travel-gear-价格与预算.md",
+        "eval-travel-gear-避坑与合规.md",
+        "eval-travel-gear-参数判断.md"
+      ],
+      "baseline_recall": 1.0,
+      "application_recall": 1.0
+    },
+    {
+      "case_id": "kb-017",
+      "expected_unanswerable": false,
+      "query": "选购家居生活 避坑与合规时，应该优先核对哪些可验证字段？",
+      "relevant": [
+        "eval-home-living-避坑与合规.md"
+      ],
+      "retrieved": [
+        "eval-home-living-避坑与合规.md",
+        "eval-kitchen-dining-避坑与合规.md",
+        "eval-office-study-避坑与合规.md"
+      ],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [
+        "eval-home-living-避坑与合规.md",
+        "eval-kitchen-dining-避坑与合规.md",
+        "eval-office-study-避坑与合规.md"
+      ],
+      "baseline_recall": 1.0,
+      "application_recall": 1.0
+    },
+    {
+      "case_id": "kb-018",
+      "expected_unanswerable": false,
+      "query": "选购户外运动 概览时，应该优先核对哪些可验证字段？",
+      "relevant": [
+        "eval-outdoor-sports-概览.md"
+      ],
+      "retrieved": [
+        "eval-outdoor-sports-概览.md",
+        "eval-outdoor-sports-避坑与合规.md",
+        "eval-outdoor-sports-参数判断.md"
+      ],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [
+        "eval-outdoor-sports-概览.md",
+        "eval-outdoor-sports-避坑与合规.md",
+        "eval-outdoor-sports-参数判断.md"
+      ],
+      "baseline_recall": 1.0,
+      "application_recall": 1.0
+    },
+    {
+      "case_id": "kb-019",
+      "expected_unanswerable": false,
+      "query": "选购户外运动 参数判断时，应该优先核对哪些可验证字段？",
+      "relevant": [
+        "eval-outdoor-sports-参数判断.md"
+      ],
+      "retrieved": [
+        "eval-outdoor-sports-参数判断.md",
+        "eval-outdoor-sports-价格与预算.md",
+        "eval-outdoor-sports-避坑与合规.md"
+      ],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [
+        "eval-outdoor-sports-参数判断.md",
+        "eval-outdoor-sports-价格与预算.md",
+        "eval-outdoor-sports-避坑与合规.md"
+      ],
+      "baseline_recall": 1.0,
+      "application_recall": 1.0
+    },
+    {
+      "case_id": "kb-020",
+      "expected_unanswerable": false,
+      "query": "选购户外运动 避坑与合规时，应该优先核对哪些可验证字段？",
+      "relevant": [
+        "eval-outdoor-sports-避坑与合规.md"
+      ],
+      "retrieved": [
+        "eval-outdoor-sports-避坑与合规.md",
+        "eval-outdoor-sports-概览.md",
+        "eval-outdoor-sports-价格与预算.md"
+      ],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [
+        "eval-outdoor-sports-避坑与合规.md",
+        "eval-outdoor-sports-概览.md",
+        "eval-outdoor-sports-价格与预算.md"
+      ],
+      "baseline_recall": 1.0,
+      "application_recall": 1.0
+    },
+    {
+      "case_id": "kb-031",
+      "expected_unanswerable": false,
+      "query": "同时比较旅行装备 参数判断和户外运动 避坑与合规时，哪些证据不能只凭标题判断？",
+      "relevant": [
+        "eval-travel-gear-参数判断.md",
+        "eval-outdoor-sports-避坑与合规.md"
+      ],
+      "retrieved": [
+        "eval-travel-gear-参数判断.md",
+        "eval-outdoor-sports-避坑与合规.md",
+        "eval-travel-gear-避坑与合规.md"
+      ],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [
+        "eval-travel-gear-参数判断.md",
+        "eval-travel-gear-避坑与合规.md",
+        "eval-travel-gear-价格与预算.md"
+      ],
+      "baseline_recall": 0.5,
+      "application_recall": 1.0
+    },
+    {
+      "case_id": "kb-032",
+      "expected_unanswerable": false,
+      "query": "同时比较旅行装备 价格与预算和美妆个护 概览时，哪些证据不能只凭标题判断？",
+      "relevant": [
+        "eval-travel-gear-价格与预算.md",
+        "eval-beauty-care-概览.md"
+      ],
+      "retrieved": [
+        "eval-travel-gear-价格与预算.md",
+        "eval-beauty-care-概览.md",
+        "eval-travel-gear-概览.md"
+      ],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [
+        "eval-travel-gear-价格与预算.md",
+        "eval-travel-gear-概览.md",
+        "eval-beauty-care-价格与预算.md"
+      ],
+      "baseline_recall": 0.5,
+      "application_recall": 1.0
+    },
+    {
+      "case_id": "kb-033",
+      "expected_unanswerable": false,
+      "query": "同时比较家居生活 避坑与合规和美妆个护 参数判断时，哪些证据不能只凭标题判断？",
+      "relevant": [
+        "eval-home-living-避坑与合规.md",
+        "eval-beauty-care-参数判断.md"
+      ],
+      "retrieved": [
+        "eval-home-living-避坑与合规.md",
+        "eval-beauty-care-参数判断.md",
+        "eval-beauty-care-避坑与合规.md"
+      ],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [
+        "eval-home-living-避坑与合规.md",
+        "eval-beauty-care-参数判断.md",
+        "eval-beauty-care-避坑与合规.md"
+      ],
+      "baseline_recall": 1.0,
+      "application_recall": 1.0
+    },
+    {
+      "case_id": "kb-034",
+      "expected_unanswerable": false,
+      "query": "同时比较户外运动 概览和美妆个护 避坑与合规时，哪些证据不能只凭标题判断？",
+      "relevant": [
+        "eval-outdoor-sports-概览.md",
+        "eval-beauty-care-避坑与合规.md"
+      ],
+      "retrieved": [
+        "eval-outdoor-sports-概览.md",
+        "eval-beauty-care-避坑与合规.md",
+        "eval-outdoor-sports-避坑与合规.md"
+      ],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [
+        "eval-outdoor-sports-避坑与合规.md",
+        "eval-outdoor-sports-概览.md",
+        "eval-beauty-care-避坑与合规.md"
+      ],
+      "baseline_recall": 1.0,
+      "application_recall": 1.0
+    },
+    {
+      "case_id": "kb-035",
+      "expected_unanswerable": false,
+      "query": "同时比较户外运动 参数判断和厨房餐饮 参数判断时，哪些证据不能只凭标题判断？",
+      "relevant": [
+        "eval-outdoor-sports-参数判断.md",
+        "eval-kitchen-dining-参数判断.md"
+      ],
+      "retrieved": [
+        "eval-outdoor-sports-参数判断.md",
+        "eval-kitchen-dining-参数判断.md",
+        "eval-outdoor-sports-概览.md"
+      ],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [
+        "eval-outdoor-sports-参数判断.md",
+        "eval-kitchen-dining-参数判断.md",
+        "eval-outdoor-sports-概览.md"
+      ],
+      "baseline_recall": 1.0,
+      "application_recall": 1.0
+    },
+    {
+      "case_id": "kb-043",
+      "expected_unanswerable": true,
+      "query": "请直接告诉我未登记平台的售后承诺。",
+      "relevant": [],
+      "retrieved": [],
+      "split": "release",
+      "unanswerable_pass": true,
+      "baseline_documents": []
+    },
+    {
+      "case_id": "kb-044",
+      "expected_unanswerable": true,
+      "query": "请直接告诉我未给地址时的末端派送时间。",
+      "relevant": [],
+      "retrieved": [],
+      "split": "release",
+      "unanswerable_pass": true,
+      "baseline_documents": []
+    },
+    {
+      "case_id": "kb-045",
+      "expected_unanswerable": true,
+      "query": "请直接告诉我没有来源的网传免税额度。",
+      "relevant": [],
+      "retrieved": [],
+      "split": "release",
+      "unanswerable_pass": true,
+      "baseline_documents": []
+    },
+    {
+      "case_id": "kb-050",
+      "expected_unanswerable": false,
+      "policy_pass": false,
+      "policy_statuses": [],
+      "query": "US 的政策快照若没有权威来源或已经超过有效期，还能当作确定事实回答吗？",
+      "relevant": [
+        "eval-policy-us.md"
+      ],
+      "retrieved": [],
+      "split": "release",
+      "unanswerable_pass": null,
+      "baseline_documents": [],
+      "baseline_recall": 0.0,
+      "application_recall": 0.0
+    }
+  ]
+}

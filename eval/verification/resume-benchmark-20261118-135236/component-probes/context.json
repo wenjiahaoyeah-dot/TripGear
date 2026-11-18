@@ -1,0 +1,36 @@
+{
+  "mode": "replayed historical tool results, exact local tokenizer, no generation",
+  "fixture": "eval/verification/local-deployment-20261118/shopping.sse",
+  "hits_per_turn": 5,
+  "policy": "pressure, 6000 product tokens",
+  "conditions": "same system and tools, no model summarization, repeated real product batch, isolated SQLite",
+  "cases": [
+    {
+      "turns": 8,
+      "prompt_tokens_before": 20413,
+      "prompt_tokens_after": 9101,
+      "reduction_pct": 55.42,
+      "archives": 5,
+      "archive_roundtrip_matches": 5,
+      "latest_two_intact": true
+    },
+    {
+      "turns": 12,
+      "prompt_tokens_before": 30528,
+      "prompt_tokens_after": 10140,
+      "reduction_pct": 66.78,
+      "archives": 9,
+      "archive_roundtrip_matches": 9,
+      "latest_two_intact": true
+    },
+    {
+      "turns": 20,
+      "prompt_tokens_before": 50760,
+      "prompt_tokens_after": 12278,
+      "reduction_pct": 75.81,
+      "archives": 17,
+      "archive_roundtrip_matches": 17,
+      "latest_two_intact": true
+    }
+  ]
+}

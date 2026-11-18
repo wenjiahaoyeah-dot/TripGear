@@ -1,0 +1,360 @@
+{
+  "total_candidates": 15,
+  "recall_strategy": "embedding_only",
+  "rerank_applied": false,
+  "retrieval_diagnostics": {
+    "rerank_status": "not_configured",
+    "score_kind": "embedding",
+    "relevance_filter_applied": false,
+    "low_relevance_removed": 0
+  },
+  "filtered_out": [
+    {
+      "product_id": "P3000",
+      "title": "Roamix 登山背包 GX-01-1 15L 无防雨罩",
+      "category": "旅行装备",
+      "price_major": 59.0,
+      "currency": "CNY",
+      "reason": "out_of_stock"
+    },
+    {
+      "product_id": "P3012",
+      "title": "Roamix 登山背包 GX-01-4 45L 配防雨罩及独立水袋仓",
+      "category": "旅行装备",
+      "price_major": 329.0,
+      "currency": "CNY",
+      "reason": "over_price_cap"
+    },
+    {
+      "product_id": "P3013",
+      "title": "Roamix 登山背包 GX-01-4 45L 配防雨罩及独立水袋仓",
+      "category": "旅行装备",
+      "price_major": 336.02,
+      "currency": "CNY",
+      "reason": "over_price_cap"
+    }
+  ],
+  "query_conditions": {
+    "normalized_query": "轻便背包",
+    "category": "旅行装备",
+    "ship_to": "CN",
+    "top_k": 5,
+    "price_max_major": 300,
+    "target_currency": "CNY",
+    "excluded_material_tags": [],
+    "required_material_tags": [],
+    "product_id": null,
+    "sku_id": null,
+    "sku_spec": null,
+    "product_type": null,
+    "max_weight_kg": null,
+    "preferred_product_type": "背包",
+    "prefer_lightweight": true
+  },
+  "observed_at": "2026-11-18T05:36:40.261067+00:00",
+  "result_ref": "ctx_14f256411b084de8a79bebec18f7fd6c",
+  "hits": [
+    {
+      "product_id": "P1003",
+      "title": "Wanderlite 折叠旅行双肩包 35L",
+      "brand": "Wanderlite",
+      "category": "旅行装备",
+      "price_major": 129.0,
+      "currency": "CNY",
+      "source_price_major": 129.0,
+      "source_currency": "CNY",
+      "skus": [
+        {
+          "sku_id": "P1003-S1",
+          "spec": "石墨黑",
+          "price_major": 129.0,
+          "currency": "CNY",
+          "stock": 80
+        },
+        {
+          "sku_id": "P1003-S2",
+          "spec": "雾霾蓝",
+          "price_major": 129.0,
+          "currency": "CNY",
+          "stock": 60
+        }
+      ],
+      "landed_price": {
+        "ship_to": "CN",
+        "subtotal_major": 129.0,
+        "freight_major": 25.0,
+        "tariff_major": 0.0,
+        "tariff_rate": 0.09,
+        "de_minimis_applied": true,
+        "landed_total_major": 154.0,
+        "currency": "CNY"
+      },
+      "material_tags": [
+        "合成聚合物"
+      ],
+      "ships_to": [
+        "CN",
+        "JP",
+        "SG"
+      ],
+      "highlights": [
+        "重量：仅 380g 超轻",
+        "收纳：可折叠成手掌大小"
+      ],
+      "default_sku_id": "P1003-S1",
+      "canonical_product_id": "CAN-LEGACY-002",
+      "weight_kg": 0.33,
+      "known_weight_kg": 0.33,
+      "product_type": "背包",
+      "eligible_sku_ids": [
+        "P1003-S1",
+        "P1003-S2"
+      ],
+      "dimensions_cm": {
+        "height": 6,
+        "length": 14,
+        "width": 10
+      },
+      "origin_country": "KR",
+      "source_platform": "etsy"
+    },
+    {
+      "product_id": "P1049",
+      "title": "BudgetPack 20L 简易背包",
+      "brand": "BudgetPack",
+      "category": "旅行装备",
+      "price_major": 39.0,
+      "currency": "CNY",
+      "source_price_major": 39.0,
+      "source_currency": "CNY",
+      "skus": [
+        {
+          "sku_id": "P1049-S1",
+          "spec": "黑色",
+          "price_major": 39.0,
+          "currency": "CNY",
+          "stock": 300
+        }
+      ],
+      "landed_price": {
+        "ship_to": "CN",
+        "subtotal_major": 39.0,
+        "freight_major": 25.0,
+        "tariff_major": 0.0,
+        "tariff_rate": 0.09,
+        "de_minimis_applied": true,
+        "landed_total_major": 64.0,
+        "currency": "CNY"
+      },
+      "material_tags": [
+        "合成聚合物"
+      ],
+      "ships_to": [
+        "CN"
+      ],
+      "highlights": [
+        "价位：入门平价款"
+      ],
+      "default_sku_id": "P1049-S1",
+      "canonical_product_id": "CAN-LEGACY-027",
+      "weight_kg": 0.78,
+      "known_weight_kg": 0.78,
+      "product_type": "背包",
+      "eligible_sku_ids": [
+        "P1049-S1"
+      ],
+      "dimensions_cm": {
+        "height": 7,
+        "length": 39,
+        "width": 20
+      },
+      "origin_country": "CN",
+      "source_platform": "walmart"
+    },
+    {
+      "product_id": "P1018",
+      "title": "DryPack 30L 防水卷口背包",
+      "brand": "DryPack",
+      "category": "旅行装备",
+      "price_major": 219.0,
+      "currency": "CNY",
+      "source_price_major": 219.0,
+      "source_currency": "CNY",
+      "skus": [
+        {
+          "sku_id": "P1018-S1",
+          "spec": "墨绿",
+          "price_major": 219.0,
+          "currency": "CNY",
+          "stock": 55
+        }
+      ],
+      "landed_price": {
+        "ship_to": "CN",
+        "subtotal_major": 219.0,
+        "freight_major": 25.0,
+        "tariff_major": 0.0,
+        "tariff_rate": 0.09,
+        "de_minimis_applied": true,
+        "landed_total_major": 244.0,
+        "currency": "CNY"
+      },
+      "material_tags": [
+        "合成聚合物"
+      ],
+      "ships_to": [
+        "CN",
+        "US",
+        "EU"
+      ],
+      "highlights": [
+        "防水：IPX6 卷口密封"
+      ],
+      "default_sku_id": "P1018-S1",
+      "canonical_product_id": "CAN-LEGACY-017",
+      "weight_kg": 1.68,
+      "known_weight_kg": 1.68,
+      "product_type": "背包",
+      "eligible_sku_ids": [
+        "P1018-S1"
+      ],
+      "dimensions_cm": {
+        "height": 9,
+        "length": 29,
+        "width": 10
+      },
+      "origin_country": "CN",
+      "source_platform": "ebay"
+    },
+    {
+      "product_id": "P3001",
+      "title": "Roamix 登山背包 GX-01-1 15L 无防雨罩",
+      "brand": "Roamix",
+      "category": "旅行装备",
+      "price_major": 74.98,
+      "currency": "CNY",
+      "source_price_major": 10.56,
+      "source_currency": "USD",
+      "skus": [
+        {
+          "sku_id": "P3001-S1",
+          "spec": "石墨黑",
+          "price_major": 9.3,
+          "currency": "USD",
+          "stock": 0
+        },
+        {
+          "sku_id": "P3001-S2",
+          "spec": "雾灰",
+          "price_major": 10.56,
+          "currency": "USD",
+          "stock": 35
+        }
+      ],
+      "landed_price": {
+        "ship_to": "CN",
+        "subtotal_major": 74.98,
+        "freight_major": 25.0,
+        "tariff_major": 0.0,
+        "tariff_rate": 0.09,
+        "de_minimis_applied": true,
+        "landed_total_major": 99.98,
+        "currency": "CNY"
+      },
+      "material_tags": [
+        "合成聚合物"
+      ],
+      "ships_to": [
+        "CN",
+        "US",
+        "EU",
+        "JP",
+        "SG"
+      ],
+      "highlights": [
+        "规格：15L 无防雨罩",
+        "材质：合成聚合物"
+      ],
+      "default_sku_id": "P3001-S2",
+      "canonical_product_id": "CAN-GX-01-1",
+      "weight_kg": 0.15,
+      "known_weight_kg": 0.15,
+      "product_type": null,
+      "eligible_sku_ids": [
+        "P3001-S2"
+      ],
+      "dimensions_cm": {
+        "height": 8,
+        "length": 20,
+        "width": 12
+      },
+      "origin_country": "CN",
+      "source_platform": "ebay"
+    },
+    {
+      "product_id": "P1001",
+      "title": "Nomadica 旅行三件套（收纳袋+颈枕+眼罩）",
+      "brand": "Nomadica",
+      "category": "旅行装备",
+      "price_major": 189.0,
+      "currency": "CNY",
+      "source_price_major": 189.0,
+      "source_currency": "CNY",
+      "skus": [
+        {
+          "sku_id": "P1001-S1",
+          "spec": "军绿色",
+          "price_major": 189.0,
+          "currency": "CNY",
+          "stock": 50
+        },
+        {
+          "sku_id": "P1001-S2",
+          "spec": "沙漠黄",
+          "price_major": 199.0,
+          "currency": "CNY",
+          "stock": 30
+        }
+      ],
+      "landed_price": {
+        "ship_to": "CN",
+        "subtotal_major": 189.0,
+        "freight_major": 25.0,
+        "tariff_major": 0.0,
+        "tariff_rate": 0.09,
+        "de_minimis_applied": true,
+        "landed_total_major": 214.0,
+        "currency": "CNY"
+      },
+      "material_tags": [
+        "合成聚合物"
+      ],
+      "ships_to": [
+        "CN",
+        "US",
+        "SG"
+      ],
+      "highlights": [
+        "材质：帆布+再生尼龙（含合成聚合物）",
+        "重量：全套 420g 轻便",
+        "风格：小众设计师联名款"
+      ],
+      "default_sku_id": "P1001-S1",
+      "canonical_product_id": "CAN-LEGACY-000",
+      "weight_kg": 0.15,
+      "known_weight_kg": 0.15,
+      "product_type": "旅行套装",
+      "eligible_sku_ids": [
+        "P1001-S1",
+        "P1001-S2"
+      ],
+      "dimensions_cm": {
+        "height": 4,
+        "length": 12,
+        "width": 8
+      },
+      "origin_country": "VN",
+      "source_platform": "amazon"
+    }
+  ]
+}

@@ -1,0 +1,3258 @@
+{
+  "code": {
+    "file_count": 474,
+    "files": [
+      {
+        "bytes": 3004,
+        "path": ".github/workflows/harness-eval.yml",
+        "sha256": "d3b8ca804e45c3ee5abc7036d51daec4c2cc6f9a8642a096237c1f04d9b7b64f"
+      },
+      {
+        "bytes": 24,
+        "path": "app/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 24,
+        "path": "app/application/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 8000,
+        "path": "app/application/agent_runtime.py",
+        "sha256": "6bf8135f415ef37b02eac736fabb1bcc0c73d1c4e438b0f70421765ec215a8d0"
+      },
+      {
+        "bytes": 24,
+        "path": "app/application/agents/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 5099,
+        "path": "app/application/agents/activity_summary.py",
+        "sha256": "6eb250e7b862af1aac80482c276fd968b292b81748a75f7610d08cd8c5246c06"
+      },
+      {
+        "bytes": 22025,
+        "path": "app/application/agents/ag_ui_adapter.py",
+        "sha256": "4d8437cee097c9cb250130e8e05da61c8e4ff5ca5697681f70ed59486e627dc2"
+      },
+      {
+        "bytes": 4173,
+        "path": "app/application/agents/context_policy.py",
+        "sha256": "12c98ab184762dc4ea9e786b511ba5d30fbcececfebe489ee93bcb9d19cea12c"
+      },
+      {
+        "bytes": 12913,
+        "path": "app/application/agents/context_service.py",
+        "sha256": "6ed578b77631d3bde00a216887dd3d663cbe4055850503072698f21193bf04ab"
+      },
+      {
+        "bytes": 19573,
+        "path": "app/application/agents/main_agent.py",
+        "sha256": "49f4c94bcf757ac0048045bb8483e2e56a92db695536e85c59de7805b7e70428"
+      },
+      {
+        "bytes": 4243,
+        "path": "app/application/agents/model_selection.py",
+        "sha256": "a160f4889e6413882c516fe52eaed1454ff00a6c379805ba6c8dd4c571b9584c"
+      },
+      {
+        "bytes": 38049,
+        "path": "app/application/agents/orchestrator.py",
+        "sha256": "401588ce669867fa77468ebb6cc975c1ee85bac1b59a2a827734b5ef3354eed1"
+      },
+      {
+        "bytes": 1596,
+        "path": "app/application/agents/permissions.py",
+        "sha256": "6736848dc2f0ac50fbf2ff26aa9ef1fdf1c85b0fd15a419cc550dcb589096e0e"
+      },
+      {
+        "bytes": 9588,
+        "path": "app/application/agents/personal_skill_context.py",
+        "sha256": "7cba4db0163b67cccad4e0998d0a82bfbbca28803f8746e072cf169c86e9cbff"
+      },
+      {
+        "bytes": 3959,
+        "path": "app/application/agents/product_candidate_projection.py",
+        "sha256": "e4f31cb6f0412294de22cacbd498ccebcef3f765a6b8324413796d67a6c7d39a"
+      },
+      {
+        "bytes": 5661,
+        "path": "app/application/agents/search_agent.py",
+        "sha256": "6b04a8f4d784d7a11472bce199db3efe3afdcc01815b02b6a5bea4b8e2a7d029"
+      },
+      {
+        "bytes": 5732,
+        "path": "app/application/agents/selected_skill.py",
+        "sha256": "f0c4d204688057676bb8d72f27fd82dc2b423cb0bbac6b239db2835735eb9475"
+      },
+      {
+        "bytes": 3024,
+        "path": "app/application/agents/tool_confirmation.py",
+        "sha256": "939c66fc4c714a0a4cf3a3fba4b29799016e36624f2f26a998915039f7efa98e"
+      },
+      {
+        "bytes": 4747,
+        "path": "app/application/agents/trade_agent.py",
+        "sha256": "1c03506446852c067b7e51c05a580db3fcb1e4a52f3f346ff4ef9abd2fbb7a2b"
+      },
+      {
+        "bytes": 8249,
+        "path": "app/application/automation.py",
+        "sha256": "3f75420f19f7fc63808de15b5150ac619acda03a47892670fec5743aaf3311c6"
+      },
+      {
+        "bytes": 556,
+        "path": "app/application/harness/__init__.py",
+        "sha256": "3335d1a654f804cf5c49471bfd8848f690e6f96673920ee598e5256cb678f29f"
+      },
+      {
+        "bytes": 5567,
+        "path": "app/application/harness/assertions.py",
+        "sha256": "279620a0320420807aed1f57e12d502fc88ad18b4baed8875064b8845c69e29b"
+      },
+      {
+        "bytes": 7387,
+        "path": "app/application/harness/drift_detector.py",
+        "sha256": "d471678a1a717027cac7f8f2511c2dfee32e305d4eefb3886ebaccae7ccf8a40"
+      },
+      {
+        "bytes": 5612,
+        "path": "app/application/harness/loop_detector.py",
+        "sha256": "af5d48654cd05811ff894f26b73dfd62d92f635acce102c664bf3920db320be7"
+      },
+      {
+        "bytes": 3591,
+        "path": "app/application/learning.py",
+        "sha256": "b781ecc01a50df509a0a38decf567082a3437ea01dd2aa563fa97bcd4bba97ff"
+      },
+      {
+        "bytes": 476,
+        "path": "app/application/memory/__init__.py",
+        "sha256": "522e2c6fef9be7eca418f03528d2c02138900187d169d09fd262953113a3d3ba"
+      },
+      {
+        "bytes": 1761,
+        "path": "app/application/memory/middleware.py",
+        "sha256": "31af16c8af45b23dcc01e15da11f44697c9e39322cdb75dbf8b4d76ea9b09d8b"
+      },
+      {
+        "bytes": 6999,
+        "path": "app/application/memory/preference_selector.py",
+        "sha256": "ad0d196a392a05160c8757e51c132b2802be783c5b4e28a5011126a1f226a393"
+      },
+      {
+        "bytes": 24,
+        "path": "app/application/prompts/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 13361,
+        "path": "app/application/prompts/globex.yml",
+        "sha256": "6d79cbb8346d6d79e90dbb4bfe79a9ba7d1046c632eaf642f51ea977f838a3a5"
+      },
+      {
+        "bytes": 997,
+        "path": "app/application/prompts/loader.py",
+        "sha256": "a1f77f6ec46d3b86688bb20c433be2b06473c48e4a5cfbbdde8d17799d56c5b7"
+      },
+      {
+        "bytes": 16699,
+        "path": "app/application/retrieval_evaluation.py",
+        "sha256": "40108c6ab7adcc99e8f78509e5e219f2c3ba1f717af828707be27948bc219060"
+      },
+      {
+        "bytes": 24,
+        "path": "app/application/tools/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 8334,
+        "path": "app/application/tools/capability_tools.py",
+        "sha256": "fa41f25a5c139369db78ba30956353b2f43b21cf8ac86898c826d5180cae9499"
+      },
+      {
+        "bytes": 5829,
+        "path": "app/application/tools/category_insight_tool.py",
+        "sha256": "03fc78da45aa9be3ea42321e9e33aa3e1d2288f1e3e84c8b2b748b52531d07a7"
+      },
+      {
+        "bytes": 11314,
+        "path": "app/application/tools/conversation_fact_lookup.py",
+        "sha256": "f1f1724209f6c07c86948efd5c73dcdc95b4f02fc5979f2907cf1d32d0ce54bc"
+      },
+      {
+        "bytes": 4844,
+        "path": "app/application/tools/forget_preference_tool.py",
+        "sha256": "d0b132c1644e06a238184bd15bb6811c0c88d2bdab1c984132f2c0fef8b1b3b0"
+      },
+      {
+        "bytes": 9489,
+        "path": "app/application/tools/order_tools.py",
+        "sha256": "547335b36316a07e3c3ad15b9012f952645b983825454b3e2c6f7ae09d155591"
+      },
+      {
+        "bytes": 12017,
+        "path": "app/application/tools/product_search_tool.py",
+        "sha256": "8bc5d8f3e600ad3c23c09ef60f1e594e197b217a232a9cd7bcf1e0d96ca7d6e5"
+      },
+      {
+        "bytes": 2852,
+        "path": "app/application/tools/remember_preference_tool.py",
+        "sha256": "1088ae23dda1b9274d75d7408b99cda16f66d358e291c06e5d9c9649902ef09f"
+      },
+      {
+        "bytes": 3033,
+        "path": "app/application/tools/shopping_form_tool.py",
+        "sha256": "2a8f17454a3eba148e61ed3d511885f2cc3d4c9fdca911f788cf66c4f09430cd"
+      },
+      {
+        "bytes": 7798,
+        "path": "app/application/tools/task_dispatch_tool.py",
+        "sha256": "4dd367ca849740911a70c66a118d82bca8989621046c232effbf718c38a73a9c"
+      },
+      {
+        "bytes": 3400,
+        "path": "app/application/tools/update_preference_tool.py",
+        "sha256": "109bedb9c80845ecf1e770b382cbd66046a6ea532884ba5cafccf76d8c335ac6"
+      },
+      {
+        "bytes": 2779,
+        "path": "app/application/tools/web_search_tool.py",
+        "sha256": "009ae8b74b4e60e18cc631c4e1d4d429d090c018ef13008c80b893448911462d"
+      },
+      {
+        "bytes": 24,
+        "path": "app/application/usecases/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 32253,
+        "path": "app/application/usecases/catalog_search.py",
+        "sha256": "029f07f8e523ec2dfa4f8e43a30bfc14c9de21fd7e3bede827b0f703b4ba6bb5"
+      },
+      {
+        "bytes": 9162,
+        "path": "app/application/usecases/confirmation_service.py",
+        "sha256": "5213b0d5951bef5e52f5fd83e896e3033a38717de69c1807cb4e9edb8e8d9183"
+      },
+      {
+        "bytes": 2461,
+        "path": "app/application/usecases/order_usecases.py",
+        "sha256": "d96871c459b1d352cf1690cf0b2818f29e8a689821c38e09322d4a8442b948ad"
+      },
+      {
+        "bytes": 1017,
+        "path": "app/application/usecases/product_media.py",
+        "sha256": "bd6f69d7defd373b5a958d49e820747b4e3b95c286c17ad731f15a3e9c84f1e0"
+      },
+      {
+        "bytes": 887,
+        "path": "app/automation_worker.py",
+        "sha256": "7a7d1c646298a6be6056ff77f4ddac65f4d539ca61d2c701a8202aebb8523d0a"
+      },
+      {
+        "bytes": 20069,
+        "path": "app/composition.py",
+        "sha256": "75e92f7c09cf27e2184731b9919c98c86363bd269e9f99c2d3c708294300d70f"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 64,
+        "path": "app/domain/automation/__init__.py",
+        "sha256": "074eea0ec8dfc1dce53d521269787ebdf7b6f5d04bb4dbb067fe8956fd1d7d88"
+      },
+      {
+        "bytes": 5913,
+        "path": "app/domain/automation/models.py",
+        "sha256": "42fb016ae95e6a16880e6a06353ffbb3d98e633af038b02d7f44ed37ce655db2"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/buyer/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/buyer/ports/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 2677,
+        "path": "app/domain/buyer/preference.py",
+        "sha256": "bd3c2a34a6c53369de7c563b224ab890d5e3fa9f1e5e7ebc029de74e33df70e6"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/catalog/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 1536,
+        "path": "app/domain/catalog/exchange_rate.py",
+        "sha256": "cacc09ade154d88f5f7112d51f5b94ec306fd8360b8fea53d4dc3025f5409147"
+      },
+      {
+        "bytes": 2028,
+        "path": "app/domain/catalog/money.py",
+        "sha256": "54efad36795333cc9352ec40a64aff18f1cc172a82293e1423195bab78109d78"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/catalog/ports/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 636,
+        "path": "app/domain/catalog/ports/product_repository.py",
+        "sha256": "0a3dd7ce4c230adb8f947087e966f92c988e3914b8d26ede0df3ad1a910ce116"
+      },
+      {
+        "bytes": 1957,
+        "path": "app/domain/catalog/ports/retrieval_ports.py",
+        "sha256": "d3245f7db2cd5c87ce91d449bbc5c52d5abafe5c0e2448da3aaa6c7e19aad46c"
+      },
+      {
+        "bytes": 4828,
+        "path": "app/domain/catalog/product.py",
+        "sha256": "c27ed37dc7c410e5adff7c8508331c2b29dcb3e94f9d2989810220d5165b460c"
+      },
+      {
+        "bytes": 4158,
+        "path": "app/domain/catalog/product_attributes.py",
+        "sha256": "4410bd20e6300e1af11aadc9298582f400bc94f8b76d333c3c834d85a20e6abc"
+      },
+      {
+        "bytes": 4072,
+        "path": "app/domain/catalog/product_search_spec.py",
+        "sha256": "4819a1aec5102cc56ece3e471ca947c324b28ee3165d19a2821d100737cf1a38"
+      },
+      {
+        "bytes": 1116,
+        "path": "app/domain/catalog/sku.py",
+        "sha256": "ed9471bdb9e05afa4ad261214767e3e0440fc2796bd96ce719df1ef052825c5a"
+      },
+      {
+        "bytes": 3805,
+        "path": "app/domain/learning.py",
+        "sha256": "7acd0cb451eb45a4091edbc756f758cff63970284b3c47ca6dfd87dd646c7581"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/order/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 757,
+        "path": "app/domain/order/address.py",
+        "sha256": "031f0c8594ac183f33ba5da9678b061faf11f42de58c40da97d3710cef6faee9"
+      },
+      {
+        "bytes": 3845,
+        "path": "app/domain/order/order.py",
+        "sha256": "0b51596fc3b9d137b89021e765accd0472b3e283cfd6522c0deb93be19157c5c"
+      },
+      {
+        "bytes": 651,
+        "path": "app/domain/order/order_line.py",
+        "sha256": "0d497d5ee76794fcf078b4186747fb3e1a094ec85e8a354222fc21149b9c7f5e"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/order/ports/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 579,
+        "path": "app/domain/order/ports/order_repository.py",
+        "sha256": "a8ad6fe73dae999b894d1518f809a552ac9aa9517f700010ba6fbd39b9e52793"
+      },
+      {
+        "bytes": 1859,
+        "path": "app/domain/order/ports/trade_store.py",
+        "sha256": "57f3a06084a42ed2e66844dc6afcf8e8aca18dc1dd8246bf7d714019fcde9cc9"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/queue/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/queue/ports/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 3431,
+        "path": "app/domain/queue/ports/task_queue.py",
+        "sha256": "66baf8a80af79edd2a4d91392a0721974f402865ae3d0af5d8c6289016c4d4e0"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/session/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/session/ports/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 2580,
+        "path": "app/domain/session/ports/conversation_store.py",
+        "sha256": "01c7dfdf738161bb1e61d638cdafe1e450f82087609df21c5d7de377286b283a"
+      },
+      {
+        "bytes": 2475,
+        "path": "app/domain/session/ports/session_store.py",
+        "sha256": "b0077c7e61e1306e50b9eb1d5ee363a0a6efcd20f55923b90991018a17428d49"
+      },
+      {
+        "bytes": 24,
+        "path": "app/domain/shipping/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 4263,
+        "path": "app/domain/shipping/tariff_schedule.py",
+        "sha256": "0bccab0d719a079eb830a31e631f5d551e44fd607d19723c2ce8d789cd8dd039"
+      },
+      {
+        "bytes": 24,
+        "path": "app/infrastructure/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 30011,
+        "path": "app/infrastructure/ag_ui_journal.py",
+        "sha256": "8fdbda9035d202508d4d668f08273e6f7db093ac5ba1865b5191687b57384b03"
+      },
+      {
+        "bytes": 32380,
+        "path": "app/infrastructure/automation_store.py",
+        "sha256": "95faac761d92aeed130602071bab204275012e4206b9c6105d1169c7f8f52d48"
+      },
+      {
+        "bytes": 6600,
+        "path": "app/infrastructure/budget.py",
+        "sha256": "ccff57e7ddcc303793182e2c104903fce8091a004dd563f4d5c2af89a81d26e6"
+      },
+      {
+        "bytes": 1984,
+        "path": "app/infrastructure/buyer_favorites.py",
+        "sha256": "4f118619eeb88761f5ab1e5308e4e57e5e0c03896273584639a804f37276cb5d"
+      },
+      {
+        "bytes": 5944,
+        "path": "app/infrastructure/buyer_skills.py",
+        "sha256": "563675da3eb5d63512c6a20dd8b794ce66252377a25487ab0bdd426df09f2941"
+      },
+      {
+        "bytes": 24,
+        "path": "app/infrastructure/cache/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 3093,
+        "path": "app/infrastructure/cache/cached_embedding_client.py",
+        "sha256": "a968d4d89f7da550caf7bb3b12d7d5a23fbedb6555b3aac0d3997d25da3507fc"
+      },
+      {
+        "bytes": 5077,
+        "path": "app/infrastructure/cache/redis_cache.py",
+        "sha256": "4fd295205421e726d98f287638cd8f3243307ff1065357ed596def0c3d9433a0"
+      },
+      {
+        "bytes": 7461,
+        "path": "app/infrastructure/cache/semantic_cache.py",
+        "sha256": "5917bb11918dbfbc57db64d75c0f95666daa2f284d44ff69651f5c18ff23c7e4"
+      },
+      {
+        "bytes": 22251,
+        "path": "app/infrastructure/capability_registry.py",
+        "sha256": "10cc296309bb4d4c6cb356ee4b7cdf7c5af48f9253c390812feea5e0c4dcec38"
+      },
+      {
+        "bytes": 13081,
+        "path": "app/infrastructure/commerce/acp.py",
+        "sha256": "3bc10c792050b0b7c1634a23dd7c36b629386e43aa9aa2e629076c56c3993919"
+      },
+      {
+        "bytes": 7869,
+        "path": "app/infrastructure/commerce/sandbox.py",
+        "sha256": "af7b281ac37f8c68c0156cad98ebdd6e41420000f1b5df3c037457d89cc113d0"
+      },
+      {
+        "bytes": 3800,
+        "path": "app/infrastructure/context.py",
+        "sha256": "e362b243fa1ad27c30fd9099fd6b34648d9c61c07557c98f202622493b986753"
+      },
+      {
+        "bytes": 3217,
+        "path": "app/infrastructure/context_compaction.py",
+        "sha256": "8d3562f0c52b739258c42ad77d3f9414a587ad31c7cea6945cf6231339866503"
+      },
+      {
+        "bytes": 49737,
+        "path": "app/infrastructure/context_governance.py",
+        "sha256": "dd16b2632a9b05dd7f88650c57f1042999c339a0cf9b815e35313a3583b440d7"
+      },
+      {
+        "bytes": 7361,
+        "path": "app/infrastructure/context_products.py",
+        "sha256": "fd0dc912484d5abc583e86e093fb534b261736455a030d27e630c4fc98ba52fc"
+      },
+      {
+        "bytes": 5199,
+        "path": "app/infrastructure/context_state.py",
+        "sha256": "225043062821cbef5583f7139433e3fb71e008eb13baeba01da8bb591c3db12d"
+      },
+      {
+        "bytes": 4525,
+        "path": "app/infrastructure/context_summary.py",
+        "sha256": "cd7b3b68a3efa15e1585cdb1213cbc50adc32ee7ce014290181e0a2ad132c3cd"
+      },
+      {
+        "bytes": 3813,
+        "path": "app/infrastructure/context_usage.py",
+        "sha256": "afbcbbee22abf3e0ea56d646df762f7a0376c3477909cfaa3188b7ca2f356a61"
+      },
+      {
+        "bytes": 24,
+        "path": "app/infrastructure/embedding/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 3268,
+        "path": "app/infrastructure/embedding/openai_embedding_client.py",
+        "sha256": "2a314d5e89ecff92335d92de2660151538f5b874d9da7f2c7cc06e3dc7559904"
+      },
+      {
+        "bytes": 5970,
+        "path": "app/infrastructure/eventbus.py",
+        "sha256": "2240103f7cac0784aad48a86ff27754b954b143cb06f6f0150859cdf95cbb8dd"
+      },
+      {
+        "bytes": 8121,
+        "path": "app/infrastructure/harness_middleware.py",
+        "sha256": "d89a5e0c1288a569f6350f01581198243d9a92e92727a54e4c7060663092bb02"
+      },
+      {
+        "bytes": 3447,
+        "path": "app/infrastructure/identity.py",
+        "sha256": "5b3d390c1876b259c9e17017bf4c851eba9bae2cd21a51ec5f8a78fc0f00f4f2"
+      },
+      {
+        "bytes": 3759,
+        "path": "app/infrastructure/langfuse_config.py",
+        "sha256": "9d7a1a0b7d5437467518d19b1c1f2a3019370b7e998c3ba1816382641ceeea5b"
+      },
+      {
+        "bytes": 531,
+        "path": "app/infrastructure/learning_context.py",
+        "sha256": "a53885ef84aac28e394b56f506eab9c2b6c422edb5af12c0aebda51b89e33063"
+      },
+      {
+        "bytes": 2797,
+        "path": "app/infrastructure/learning_publication.py",
+        "sha256": "d8cea2d85bbdcc72e0a65db04c631000eb5a87611082ea820146955f2969212e"
+      },
+      {
+        "bytes": 27250,
+        "path": "app/infrastructure/learning_store.py",
+        "sha256": "a7cd2f80f2697778476aa23ea3e2d0ecfd06d1bcb232a74ad2f8e73eea447472"
+      },
+      {
+        "bytes": 41560,
+        "path": "app/infrastructure/llm.py",
+        "sha256": "587e1a43e12e3bbe0403ed63b496338117011e5a8578de92924cf54a1d82d18d"
+      },
+      {
+        "bytes": 12235,
+        "path": "app/infrastructure/model_connection.py",
+        "sha256": "58548f7218a802b2064a1bcca4e232a860f30cf05fca0e4611364806e28843ac"
+      },
+      {
+        "bytes": 7064,
+        "path": "app/infrastructure/model_counting.py",
+        "sha256": "e8a8913454a704ce4ceb9c0157089352bbeb1e6a37009b8b567cd8403a38e0a5"
+      },
+      {
+        "bytes": 4361,
+        "path": "app/infrastructure/model_protocol.py",
+        "sha256": "85616dde14c853d75a7baf1ffe8336211f8029946e84b24bd6452acb8533d81b"
+      },
+      {
+        "bytes": 10986,
+        "path": "app/infrastructure/model_recovery.py",
+        "sha256": "df1848a441f84f84d40ab315b4bc93cb61674554a043923ee78877ba6b3c1874"
+      },
+      {
+        "bytes": 49691,
+        "path": "app/infrastructure/model_registry.py",
+        "sha256": "49a35b667c066e6e5509abb45b17d690fd59c369f35248bdf10fa56aab637296"
+      },
+      {
+        "bytes": 3667,
+        "path": "app/infrastructure/model_stream.py",
+        "sha256": "8fccbe91b17679405ddb12fe1caed436d705a53bb7cac0c545d2057535fd333f"
+      },
+      {
+        "bytes": 9560,
+        "path": "app/infrastructure/operational_metrics.py",
+        "sha256": "6adb2a08282eb78709f8f54597d9ce95e4f81ae7a80160fbf482830a4edd42d3"
+      },
+      {
+        "bytes": 24,
+        "path": "app/infrastructure/persistence/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 7476,
+        "path": "app/infrastructure/persistence/context_evidence.py",
+        "sha256": "97018255f224a62180fc666ffa62422ae7224266b4630c506713020627acf16a"
+      },
+      {
+        "bytes": 2569,
+        "path": "app/infrastructure/persistence/in_memory_repositories.py",
+        "sha256": "fb7933e0a2c0734423b07937701b8e89d62418d44b16acfe8f6e12dd4ee37bf0"
+      },
+      {
+        "bytes": 13325,
+        "path": "app/infrastructure/persistence/json_file_stores.py",
+        "sha256": "31f2c6eb5eed81e1a924379be79e1476e4b9df300fec93f69081d635288e5701"
+      },
+      {
+        "bytes": 25489,
+        "path": "app/infrastructure/persistence/seed_products.py",
+        "sha256": "1b5e7e9762d1bf9390300adb4de24b1e559370d3ed95c97d94f119674823d25a"
+      },
+      {
+        "bytes": 24,
+        "path": "app/infrastructure/persistence/sql/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 14704,
+        "path": "app/infrastructure/persistence/sql/repositories.py",
+        "sha256": "b2b6616a0264294c31bc1fe91c512f7e6812539dfeff750cf77311039344f665"
+      },
+      {
+        "bytes": 20991,
+        "path": "app/infrastructure/persistence/sql/session_store.py",
+        "sha256": "9807ecdb92624dd617a125881378d9f2b8bb6aa292cf0c7d5187102fa0a6fd06"
+      },
+      {
+        "bytes": 5346,
+        "path": "app/infrastructure/persistence/sql/tables.py",
+        "sha256": "2c05be1a0fa265beb9406be01758d97adcdcce27c3b83079c508b703cf3054e9"
+      },
+      {
+        "bytes": 23681,
+        "path": "app/infrastructure/persistence/sql/trade_store.py",
+        "sha256": "ab09ef8e32e4b55ec39fa8e06efa6c5f2920348850f9fdab2d984b452f48b0e6"
+      },
+      {
+        "bytes": 2429,
+        "path": "app/infrastructure/persistence/sql/trade_tables.py",
+        "sha256": "812d0e7758593bc826d60d5f8c7697500a320d95a3611a865ec61be3a5fd7bee"
+      },
+      {
+        "bytes": 18381,
+        "path": "app/infrastructure/prompt_cache.py",
+        "sha256": "035dadc6a9b83dacc237f9688d432bee7886dbd21122db58c3e2ef99ea3d030e"
+      },
+      {
+        "bytes": 15491,
+        "path": "app/infrastructure/prompt_registry.py",
+        "sha256": "b33428fe85ac9b28b48bf332749c5aab0d46350062f2a1d51e4efd17dd3a2743"
+      },
+      {
+        "bytes": 7064,
+        "path": "app/infrastructure/prompt_release.py",
+        "sha256": "fe0967f07255ba6b76030c56f8d20e7cd7a30f6f72e53f05d6707e5ec54c4bba"
+      },
+      {
+        "bytes": 24,
+        "path": "app/infrastructure/queue/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 3403,
+        "path": "app/infrastructure/queue/archive.py",
+        "sha256": "0d2b60cf8c9236930d0aa96c17596b34b20bc1d578b7bb78a5af3b5bd6e78083"
+      },
+      {
+        "bytes": 8507,
+        "path": "app/infrastructure/queue/maintenance.py",
+        "sha256": "1e4ed83814da8601703d0f759c0347021b44438b7d0aaf05a069a5d07369a9ec"
+      },
+      {
+        "bytes": 26401,
+        "path": "app/infrastructure/queue/redis_stream_queue.py",
+        "sha256": "238e256b9afd0c380a0f03a712a5f2f7ca9c259d961b39400fbb606c407dad1e"
+      },
+      {
+        "bytes": 24,
+        "path": "app/infrastructure/rag/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 11515,
+        "path": "app/infrastructure/rag/category_knowledge.py",
+        "sha256": "6bc6a34d39a7d0b0d67606f6aa344fd73d858266447ae77c31ca2fcf73fe6832"
+      },
+      {
+        "bytes": 5526,
+        "path": "app/infrastructure/rag/knowledge_retrieval.py",
+        "sha256": "1f866b835cd9e594d123bd378c5e81f503a52a66a9c943dffa9c96f9b93c791b"
+      },
+      {
+        "bytes": 24,
+        "path": "app/infrastructure/rerank/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 439,
+        "path": "app/infrastructure/rerank/factory.py",
+        "sha256": "64f0d3d2f327c01ee55a472c971b9a0c1ed923a3a649b9ab137382059710162d"
+      },
+      {
+        "bytes": 7971,
+        "path": "app/infrastructure/rerank/http_reranker.py",
+        "sha256": "ef157e8fdf6a64aa3c313cf524e03fe9dbdc55c6a829f7d6b84e2dd60c427700"
+      },
+      {
+        "bytes": 8938,
+        "path": "app/infrastructure/resilience.py",
+        "sha256": "97efc57ebd59200f7d002d10f48544f231cfba8f1057657bcebe46f7d15a274a"
+      },
+      {
+        "bytes": 7380,
+        "path": "app/infrastructure/retrieval/bm25.py",
+        "sha256": "788f2ce69673d61591f5bca42fada7d4c881aaa5bd40fd2ff702e0e1d702fb6b"
+      },
+      {
+        "bytes": 4792,
+        "path": "app/infrastructure/retrieval_evaluation_store.py",
+        "sha256": "458e8a984b9e7a55c5b284d8f2edb1327010b5456e29ebf82cd5422720246281"
+      },
+      {
+        "bytes": 603,
+        "path": "app/infrastructure/runtime_version.py",
+        "sha256": "fcec7aa7f165552da39e911240151e334e3e7cec5efbdd7a075e07f0efaa19a1"
+      },
+      {
+        "bytes": 905,
+        "path": "app/infrastructure/security/__init__.py",
+        "sha256": "916cca36c5608ea89a62c3ca413081a5262880cbe42d663d0a017c191e5c2472"
+      },
+      {
+        "bytes": 2038,
+        "path": "app/infrastructure/security/content_filter.py",
+        "sha256": "373565fd7a7f37422e3d330c0647457ad03c5d9cd37e4a4d7412d709aaa28f53"
+      },
+      {
+        "bytes": 2241,
+        "path": "app/infrastructure/security/output_guard.py",
+        "sha256": "0f46a53c6a9740b75fa7d97c7e988f5e8e85f071eca51cd0f26f44230f9c9053"
+      },
+      {
+        "bytes": 20776,
+        "path": "app/infrastructure/semantic_memory.py",
+        "sha256": "f074f89d5e58cdfae86f509745c0de91be9f62524e26a0d779adfb304651ab5a"
+      },
+      {
+        "bytes": 17417,
+        "path": "app/infrastructure/settings.py",
+        "sha256": "3056ed2fd48d194a678627653f1b4694231e5381010d470dc456ff418ca5786b"
+      },
+      {
+        "bytes": 4675,
+        "path": "app/infrastructure/shared_breaker.py",
+        "sha256": "f89821ec11677ea1accefc1bfc9468bd2dffa5e69517bc41b972aa0896324997"
+      },
+      {
+        "bytes": 9356,
+        "path": "app/infrastructure/shared_throttle.py",
+        "sha256": "d23b90b5271d404355287345d176868ac62032a1c6cc10912335bceb78ffda66"
+      },
+      {
+        "bytes": 20381,
+        "path": "app/infrastructure/shopping_forms.py",
+        "sha256": "c255f7dbae4e52b765716a9c3a3757acc9454c4f6e1ff0efa19c6903e9ac9bde"
+      },
+      {
+        "bytes": 2862,
+        "path": "app/infrastructure/strategy_extractor.py",
+        "sha256": "63b8d8df2700052d647abd55fea3bea6a53735844d80db214835314c6b2d1649"
+      },
+      {
+        "bytes": 1919,
+        "path": "app/infrastructure/throttle.py",
+        "sha256": "d2aa69e5c838c65d538a9cbe00fe043e7dff8452fa5a40126427a8a7dcaf4287"
+      },
+      {
+        "bytes": 5444,
+        "path": "app/infrastructure/tool_product_view.py",
+        "sha256": "0a72a97b96e74bc91a15e4f98ff24e60630f2d04766cdc5d3b83dfce3cd364b9"
+      },
+      {
+        "bytes": 22888,
+        "path": "app/infrastructure/tracing.py",
+        "sha256": "ca31882b20002983108d9b123d8543e8077b456af435f9c24e1007f09aeeec89"
+      },
+      {
+        "bytes": 1125,
+        "path": "app/infrastructure/transient.py",
+        "sha256": "0c914c13c4b17dfc16ec05df6255967cdcffc6a43541e2a3c7d65390748eb51b"
+      },
+      {
+        "bytes": 24,
+        "path": "app/infrastructure/vector/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 1167,
+        "path": "app/infrastructure/vector/embedding_identity.py",
+        "sha256": "9a51edac81212d3a1ce000cebed4f8b7410f08899354c1913bbfb0a32505b59c"
+      },
+      {
+        "bytes": 3272,
+        "path": "app/infrastructure/vector/index_bootstrap.py",
+        "sha256": "6f7f7059217b845ceb79afde84af57330bb9168842761615071bc0540a5b5107"
+      },
+      {
+        "bytes": 5333,
+        "path": "app/infrastructure/vector/qdrant_product_index.py",
+        "sha256": "66428e356f364806ad6dde9c361738cc099a57cb76091e8c67c4f3fee8f2e037"
+      },
+      {
+        "bytes": 11854,
+        "path": "app/infrastructure/visible_evidence.py",
+        "sha256": "8dd50703cceb951da11633c5fac8c6bda60a3466d4d35ceb132b7b79b54f61b8"
+      },
+      {
+        "bytes": 24,
+        "path": "app/presentation/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 13005,
+        "path": "app/presentation/ag_ui.py",
+        "sha256": "785f0c0f70343fdfa5eb0edb6c94af52d27c3bedb094415a944c4c2432eaa3dd"
+      },
+      {
+        "bytes": 180,
+        "path": "app/presentation/ag_ui_runtime.py",
+        "sha256": "fd72652eebc6edb3800b982f5adfcb8c8499076bd8b5b61d59fc5ade0a9d3862"
+      },
+      {
+        "bytes": 215095,
+        "path": "app/presentation/assets/product-media-v1.json",
+        "sha256": "261826d094c24045d4a1d29ee35b29c6fd6798cff15d3bf3bcb676ffbc1e7413"
+      },
+      {
+        "bytes": 6313,
+        "path": "app/presentation/automations.py",
+        "sha256": "791c775c360b30fa7820aca44ef7dc43c99b1da2dfa3a94fb5f384fdeb16e0aa"
+      },
+      {
+        "bytes": 6299,
+        "path": "app/presentation/buyer_workspace.py",
+        "sha256": "6cd66ef55006664aa399de2ac31cf8bd7c137281f24a8f1d10208fdf8043b24e"
+      },
+      {
+        "bytes": 4483,
+        "path": "app/presentation/confirmations.py",
+        "sha256": "811bcb0bd45ef42c36a6b426ed215e3722bb68a8fd92bcfd40f465c4641750a9"
+      },
+      {
+        "bytes": 3083,
+        "path": "app/presentation/connection.py",
+        "sha256": "e51de116d759cd8549eb85fbcb52868d4d8f8374c806a4294bef110d56c7c5b0"
+      },
+      {
+        "bytes": 2057,
+        "path": "app/presentation/context_workspace.py",
+        "sha256": "48590d0712152ae3c3ba1904b454a6f993b3965360e3081a84d9d7e7f9c7d807"
+      },
+      {
+        "bytes": 1030,
+        "path": "app/presentation/dto.py",
+        "sha256": "6a9b2bc8df63d0ba9b8ee0b05909cc2e9730d99516259f266097ea8ab6af1554"
+      },
+      {
+        "bytes": 1505,
+        "path": "app/presentation/favorites.py",
+        "sha256": "3505bffe7860e979604de457cb438673cb16a520b7d3d08c23b407f612153712"
+      },
+      {
+        "bytes": 4508,
+        "path": "app/presentation/identity.py",
+        "sha256": "8384adcdb9860269f8cdcf19853e08e57f457da80e06fd4125163486d604e166"
+      },
+      {
+        "bytes": 8662,
+        "path": "app/presentation/model_workspace.py",
+        "sha256": "dd6053cabfb3bbbb23e64e271ae5818eff81a6b0ab585ec25a2403254d23d934"
+      },
+      {
+        "bytes": 679,
+        "path": "app/presentation/product_media.py",
+        "sha256": "e0a0ae81b41aa24ae1eb9a2ed2e67e602af3e2d6ba8451f0f945d4d1b71c87fc"
+      },
+      {
+        "bytes": 14095,
+        "path": "app/presentation/retrieval_evaluation.py",
+        "sha256": "8fe930115574b13d0d7425b506f06246dc45373bacca0759bda8796ce89e1c84"
+      },
+      {
+        "bytes": 18031,
+        "path": "app/presentation/server.py",
+        "sha256": "e70a1fe7870f0e6cbe99ec72a8c11cebbddaf34d35ec427296ca8557e1d7db97"
+      },
+      {
+        "bytes": 3479,
+        "path": "app/presentation/shopping_forms.py",
+        "sha256": "88fac69003c715c1c43510ad7a5ee057045b752c00bdc12c3a780722423a51a0"
+      },
+      {
+        "bytes": 3941,
+        "path": "app/worker.py",
+        "sha256": "e9d7f3013f59e7793dca19657b51b5049b9570c4a1c1c6af4d60e23321554eca"
+      },
+      {
+        "bytes": 8192,
+        "path": "docker/docker-compose.yaml",
+        "sha256": "4b47577104c9d50aa4c5cc8a3179732686350145009f471b1e9ed79a297c8d6c"
+      },
+      {
+        "bytes": 157429,
+        "path": "frontend/package-lock.json",
+        "sha256": "5715a9f0fd438ef7e36609949bc9b9856cf4a6948489821de0045daaf6cf8431"
+      },
+      {
+        "bytes": 734,
+        "path": "frontend/package.json",
+        "sha256": "c2e3247413945b6d2f602883f65bc30c59672bf11a176daf24be9f18a4ea6d45"
+      },
+      {
+        "bytes": 37925,
+        "path": "frontend/src/App.tsx",
+        "sha256": "70b8f75bc86e8f6e6e1eda4e4c6046f1ef1a3081c5b54c010f3eefc726f3a76a"
+      },
+      {
+        "bytes": 2020,
+        "path": "frontend/src/RetrievalEvaluationPage.tsx",
+        "sha256": "e837e7636524f06db64676668446d1213d92f5fd8c711333e2f14d3732db404e"
+      },
+      {
+        "bytes": 37157,
+        "path": "frontend/src/components/Automations.tsx",
+        "sha256": "2b9ab54556799356d7c64248207983bd12d4fc3a4f9b0c46b50e7f47baa49b72"
+      },
+      {
+        "bytes": 13493,
+        "path": "frontend/src/components/BuyerWorkspace.tsx",
+        "sha256": "7ce9c66f261d32d7802aefbc80873296b7cc47792753e8be2d909c3048c69894"
+      },
+      {
+        "bytes": 3659,
+        "path": "frontend/src/components/CatalogMedia.tsx",
+        "sha256": "65deedb47d9583bd11bc6893d6fc6b30be31fa8df257ceb42331742dfa472e26"
+      },
+      {
+        "bytes": 11196,
+        "path": "frontend/src/components/ConfirmationCards.tsx",
+        "sha256": "f998a512e372ceaf93057e681bf71126f9e9a112ed0d8999da9c014bc3ca53ed"
+      },
+      {
+        "bytes": 10701,
+        "path": "frontend/src/components/ContextWorkspace.tsx",
+        "sha256": "3e0be8a4da0af1306960d5817c00718dfe2c264e314bc327321c2097fc152185"
+      },
+      {
+        "bytes": 2377,
+        "path": "frontend/src/components/ConversationTurns.tsx",
+        "sha256": "65426d22e4f4171e325bf577379b6b13d60eadbd90d902c9d2ee94d94f82b922"
+      },
+      {
+        "bytes": 2265,
+        "path": "frontend/src/components/EventTimeline.tsx",
+        "sha256": "c6bab5bcd909e89f3b3aeb97e285804d577db819656c2f4141229638c87cd001"
+      },
+      {
+        "bytes": 7051,
+        "path": "frontend/src/components/ExecutionTrace.tsx",
+        "sha256": "cb8d63785a6f4ab68819c648399d69759bce23ec656be64cdec486fa8990962a"
+      },
+      {
+        "bytes": 1800,
+        "path": "frontend/src/components/FavoritesList.tsx",
+        "sha256": "51ab5acc3951d539f29eec185431d347022f923df3417c75ef8500752d08aeac"
+      },
+      {
+        "bytes": 5096,
+        "path": "frontend/src/components/HistorySearch.tsx",
+        "sha256": "99b60ec1d8ac4f9f1a1c1cb2988c3b50c54be7260d935c5c16f42ba18ca9fa4b"
+      },
+      {
+        "bytes": 2137,
+        "path": "frontend/src/components/Icon.tsx",
+        "sha256": "1ab3f9cc3357535587bd88cad1de21f71bf373833dadfc262783b176b2514f87"
+      },
+      {
+        "bytes": 1899,
+        "path": "frontend/src/components/Markdown.tsx",
+        "sha256": "e18e1505d173436ffa6f8ff065a56568b8b7bdc91509110efa2c32b26a1a38c7"
+      },
+      {
+        "bytes": 2594,
+        "path": "frontend/src/components/Modal.tsx",
+        "sha256": "fdcf76b8f1bff7d407103e1581658541e985005da28d39169db9a9c02351eb04"
+      },
+      {
+        "bytes": 48879,
+        "path": "frontend/src/components/ModelPicker.tsx",
+        "sha256": "223e54ba481f2e2d2f3c52808109280f0be14f15d3bbc13bacfb5ca3a0faf774"
+      },
+      {
+        "bytes": 5769,
+        "path": "frontend/src/components/MyOrders.tsx",
+        "sha256": "838c76f20d721a672e04be901f35cc2d1753d38320dc44b5fc056397bdda5559"
+      },
+      {
+        "bytes": 8053,
+        "path": "frontend/src/components/OrderIntentForm.tsx",
+        "sha256": "f184b1d8383e66ac7becf5eec263394bbc2e3676ceeb74503070d30cc3945205"
+      },
+      {
+        "bytes": 5952,
+        "path": "frontend/src/components/ProductCards.tsx",
+        "sha256": "edb56ddd3a8ddcba8fff6d180d403a411ccb222e0f5120545d2b3017cccea62b"
+      },
+      {
+        "bytes": 2878,
+        "path": "frontend/src/components/ProductComparison.tsx",
+        "sha256": "66af7b1570578c3486a3d3f99f3e86ebe2036899d162e6f7fd52c720c111df71"
+      },
+      {
+        "bytes": 6589,
+        "path": "frontend/src/components/ProductDetail.tsx",
+        "sha256": "979b670a856a3860d3b92fdc048cfe92ecbafae6969334b621e83551200aca76"
+      },
+      {
+        "bytes": 1797,
+        "path": "frontend/src/components/ProductHistory.tsx",
+        "sha256": "7a836b14aca5c2fe6a74bfce8569b9a950d9aec401f32786165fc54c78a9b99c"
+      },
+      {
+        "bytes": 17145,
+        "path": "frontend/src/components/RetrievalEvaluation.tsx",
+        "sha256": "5c4dd04bcf121edec1ceef1708d5d96922caa2a5866f6bc5cfa8e0b5dab569ab"
+      },
+      {
+        "bytes": 12595,
+        "path": "frontend/src/components/ShoppingForm.tsx",
+        "sha256": "c80edf14fdcb808e5afebbd0ddd6a8dd3d46d475995159277b38c87c2c1d4154"
+      },
+      {
+        "bytes": 3491,
+        "path": "frontend/src/components/ShoppingPlans.tsx",
+        "sha256": "88ce6b8e3753b0a850d1babb46d9d60b8bff552572258377f803e8d6671ef76c"
+      },
+      {
+        "bytes": 6507,
+        "path": "frontend/src/components/SkillQueryInput.tsx",
+        "sha256": "d0069a0fe394bf9e126062cd8ac0483707cf47ff486f6ec200e8ef1dea5bfed7"
+      },
+      {
+        "bytes": 1578,
+        "path": "frontend/src/components/ToolApprovalCards.tsx",
+        "sha256": "700275937e505816840790ed60d18a1aaa8fba25008dd8874f488ba12ce5e7cd"
+      },
+      {
+        "bytes": 4411,
+        "path": "frontend/src/components/ToolProductResult.tsx",
+        "sha256": "e37b57df55203fb340f13da19e25cb1dd8d24c5e597fe613cccb841159ee2620"
+      },
+      {
+        "bytes": 14416,
+        "path": "frontend/src/components/automations.css",
+        "sha256": "e98719766bb81dc7ffebccb01e7d2072938b737e03be6d1e4d2ba66bf078db4c"
+      },
+      {
+        "bytes": 10944,
+        "path": "frontend/src/components/buyerWorkspace.css",
+        "sha256": "d640caedc3a4fcd4a7eaa29f3300dc3796dee70f193f5a15d7453155376254bf"
+      },
+      {
+        "bytes": 4784,
+        "path": "frontend/src/components/compactProductCards.css",
+        "sha256": "a25903b376ea385584d4154d763e0006ba495f90c70d6a45c9c9a9d09f799ab2"
+      },
+      {
+        "bytes": 8429,
+        "path": "frontend/src/components/confirmations.css",
+        "sha256": "4a713ea9d39b3c4e94902daf14464a911d2573b5fa3ba9af28bb3d9094586b85"
+      },
+      {
+        "bytes": 5412,
+        "path": "frontend/src/components/contextWorkspace.css",
+        "sha256": "2beb23a54d53b50c427e182a6c79c14451432d7c19dbe2b3632c5cf42c2e7f90"
+      },
+      {
+        "bytes": 2345,
+        "path": "frontend/src/components/conversationDensity.css",
+        "sha256": "20f014c68e814f380823ac904a7aa69387d4a3e87cd3d92a2d41c0bbbf3dbf6c"
+      },
+      {
+        "bytes": 5779,
+        "path": "frontend/src/components/executionTrace.css",
+        "sha256": "a34fd67a90fb14fac1d81ca10541eb71e310175968944faa587aa82024f319aa"
+      },
+      {
+        "bytes": 4719,
+        "path": "frontend/src/components/historySearch.css",
+        "sha256": "0239912107193294b9ff94dd0a042ce8c30191337c8815d3d452e5d5958ff3be"
+      },
+      {
+        "bytes": 24104,
+        "path": "frontend/src/components/modelPicker.css",
+        "sha256": "b26ce94a2fc6decd597ff14d9f77b4fadc4bc7b3a18e9d98899f11d021f2112a"
+      },
+      {
+        "bytes": 8499,
+        "path": "frontend/src/components/myOrders.css",
+        "sha256": "a8059133e9a751ee73de075f57e3fb0508132744f668c813117c6afdcd83f087"
+      },
+      {
+        "bytes": 6861,
+        "path": "frontend/src/components/productDetail.css",
+        "sha256": "f0e7d8cd6f34aa83f53bc4d43169a8633e5ff5997c727cab42f447285aefbe8a"
+      },
+      {
+        "bytes": 9033,
+        "path": "frontend/src/components/retrievalEvaluation.css",
+        "sha256": "a82608579217c11074d0d80cb15ea432a137b56be347b44b2601f30df13135b3"
+      },
+      {
+        "bytes": 2091,
+        "path": "frontend/src/components/shoppingForm.css",
+        "sha256": "7b393af71ac26e61cbe45da77974a1095d6c02d1c18eb6f2fe7023065356118a"
+      },
+      {
+        "bytes": 6256,
+        "path": "frontend/src/components/shoppingPlans.css",
+        "sha256": "dc7c54ef5cce7f8adc7e051215b35e681bf062f48c8b38e23357160ec3c77bde"
+      },
+      {
+        "bytes": 1620,
+        "path": "frontend/src/hooks/useCommerceAgent.ts",
+        "sha256": "d5a77d37854321aaf722a7f7ea3a7f3707103f610425c4247de9f56b51330884"
+      },
+      {
+        "bytes": 2957,
+        "path": "frontend/src/lib/activities.ts",
+        "sha256": "8334f299d949bbec2bbb548d164c0ea2272ad3c386ff85b2adad93732c6f9640"
+      },
+      {
+        "bytes": 44707,
+        "path": "frontend/src/lib/commerceClient.ts",
+        "sha256": "8896acf1b28b29691b90c5f6f3f81c1be9ec6db505714d3513bb1b910ee94417"
+      },
+      {
+        "bytes": 3956,
+        "path": "frontend/src/lib/confirmations.ts",
+        "sha256": "c10e5ea84d8f368fa4583f6ef7326dcbf4ba4be1df5b4a95789ee31435a24619"
+      },
+      {
+        "bytes": 3777,
+        "path": "frontend/src/lib/modelCatalog.ts",
+        "sha256": "5a1d5080760e3959d2876b3710a0c3ea9f92d4c18eff5c7b6e30a1db03cd540c"
+      },
+      {
+        "bytes": 5689,
+        "path": "frontend/src/lib/recoveringFetch.ts",
+        "sha256": "1f1f4ee1f0ef15f7e6ffe411c004bc2b8e82d3ed4d61427b44f7f1e2ba1a43fc"
+      },
+      {
+        "bytes": 3718,
+        "path": "frontend/src/lib/retrievalEvaluation.ts",
+        "sha256": "af50213495bd4cb19f0ff39ec371d8f6749f9819f3e11634ad545c247c1cd1ae"
+      },
+      {
+        "bytes": 4293,
+        "path": "frontend/src/lib/skills.ts",
+        "sha256": "847c0ec6b9eda92220b3d5be3b5ef88a75a22694531fd714a27338422addbdeb"
+      },
+      {
+        "bytes": 426,
+        "path": "frontend/src/main.tsx",
+        "sha256": "13accc51d148a755c6bc55fe5722683433296b0ae73178e065f5e0ed409090cb"
+      },
+      {
+        "bytes": 1017,
+        "path": "frontend/src/retrievalEvaluationPage.css",
+        "sha256": "6e4b76958c3bc60a02057eb1290534714b051ee51167671b09da4695be0fd8e7"
+      },
+      {
+        "bytes": 75697,
+        "path": "frontend/src/styles.css",
+        "sha256": "d3fb9861dcaf0f0a6006f1a4451dc66e0e57bce4fc179b90bb3d214516c80e30"
+      },
+      {
+        "bytes": 5096,
+        "path": "frontend/src/types.ts",
+        "sha256": "008ef257fe703dff3832022aa44a05fa2261aa865e704ab22a04532ca1ad2560"
+      },
+      {
+        "bytes": 8716,
+        "path": "frontend/tests/activities.test.tsx",
+        "sha256": "77fa19dc707ddff1d8cb0ff2be592a4512a1949e892e3d8835aedb53374b6577"
+      },
+      {
+        "bytes": 10869,
+        "path": "frontend/tests/automations.test.tsx",
+        "sha256": "2013679d9755e15408dfeb99d6a91de54552c243426d3a970c39fd2853048a1d"
+      },
+      {
+        "bytes": 16956,
+        "path": "frontend/tests/buyerWorkspace.test.tsx",
+        "sha256": "9dcf25d6544a6151f8b99cb4edbe97321f0dd2b625b7ec1f63a488c3428a77de"
+      },
+      {
+        "bytes": 2444,
+        "path": "frontend/tests/catalogMedia.test.tsx",
+        "sha256": "c1c9fcc3d972ba9be789c9c087cd32cbec434252197892e5435291a696e8cb53"
+      },
+      {
+        "bytes": 10229,
+        "path": "frontend/tests/commerceClient.test.ts",
+        "sha256": "cc505022e4fcb4247c6f5531d49c8d0c6c2c1968aa3d0ad2e424497dd523c7cd"
+      },
+      {
+        "bytes": 7703,
+        "path": "frontend/tests/confirmationCards.test.tsx",
+        "sha256": "749063d36e2672720854a83ad0309088c90c8f4e22670baf29582e46b9928746"
+      },
+      {
+        "bytes": 9801,
+        "path": "frontend/tests/confirmations.test.ts",
+        "sha256": "acf2756d15dc8ff7aad3f4e958e4dee1914c31a01457e2f5801458cf41ad26dd"
+      },
+      {
+        "bytes": 11121,
+        "path": "frontend/tests/contextWorkspace.test.tsx",
+        "sha256": "c6090f9c680824c80f71d57e3b911641f74131e071d8c74707dc2323c447bd52"
+      },
+      {
+        "bytes": 13395,
+        "path": "frontend/tests/conversationDensity.test.tsx",
+        "sha256": "cf82b7a8b7ef9211b98173984a8a550c1d9dd322a72511e4ef4543e9e6d0dded"
+      },
+      {
+        "bytes": 10416,
+        "path": "frontend/tests/historySearch.test.tsx",
+        "sha256": "74dbe0db9b8ee6bf1785f3047103b88117876579c94aedd05968e4eb6b852073"
+      },
+      {
+        "bytes": 53307,
+        "path": "frontend/tests/modelPicker.test.tsx",
+        "sha256": "a04376b5001d23ff330cfe4c19161d1fe0087c862eab218daf675d2c157fc69f"
+      },
+      {
+        "bytes": 4072,
+        "path": "frontend/tests/myOrders.test.tsx",
+        "sha256": "32c8eb54254c655939d9a8a230ccd3f313d2f3fe1326146f27eb5297c12f2730"
+      },
+      {
+        "bytes": 6120,
+        "path": "frontend/tests/productContract.test.ts",
+        "sha256": "9ba8d527ede617f84f4fd4bf2f6a616b930086ff1a0c97653cd0d930718362cb"
+      },
+      {
+        "bytes": 8770,
+        "path": "frontend/tests/retrievalEvaluation.test.tsx",
+        "sha256": "40f2c6e777f632168e3278660abe8f1b6d2707657eec83ad4bfd9675269a21b8"
+      },
+      {
+        "bytes": 22871,
+        "path": "frontend/tests/runRecovery.test.ts",
+        "sha256": "f848885e9e5c6da930d2b63277eda8fb4f18d88b758a84746cfa0b8373df9302"
+      },
+      {
+        "bytes": 10006,
+        "path": "frontend/tests/shoppingForm.test.tsx",
+        "sha256": "a4427b6ada58621ae9f3a67350cc021fb8febf99e0754035b5bd70b1257626f4"
+      },
+      {
+        "bytes": 12680,
+        "path": "frontend/tests/shoppingPlans.test.tsx",
+        "sha256": "45dd171d81ae6bc1b787055c85991a177311caf28cb3797d9cb7d269f0416781"
+      },
+      {
+        "bytes": 10760,
+        "path": "frontend/tests/skillSlashInteraction.test.tsx",
+        "sha256": "6de9a0fe69491521f8cdef9979341b548b071afcf58f5e3500bf927d3c5b5887"
+      },
+      {
+        "bytes": 1168,
+        "path": "frontend/tests/toolApprovals.test.tsx",
+        "sha256": "9f551cc75e44a8ff3205ab21c4390167d8aa6b7db2f8f104ac80a6c1748d960d"
+      },
+      {
+        "bytes": 526,
+        "path": "frontend/tsconfig.json",
+        "sha256": "5ef18e1e733ca6998c62ab11be2e7a86e71b0e3f66024c9c0d0ed10c684b876b"
+      },
+      {
+        "bytes": 771,
+        "path": "frontend/vite.config.ts",
+        "sha256": "fd59f9656e47de378dfe38c7bda6bae8ee881ca44b67f406a3bda4733a57b249"
+      },
+      {
+        "bytes": 1256,
+        "path": "pyproject.toml",
+        "sha256": "3a053cdcd2383af55a5c128cc19a6f3bc6b0bf5179da59c2c2c431397c7bd706"
+      },
+      {
+        "bytes": 309,
+        "path": "scripts/__init__.py",
+        "sha256": "39245db74a9d4792ced414285f7656ba65e3fb19401f6305af4c2cd353ffbd03"
+      },
+      {
+        "bytes": 2101,
+        "path": "scripts/acp_sandbox.py",
+        "sha256": "d89100f378e128edd7ae14921cc0af5ccfc8998833a5a844c3587eaac319a742"
+      },
+      {
+        "bytes": 3714,
+        "path": "scripts/build_product_media.py",
+        "sha256": "e6d3a6295b7a3177e0b1ec929cf6b544f3986a66cf14220f3612b0636a7a7d43"
+      },
+      {
+        "bytes": 2512,
+        "path": "scripts/capabilities.py",
+        "sha256": "01a392c20399b1a4bcb7cd16f701a0305966679f8e44d4fcc41c1e49e7d0ebea"
+      },
+      {
+        "bytes": 23451,
+        "path": "scripts/catalog_multilingual_data.py",
+        "sha256": "6eaf3d2a19372b1c0a33ab8f1f47bb3dbf4e2e7b32717c9840819671e8dbdb46"
+      },
+      {
+        "bytes": 797,
+        "path": "scripts/eval/__init__.py",
+        "sha256": "55599849189d3288bb7023fd304f65a932f596419525ae9156c286f3b76551e6"
+      },
+      {
+        "bytes": 70,
+        "path": "scripts/eval/baselines/__init__.py",
+        "sha256": "d761d48dcb5006750f8173c41f38a110210e6ee7dd13518021d882e63b0ade0d"
+      },
+      {
+        "bytes": 4157,
+        "path": "scripts/eval/baselines/lookup_v1.py",
+        "sha256": "0fe96f48ebbe359e64880a9c12d18afbc2dd735780db5458d51b8084bccf0349"
+      },
+      {
+        "bytes": 4030,
+        "path": "scripts/eval/baselines/products_v1.py",
+        "sha256": "441fd96261190b3e92384c38f725e822d7d7663ea67b4d4d2994cc9f3174d857"
+      },
+      {
+        "bytes": 15560,
+        "path": "scripts/eval/build_skill_cases.py",
+        "sha256": "92e8117302d3f4c4b524b17561761f555a32002377489bccf9a42c85cb44511a"
+      },
+      {
+        "bytes": 2592,
+        "path": "scripts/eval/compare_lexical.py",
+        "sha256": "3738ff89347f01dc993205d297fedb113b809b9af5df2e58d512f27e60545421"
+      },
+      {
+        "bytes": 5439,
+        "path": "scripts/eval/context_cases.py",
+        "sha256": "864e8afb563f32bfcd96558c68057dfda45181011fd3780d0788b4b69bfd66e5"
+      },
+      {
+        "bytes": 4412,
+        "path": "scripts/eval/context_cases_v2.py",
+        "sha256": "b11d1c6e4a066108c86bb6ba46f7196a03e65ea7378dc0b4e9592bce1cc60741"
+      },
+      {
+        "bytes": 3699,
+        "path": "scripts/eval/contracts.py",
+        "sha256": "fc5aaacf390b8abf064c5c624ca825116cd2c9f109ac1dee07ff23352cf630af"
+      },
+      {
+        "bytes": 5379,
+        "path": "scripts/eval/data_quality.py",
+        "sha256": "4bd84ce8e923c712c7ab2fdb8ac6f6d2ccbb8bdd78ed2947b20f3c46651d30db"
+      },
+      {
+        "bytes": 12399,
+        "path": "scripts/eval/eval_quality.py",
+        "sha256": "62ca5b8cec3048a61b740d8f59a6e5e0998acbe5a626ebf70d4db17018c1a913"
+      },
+      {
+        "bytes": 13290,
+        "path": "scripts/eval/evidence.py",
+        "sha256": "2f6bf0cde440683d0a974afafa6a2c5e67f0c36e1b4e06dfa0087ecc920ae525"
+      },
+      {
+        "bytes": 13103,
+        "path": "scripts/eval/feedback.py",
+        "sha256": "ddee64abd5cd59c96caaab204c537cf410f588e2f2ce054d587398420bd0b0f9"
+      },
+      {
+        "bytes": 15818,
+        "path": "scripts/eval/full_catalog_retrieval.py",
+        "sha256": "4bae8fbde3ccbfb45b68ccb02f95ade96ace25983fcf599524a91aba4977b9dc"
+      },
+      {
+        "bytes": 2467,
+        "path": "scripts/eval/hard_constraints.py",
+        "sha256": "a253cd4979a2e769447530f6651a449f9c1e0be9af3707371386fcb47d421865"
+      },
+      {
+        "bytes": 96,
+        "path": "scripts/eval/harness/__init__.py",
+        "sha256": "e878c9f324375449e2cb43ca03c1d9345d3293a8aabc76976a82853a05152e9a"
+      },
+      {
+        "bytes": 9125,
+        "path": "scripts/eval/harness/__main__.py",
+        "sha256": "5947ae028fb6c0564760313ffbb4adc56d9531d2013677b38af60cc26f015fb1"
+      },
+      {
+        "bytes": 14249,
+        "path": "scripts/eval/harness/cache_replay.py",
+        "sha256": "de405efede16f306154a29ed8ff03f4e97526fdd071f38f4adfae0408d2e9178"
+      },
+      {
+        "bytes": 7617,
+        "path": "scripts/eval/harness/contracts.py",
+        "sha256": "f303f721474e27d12310132491f558b317f11c85883ef88dc9c561acc8814677"
+      },
+      {
+        "bytes": 16895,
+        "path": "scripts/eval/harness/metrics.py",
+        "sha256": "1a451fd9b36732d099ea2b770699783c8fb07f8a5ae56e4036d87ee33c6fedaa"
+      },
+      {
+        "bytes": 12406,
+        "path": "scripts/eval/harness/pruning_experiment.py",
+        "sha256": "c27aac8dcbc54c1558700fe11607b2872229bd5340c63b90a338e14e85596eab"
+      },
+      {
+        "bytes": 9066,
+        "path": "scripts/eval/harness/pruning_fixture.py",
+        "sha256": "a4dbb42edffa4ddb2a5e628a4c4f0d595af12ce8abca27c86f5ad84533880923"
+      },
+      {
+        "bytes": 9752,
+        "path": "scripts/eval/harness/pruning_report.py",
+        "sha256": "9881018da6c3ce3106e1b18d7cba4ba35cc7bc430183eb39280b91196e58919d"
+      },
+      {
+        "bytes": 16604,
+        "path": "scripts/eval/harness/report.py",
+        "sha256": "e8ff5f50dcd27923541502ce62bd142a4843ced086bb95a2488a17b294a85772"
+      },
+      {
+        "bytes": 12799,
+        "path": "scripts/eval/harness/runner.py",
+        "sha256": "8c97c62542401b14ab1499c9d6cdd22cc8f0df251624d43f363c1904a0697315"
+      },
+      {
+        "bytes": 18051,
+        "path": "scripts/eval/harness/workflows.py",
+        "sha256": "ee3c178eb467facb4d50eca87fdc03547aec0ebcf879956f23ac2af1459aff64"
+      },
+      {
+        "bytes": 9372,
+        "path": "scripts/eval/http_actions.py",
+        "sha256": "8e50f07378236d64937d71d084a216b4fa51f89c2dd9fbd8be075a9d56b09d20"
+      },
+      {
+        "bytes": 3925,
+        "path": "scripts/eval/knowledge_quality.py",
+        "sha256": "c15bfeeffa1fdeab69954667bd7732513f6cd0d837cdc6b872df4a964f3cf9f9"
+      },
+      {
+        "bytes": 4343,
+        "path": "scripts/eval/learning_import.py",
+        "sha256": "cb02e297cc6aca7620739910397681356661c8db29198c5e5a83959438d2da7f"
+      },
+      {
+        "bytes": 2795,
+        "path": "scripts/eval/local_multilingual_embedding.py",
+        "sha256": "c152c2716fa4156e72133c78769efa7b2ec3c829c5414fb98c3dfccffe0f94bc"
+      },
+      {
+        "bytes": 10784,
+        "path": "scripts/eval/metrics.py",
+        "sha256": "9d69e2a9d5e175165d8d0d819a30655d21eb6c777db22401823831440028b671"
+      },
+      {
+        "bytes": 2653,
+        "path": "scripts/eval/metrics_evidence.py",
+        "sha256": "28294b0c341fbe70a376d334e2779369752eda65fb6f8455c8263cb7a364c03b"
+      },
+      {
+        "bytes": 3794,
+        "path": "scripts/eval/package_context.py",
+        "sha256": "30e3477dc0e51145efb938948137a499c7495a6097c38ac75794f99f01ffdfa4"
+      },
+      {
+        "bytes": 15279,
+        "path": "scripts/eval/prompt_cache.py",
+        "sha256": "a7550efb8b08d1e732c236d3c9a24929aec8a0b1263fb78a2fe8c981858d657d"
+      },
+      {
+        "bytes": 17503,
+        "path": "scripts/eval/report_context.py",
+        "sha256": "6dbd0f9f6d435f1767a06ddb94567b79dd9d901f52df12155a2c19792dbb2049"
+      },
+      {
+        "bytes": 6145,
+        "path": "scripts/eval/report_prompt_cache.py",
+        "sha256": "8337200d211039cab2b94e066fbab42330415405d6273ce2c997d99f4caeba54"
+      },
+      {
+        "bytes": 3415,
+        "path": "scripts/eval/rescore_retrieval.py",
+        "sha256": "7794222b0e39fe23056c4ff5c01af67d38e3f3369782439d107aad9311405cc5"
+      },
+      {
+        "bytes": 22866,
+        "path": "scripts/eval/retrieval_live_pair.py",
+        "sha256": "e8d4386e88a07a8db7fe7fde7a3577154b452b4f8a1df893f94eb7e2377c0595"
+      },
+      {
+        "bytes": 11416,
+        "path": "scripts/eval/retrieval_multilingual.py",
+        "sha256": "1ee84fd8357876b490ea47774c6f80b1ab45648247bdf44349faccab6518e849"
+      },
+      {
+        "bytes": 23730,
+        "path": "scripts/eval/retrieval_optimization.py",
+        "sha256": "58ed54e227f684f5bb84e78c280f626f39d50ca953fa3bbf2afaedf49428f902"
+      },
+      {
+        "bytes": 3525,
+        "path": "scripts/eval/retrieval_stages.py",
+        "sha256": "bba2517eccc1bb080aa6589fd6b6c72d4ca53130524c6dfef119a483d23011b1"
+      },
+      {
+        "bytes": 11583,
+        "path": "scripts/eval/retrieval_standard.py",
+        "sha256": "68b0f304ee7e2b2082fd34d0964690130c3b98328c92089bbae280f75792c869"
+      },
+      {
+        "bytes": 18153,
+        "path": "scripts/eval/retrieval_threshold.py",
+        "sha256": "ba6601ce4aa0654d5a9d72abdc8132e0b23d6ee58f4f3a5373e553bed895f783"
+      },
+      {
+        "bytes": 9459,
+        "path": "scripts/eval/retrieval_upgrade.py",
+        "sha256": "03e4c9132a01512e33992754ae94dbea5ad9c4e5091b58868cba935c0b88fbf0"
+      },
+      {
+        "bytes": 12218,
+        "path": "scripts/eval/retrieval_v2.py",
+        "sha256": "b4c28285cb6d6e135284c6ab05d5d7c9fa897d41da3d5c94932ecd54f540fae4"
+      },
+      {
+        "bytes": 12772,
+        "path": "scripts/eval/run_category_recall.py",
+        "sha256": "f9ea0d17773c8434ab024812ccc6fe87ba473c84c30d95519b12aa58d51b4b16"
+      },
+      {
+        "bytes": 21098,
+        "path": "scripts/eval/run_context.py",
+        "sha256": "0fcafc71bcbd2fb931ef37de4e7a14c9b30638e26ae8617ba400bf12508c242a"
+      },
+      {
+        "bytes": 15491,
+        "path": "scripts/eval/run_learning.py",
+        "sha256": "38271620b5d3fe0e3dbd0c5b21c6e9c83e30f06a679a079de5cb0f490f7c2976"
+      },
+      {
+        "bytes": 11345,
+        "path": "scripts/eval/run_manifest.py",
+        "sha256": "584a48dfbee9a8418c98b25bf0aa9d2b5daf4cbd29ef99e78965d80c8c0ccdd2"
+      },
+      {
+        "bytes": 25566,
+        "path": "scripts/eval/run_product_recall.py",
+        "sha256": "8d129ef5d8dfa8406718a5f6d437308f0caaea6567184e2ae10871ea52d8ad4f"
+      },
+      {
+        "bytes": 12432,
+        "path": "scripts/eval/run_skill_suite.py",
+        "sha256": "535a159c2c7fa1188824188d48eadf589772f2b530c662b5f17767119df10508"
+      },
+      {
+        "bytes": 14247,
+        "path": "scripts/eval/skill_suite.py",
+        "sha256": "46ce1c14319baa93397e943cb27ec78678cbe94753c03d93bc847532b7890a4a"
+      },
+      {
+        "bytes": 6531,
+        "path": "scripts/eval/validate_datasets.py",
+        "sha256": "c261f2bcb705bd3f37dd1b003e08a86a0af1a81809203faa09c2ea0b46598074"
+      },
+      {
+        "bytes": 31556,
+        "path": "scripts/eval_regression.py",
+        "sha256": "b81b88b83d11dccf29c3588beb31821d577e332b0081fed7e728cf8c33863c8a"
+      },
+      {
+        "bytes": 2448,
+        "path": "scripts/evaluate_memory.py",
+        "sha256": "e56f260486703d5455d2dc4dbed447263c3064ded0e51aa306de6a3f622878cd"
+      },
+      {
+        "bytes": 16379,
+        "path": "scripts/generate_catalog_fixture.py",
+        "sha256": "b7d4e2ec662df4ae2fb47f50a4d532335e85bcab553c3019073cd34554f2e766"
+      },
+      {
+        "bytes": 5542,
+        "path": "scripts/generate_catalog_multilingual.py",
+        "sha256": "4c26e9f6ddfbb4398c13214c982c273782fed4100aba85e8cfa4b684e22d28d8"
+      },
+      {
+        "bytes": 24328,
+        "path": "scripts/generate_eval_v1.py",
+        "sha256": "410cd0e3d4a08a4297c46121737951af98e489152842e55c5ace3b775ed2d651"
+      },
+      {
+        "bytes": 9198,
+        "path": "scripts/generate_knowledge_fixture.py",
+        "sha256": "0a955f0c9cde2d7b02f8655b5436f54e4eb7459eaef1a221b60d3b8e27c5ae5e"
+      },
+      {
+        "bytes": 5553,
+        "path": "scripts/generate_retrieval_multilingual.py",
+        "sha256": "90312f53305fa525ae007bf2f4f340441b53bd6c10171dffe7b3e3e9e5462b38"
+      },
+      {
+        "bytes": 7822,
+        "path": "scripts/generate_retrieval_v2.py",
+        "sha256": "f9b9ecad72a76550ee18fdf668d0280a471826d0c9f3f45a863645f56528148f"
+      },
+      {
+        "bytes": 688,
+        "path": "scripts/issue_identity_token.py",
+        "sha256": "fffba772e1cba5e87b713dd02dcc67aa98ada3375cb13a934625b0f916b2d92c"
+      },
+      {
+        "bytes": 7893,
+        "path": "scripts/learning.py",
+        "sha256": "6f5cdcf0e6deaebe731383d2cff6dbe0c084505fdc051f7257076bec61975bef"
+      },
+      {
+        "bytes": 3289,
+        "path": "scripts/loadtest.py",
+        "sha256": "c79dd9126de76018f43fcc0e4ce42492971a0d1b1b1e5dd35b1721c78c86d450"
+      },
+      {
+        "bytes": 2801,
+        "path": "scripts/locustfile.py",
+        "sha256": "67e81bcfa361a257ddc57c74da7b8160422cf89ffb740760af90da7a22a0a114"
+      },
+      {
+        "bytes": 4777,
+        "path": "scripts/migrate_local_buyer.py",
+        "sha256": "5a5de29d6ce324c0a1f929c92b3f2f7f6e4f38b8e141652dd988913f554ddd2e"
+      },
+      {
+        "bytes": 3795,
+        "path": "scripts/model_preflight.py",
+        "sha256": "262bae11f023924220a5f446c18572ba39c32a1b57852efc9c91508e4751dcd9"
+      },
+      {
+        "bytes": 17462,
+        "path": "scripts/optimize_prompts.py",
+        "sha256": "f6825ba361fb23aebdedd0387213652bacf757324e443b337a165ddfe8ac430e"
+      },
+      {
+        "bytes": 2676,
+        "path": "scripts/prompt_release.py",
+        "sha256": "d982a47cb4c50c6500005ce56e540b4e645de3113362953f8d184193e0e763ab"
+      },
+      {
+        "bytes": 1556,
+        "path": "scripts/queue_maintenance.py",
+        "sha256": "40b4cee40d12a8459e3e1a2a1b3bff1441d6600b3660d5c06163592da043e8ce"
+      },
+      {
+        "bytes": 2455,
+        "path": "scripts/retrieval_preflight.py",
+        "sha256": "a6ef5d5d97b1374b7db506c1fde45949fc283fb186116e25031ca24dda094bdf"
+      },
+      {
+        "bytes": 6812,
+        "path": "scripts/retrieval_server.py",
+        "sha256": "efc0bc8b3fef4121dc8591c020dd4673cdd148dea2504764f01a70adf7b1aebe"
+      },
+      {
+        "bytes": 3727,
+        "path": "scripts/smoke_e2e.py",
+        "sha256": "61ed8f831a3141e5487c2bc40a53f3f1469cb16882422882266c6bb3ebee391a"
+      },
+      {
+        "bytes": 1738,
+        "path": "scripts/sync_product_vectors.py",
+        "sha256": "2af7a34a3a7313a212a673c4acb83509ad93c883e81e511684bf0c35f6a15498"
+      },
+      {
+        "bytes": 14541,
+        "path": "scripts/verify_ag_ui.py",
+        "sha256": "b15c0178200739dcc7d787af857a2f55f83c2fb00494ad982e5c3470aa609ce8"
+      },
+      {
+        "bytes": 14698,
+        "path": "scripts/verify_langfuse.py",
+        "sha256": "a40755fe7354f4030dcaa444b038d84cc19788dafe80ab7ea140400b8c7e698a"
+      },
+      {
+        "bytes": 5940,
+        "path": "scripts/verify_parallel.py",
+        "sha256": "ebf1771ec8247be2ff460fccd1de5414b6114801f2099cb2b6de063e7d7bc47c"
+      },
+      {
+        "bytes": 24,
+        "path": "tests/__init__.py",
+        "sha256": "8b084a9f378124b2b1a51563bf3c22444eb7ff33692017da28b2136ae56987ed"
+      },
+      {
+        "bytes": 4419,
+        "path": "tests/contracts/a2ui-v0.9/catalog.json",
+        "sha256": "43f7091b5d900a5520e243941dc125c22be7f066b92dd591e6ea9c6e6cb6d69f"
+      },
+      {
+        "bytes": 3092,
+        "path": "tests/contracts/a2ui-v0.9/client_to_server.json",
+        "sha256": "76c9a6f54e40bbcc1ed7b36b0d56563b82122ea7f9d8379787c4afcf29cc95e0"
+      },
+      {
+        "bytes": 5875,
+        "path": "tests/contracts/a2ui-v0.9/server_to_client.json",
+        "sha256": "77080edd7d15077e5d345682c7bedec27b59c6df13ed3a72fd3de66318acb2d6"
+      },
+      {
+        "bytes": 124581,
+        "path": "tests/contracts/acp-2026-04-17/checkout.json",
+        "sha256": "d0e4290617d66bf05d002b8ace388732be2b3eb9a92a1003db7a2daa1e0436f2"
+      },
+      {
+        "bytes": 5664,
+        "path": "tests/test_acp_sandbox.py",
+        "sha256": "6ea0ab3718d7959ddd6e29c5f5cb8c01b658ea628d621393afa87f99bfa35b87"
+      },
+      {
+        "bytes": 16326,
+        "path": "tests/test_ag_ui.py",
+        "sha256": "773ef18ca3b2f51fc966997c1463f6e315bce19933be838e44981cdb4655ac5d"
+      },
+      {
+        "bytes": 14059,
+        "path": "tests/test_ag_ui_activities.py",
+        "sha256": "6d352da74dfe854ecc5f86b537c3b31d0286507abbc77a3fafde0f087b3323c4"
+      },
+      {
+        "bytes": 8051,
+        "path": "tests/test_ag_ui_confirmations.py",
+        "sha256": "e06f50db0fc92013e6c45f5cd7088f3c86e2831329430bb8b5941ad4a86cfade"
+      },
+      {
+        "bytes": 17902,
+        "path": "tests/test_ag_ui_journal.py",
+        "sha256": "2ff3cba82264d3b9fd6f47989a5b2bd625f1972ea2ebf2ede8e11610e60ed857"
+      },
+      {
+        "bytes": 2493,
+        "path": "tests/test_ag_ui_journal_initialization.py",
+        "sha256": "66230f7a4aa7e603bc471d600a20c9e464e062f5d3f13c4bcac403e898f116b4"
+      },
+      {
+        "bytes": 12658,
+        "path": "tests/test_ag_ui_tool_products.py",
+        "sha256": "49a13b80cd4424091778724e58a717911e76127e06f87cc6ee1da39a5e78c547"
+      },
+      {
+        "bytes": 19051,
+        "path": "tests/test_automations.py",
+        "sha256": "f31346425c93d4bde4785f4d712249b149b51a49e708d75356a64f7f90e9f051"
+      },
+      {
+        "bytes": 4485,
+        "path": "tests/test_budget_settlement.py",
+        "sha256": "624c76bbfdae82cf2031bed572e69e3cafe27b00b4108061940d1b3505010899"
+      },
+      {
+        "bytes": 8624,
+        "path": "tests/test_buyer_skills.py",
+        "sha256": "adab290c43fd8e752c98e2ab993aa42c4522f14241885931caa1467b92daedd6"
+      },
+      {
+        "bytes": 12155,
+        "path": "tests/test_buyer_workspace.py",
+        "sha256": "9397c487fc96f4a4020089a30c3c63b8af2997d070e68d1cd39abccf3fee3e1f"
+      },
+      {
+        "bytes": 9909,
+        "path": "tests/test_cache_layout.py",
+        "sha256": "963207eaa34fd8f0d242a5dc9c2022283e227271a1471d658835a030229d55d5"
+      },
+      {
+        "bytes": 10621,
+        "path": "tests/test_capability_registry.py",
+        "sha256": "5dca771a0cd16c8bc19e7fa763ed04e04985d5cedeb7045650262cc3215fc10a"
+      },
+      {
+        "bytes": 1611,
+        "path": "tests/test_catalog_data_quality.py",
+        "sha256": "aa86aa6308b64a2792c3d4ebeea650b3db8ba609c714f96504e09f50ce6fb146"
+      },
+      {
+        "bytes": 3511,
+        "path": "tests/test_catalog_fixture.py",
+        "sha256": "b3c4b10ef593705448cc444288e058ee8f97095f40dc6004a10d57e4497fa0a6"
+      },
+      {
+        "bytes": 2016,
+        "path": "tests/test_catalog_media_manifest.py",
+        "sha256": "0d1601a15519a6faf1220307695291f7836d63291f2e29302ebca010be678a53"
+      },
+      {
+        "bytes": 9838,
+        "path": "tests/test_confirmation_routes.py",
+        "sha256": "6df39a02ec677566a291bb3b34772bac81848943ce7668aac1e83a767a1c397a"
+      },
+      {
+        "bytes": 12941,
+        "path": "tests/test_confirmation_service.py",
+        "sha256": "4ce0f1753d938983b08fd83491c3a2b7f47ea381b89a095eb3e7c95778f9d6dc"
+      },
+      {
+        "bytes": 16043,
+        "path": "tests/test_context_efficiency.py",
+        "sha256": "3bd233c7e6796c7922fd914dcd55c6591511cc8a2c7c28e3dfde9e616d3ad97e"
+      },
+      {
+        "bytes": 6959,
+        "path": "tests/test_context_evaluation_report.py",
+        "sha256": "104c4734176c1531cc6ecfd91010a827b898c56fa4f9ac835d95bbdbd2815c2c"
+      },
+      {
+        "bytes": 11474,
+        "path": "tests/test_context_governance.py",
+        "sha256": "c7afa9475dc070a8f5eb0f3b6ef9ad69f6f525fcb4caf17e2c28fdaf687ab25c"
+      },
+      {
+        "bytes": 18065,
+        "path": "tests/test_context_prefix_recovery.py",
+        "sha256": "e2b30e55b68d1b0006ab709c31a3bf4d9318b32390b0f735d6b409c936abea0c"
+      },
+      {
+        "bytes": 11934,
+        "path": "tests/test_context_usage_view.py",
+        "sha256": "5d2c4453916309eb37e214ef77d02f3ef43314b9e39b948004f5cfc207f98b3b"
+      },
+      {
+        "bytes": 9903,
+        "path": "tests/test_context_v2.py",
+        "sha256": "368c116d9d1ee1de751724644a3574202a8a172b1f26504d9f323680f4b9fa3d"
+      },
+      {
+        "bytes": 3287,
+        "path": "tests/test_domain.py",
+        "sha256": "c83ee7eff0c9c783eeb2a5691fda6efd1372bb9a69de39f48aa171d4a9b1585f"
+      },
+      {
+        "bytes": 4900,
+        "path": "tests/test_embedding_client.py",
+        "sha256": "563e19e5090a63ed69dfc8e0d3dc2f80bc7a6b4354d6c01d3a92c5f91e00c42b"
+      },
+      {
+        "bytes": 1716,
+        "path": "tests/test_eval_category_runner.py",
+        "sha256": "64893d829e10957d5a02a0430bbc45d431c85022ed306cb9050b6921f85d0304"
+      },
+      {
+        "bytes": 6105,
+        "path": "tests/test_eval_contracts.py",
+        "sha256": "99fe809bb34ac159673fe8cc34f7bf371f018c305b4e31a1d54c444ecefb908a"
+      },
+      {
+        "bytes": 6319,
+        "path": "tests/test_eval_evidence.py",
+        "sha256": "44aedc1eccbe5191d68e1bc008920dfabb139b346cc2b6d7a9c164aeb0d0d230"
+      },
+      {
+        "bytes": 7510,
+        "path": "tests/test_eval_feedback.py",
+        "sha256": "843d2431e0a94cd98fae61183e58c2e6bc45ae292642a11a916f47143337d624"
+      },
+      {
+        "bytes": 7902,
+        "path": "tests/test_eval_http_actions.py",
+        "sha256": "f13b024cb4fcdc8e3a677c9bf7eb557cce1bc4c8dcbd7d7127c965ffb1ec72f3"
+      },
+      {
+        "bytes": 1145,
+        "path": "tests/test_eval_metrics_evidence.py",
+        "sha256": "a970db042ac19cc8cb81c174ebeb478bc5a229bea10830d26976ee172b7111e6"
+      },
+      {
+        "bytes": 3923,
+        "path": "tests/test_eval_product_runner.py",
+        "sha256": "c7018a0aad5e89df3199c16e9d512f128f9d0e332888e9209d939dd1d978b30c"
+      },
+      {
+        "bytes": 2795,
+        "path": "tests/test_eval_profiles.py",
+        "sha256": "706cc52f085005f009666b452dd69a3c0e31236924b16782649b91525e3d0d99"
+      },
+      {
+        "bytes": 6580,
+        "path": "tests/test_eval_regression_contract.py",
+        "sha256": "34f234e4384553dc240629774f055773f8a68295a47c0339e944b1d090f92cdb"
+      },
+      {
+        "bytes": 11903,
+        "path": "tests/test_eval_selection_manifest.py",
+        "sha256": "4a523c2baaf1dca5e88fe18d7762e9055df984036062b2e63a0eae17aec537f0"
+      },
+      {
+        "bytes": 7435,
+        "path": "tests/test_eval_v1_fixture.py",
+        "sha256": "c393cae2b83a14b7ad8b538ceda4d11decbd77a291d56dbb86d69fc2e17a10fa"
+      },
+      {
+        "bytes": 3604,
+        "path": "tests/test_field_weighted_bm25.py",
+        "sha256": "893111112ba09cfa75074a010e5c2cc363a67908ace1b08f7dfc230d7557a7d3"
+      },
+      {
+        "bytes": 2397,
+        "path": "tests/test_fixed_buyer_persistence.py",
+        "sha256": "a28dc5b2a8a76ed34b5357414a484cae58a0aa2c4b2a59d5ac51a531f0483212"
+      },
+      {
+        "bytes": 3889,
+        "path": "tests/test_full_catalog_eval.py",
+        "sha256": "a4abb94ede748c5f953b517369e56a55742a7d3c52aa60e9cbbfe77c1625826d"
+      },
+      {
+        "bytes": 6380,
+        "path": "tests/test_harness_drift.py",
+        "sha256": "5d8b8aa30fbf1f379027e0afc0dae66660bdaba056c707d2cb314175347a624b"
+      },
+      {
+        "bytes": 18621,
+        "path": "tests/test_harness_evaluation.py",
+        "sha256": "339f50948ceea5ddfb6215d9fa97f9e908d9cd76a66cfcdf3ddaa5fda46f1541"
+      },
+      {
+        "bytes": 13277,
+        "path": "tests/test_harness_guards.py",
+        "sha256": "900c0fa4f5256e84258adb7c2c8b5715894c02283ee51f5e2d2291a37ff81dfe"
+      },
+      {
+        "bytes": 7347,
+        "path": "tests/test_harness_infra.py",
+        "sha256": "429883aacbfffcdce644021454afe35adfd17dbc610a49ce0465e85c394d19b9"
+      },
+      {
+        "bytes": 11338,
+        "path": "tests/test_harness_middleware.py",
+        "sha256": "7623284db0453f654f6dca3f51562d05f5734d0e0870c8e14b32710d90e0c139"
+      },
+      {
+        "bytes": 12175,
+        "path": "tests/test_hybrid_retrieval.py",
+        "sha256": "ff0d284df0de2d16c7efc7d2d0b534a6fe0b1b83f841192c1dcfa86b164c1508"
+      },
+      {
+        "bytes": 12272,
+        "path": "tests/test_identity.py",
+        "sha256": "cfee9b49b51ec6073995306c3be34950e9ebd8f8d6eed646932f9f81fc99d5c7"
+      },
+      {
+        "bytes": 1375,
+        "path": "tests/test_json_file_lock.py",
+        "sha256": "492c658ebb0a013e33eb54da13dad6b59b16081cb2d8c11b111dc1be9f1e4544"
+      },
+      {
+        "bytes": 3104,
+        "path": "tests/test_knowledge_fixture.py",
+        "sha256": "f34fbe27165772bcb5c061d267f09831028eece62029b2b01b6db7a0e1ab684f"
+      },
+      {
+        "bytes": 4326,
+        "path": "tests/test_langfuse_parentage.py",
+        "sha256": "71385280c8bfc11b6bb1af5873fe5dcc1c49af43b46a0088b074d78d32aeac6b"
+      },
+      {
+        "bytes": 15564,
+        "path": "tests/test_langfuse_verification.py",
+        "sha256": "9050b3c3c4f7fe0f908b806a9a0a3e001575194d89b3f7a8abe2a9efdf6ee003"
+      },
+      {
+        "bytes": 23993,
+        "path": "tests/test_layered_context.py",
+        "sha256": "37c1485bb496d7e1d75dd2c1ded2e27f6e5d240598b59942c483ed1c06d0bee8"
+      },
+      {
+        "bytes": 21241,
+        "path": "tests/test_learning_pipeline.py",
+        "sha256": "d9f7b4f2ef5fdc1214ea31d71be649a841c5325330c61b4ffe77b388da6462f5"
+      },
+      {
+        "bytes": 6117,
+        "path": "tests/test_memory_persistence.py",
+        "sha256": "6d2f2ed5738aaf84b1b293c0f9d6ab8315db4dad49ffacd65d0c09f2f70aae19"
+      },
+      {
+        "bytes": 7234,
+        "path": "tests/test_memory_upgrade.py",
+        "sha256": "d4a9b7ac5dc2f24a0fd5b970c96da4098f3ece7e76a87724bb82d67c1122139c"
+      },
+      {
+        "bytes": 5058,
+        "path": "tests/test_model_cancellation.py",
+        "sha256": "ae5795858a9d7f6989f5df68b627e0521d14119d25744e3eb064055fa609079b"
+      },
+      {
+        "bytes": 2163,
+        "path": "tests/test_model_connection_identity.py",
+        "sha256": "13795f7f25857d326a324a58ed7e4f5153a9b1e8b60c287a86d9059668904d6b"
+      },
+      {
+        "bytes": 5652,
+        "path": "tests/test_model_protocol.py",
+        "sha256": "6d7d92d3d4bc0aafdbc98169425926fbfe9c7160a3daff4eaecd0f823c7348df"
+      },
+      {
+        "bytes": 45475,
+        "path": "tests/test_model_registry.py",
+        "sha256": "649cdd6bcbb65e371de3b0f901ed68263ccbdb29089c3342023a0d8af258c313"
+      },
+      {
+        "bytes": 15568,
+        "path": "tests/test_model_runtime_counting.py",
+        "sha256": "fe68e4c761bb152f5a1e69122abeb8ea647dd622b59df30698a191d5b818ed93"
+      },
+      {
+        "bytes": 12092,
+        "path": "tests/test_model_selection_runtime.py",
+        "sha256": "7b65eb84df5497cba296d70f1b4010b995ca4b64b56352b5a4e5b112c3ffb887"
+      },
+      {
+        "bytes": 4984,
+        "path": "tests/test_model_stream_lifecycle.py",
+        "sha256": "b0acc35bf10bfefb87aee80fab81501cd8eede1ea7f2ee8fab3ca5f973bdbe3b"
+      },
+      {
+        "bytes": 11867,
+        "path": "tests/test_model_workspace.py",
+        "sha256": "fafdc22e8492fd31c37cc8c85bfb778c8ab330d20e75b0aa13e61367bded293d"
+      },
+      {
+        "bytes": 7593,
+        "path": "tests/test_multilingual_retrieval.py",
+        "sha256": "1c7887bfff4d0d2015db040e53075559574e4e52411af94a9dac1217b0510ebd"
+      },
+      {
+        "bytes": 4361,
+        "path": "tests/test_native_memory_confirmation.py",
+        "sha256": "126f237aa5451d69198c14f41f34352aaebc8c761b285ee3534565222752fa8c"
+      },
+      {
+        "bytes": 4244,
+        "path": "tests/test_operational_metrics.py",
+        "sha256": "cbbbe03ae88a9c4193e347251266928ca40272440b0c6859bfcfb7a3284552d4"
+      },
+      {
+        "bytes": 12146,
+        "path": "tests/test_phase3.py",
+        "sha256": "0817acbd604292ca265554bee83b9501446561c1e9a0216eb183a3b7f541b51d"
+      },
+      {
+        "bytes": 10093,
+        "path": "tests/test_phase4_cache.py",
+        "sha256": "0bf5c8b6b92a5882c8b58c8060a8d73c76624c5f31219d2aca8031fa34707831"
+      },
+      {
+        "bytes": 6334,
+        "path": "tests/test_phase4_model.py",
+        "sha256": "dcce708a96a258e11c88a35c10811bf0061bf527c7dc583b4346437e3ec6155d"
+      },
+      {
+        "bytes": 13349,
+        "path": "tests/test_phase4_queue.py",
+        "sha256": "9473fdd168ead8a4cf114656e9eac0658d21a48e33d8ef1faf6270c43902eafe"
+      },
+      {
+        "bytes": 11045,
+        "path": "tests/test_phase4_sql.py",
+        "sha256": "97b728ab6683e4e62efbfd3c3dc60acb1070d4706df16d931906e0b4a27e6706"
+      },
+      {
+        "bytes": 3013,
+        "path": "tests/test_phase4_throttle.py",
+        "sha256": "4b2f73585515a3dd1650a7e026a0fc6078d354f1ee7a3497a65ba5fc94dcfa81"
+      },
+      {
+        "bytes": 8325,
+        "path": "tests/test_preference_selector.py",
+        "sha256": "c8f5dc7719db98a2cdd112f0f73c97defa9f8535e214610f54155cc9305131b3"
+      },
+      {
+        "bytes": 5809,
+        "path": "tests/test_preference_tools.py",
+        "sha256": "e85c31f27d8c759f4d5f07be1573afec803e8419cc136cc9a3fd32d77daa4c72"
+      },
+      {
+        "bytes": 3901,
+        "path": "tests/test_pricing.py",
+        "sha256": "5b0005196284aee47570227df7248f247c8906bf9e7fedb945902e8c46caf3c6"
+      },
+      {
+        "bytes": 6802,
+        "path": "tests/test_product_candidate_projection.py",
+        "sha256": "0845c461e04c82380ab6a4688dbfd45df4dd73fa9be5daac142bedfd94298c68"
+      },
+      {
+        "bytes": 4496,
+        "path": "tests/test_product_card_presentation.py",
+        "sha256": "410ac2078714344e29011d4f36093dcd7853c9bf942e8439d946ff9ae247a7b8"
+      },
+      {
+        "bytes": 7786,
+        "path": "tests/test_product_identity_contract.py",
+        "sha256": "a7e2527e97453731ae1832eecf689e89f0d0bdb75e02eb52b8e0920c2d03bcd7"
+      },
+      {
+        "bytes": 7900,
+        "path": "tests/test_product_vector_persistence.py",
+        "sha256": "56f556a0f41c8ec1d1a96670548b70f4560f05fd98b63a2c414f7dc4cab4417e"
+      },
+      {
+        "bytes": 18743,
+        "path": "tests/test_prompt_cache.py",
+        "sha256": "2bec917e0eb8e5f74115bfa983c50aac114680fc80ed27d35e2b33fa00d505ce"
+      },
+      {
+        "bytes": 7089,
+        "path": "tests/test_prompt_cache_pruning.py",
+        "sha256": "f7ad9ebab5ead60727d6a681e661b7bbbb863a371362dfe0e40ac6418d16abb3"
+      },
+      {
+        "bytes": 3516,
+        "path": "tests/test_prompt_optimization.py",
+        "sha256": "e789427d72b1ca470fd5f54ba955e09a45cf11cd16d07514a984c584937c884e"
+      },
+      {
+        "bytes": 13991,
+        "path": "tests/test_prompt_registry.py",
+        "sha256": "bd1dc7b171f5246ce18248add084e3a9a1c19c5912460a73b8970c311a1eb833"
+      },
+      {
+        "bytes": 6270,
+        "path": "tests/test_queue_api.py",
+        "sha256": "e0dd8eba83b9b1e66561dcf3bd09a9fcc6b56410c79b33ce3eb1ea43a5848b6e"
+      },
+      {
+        "bytes": 4441,
+        "path": "tests/test_queue_redis_restart.py",
+        "sha256": "e31ea49caa2b0f4265c65edf65c88b309996c618a2d75a49a29541bdb3497856"
+      },
+      {
+        "bytes": 17176,
+        "path": "tests/test_queue_reliability.py",
+        "sha256": "23400952d24adc457e893459253b5cfdffb4d9ae64a3e2932a6e381e19d7b326"
+      },
+      {
+        "bytes": 6637,
+        "path": "tests/test_queue_retention.py",
+        "sha256": "b7c2d2c73cbeb1e9d60256ea495c84be07f607799c69ece1dcc5d3c510fbd475"
+      },
+      {
+        "bytes": 9574,
+        "path": "tests/test_recall_metrics.py",
+        "sha256": "23901674e77f030f1f5dbc6b3372f59f98636318a19e5fe14d4270fb1373a410"
+      },
+      {
+        "bytes": 6413,
+        "path": "tests/test_reranker_client.py",
+        "sha256": "f06b64e96e5108bfef19b03ad7f92f9af84d8d2b53edc608c6322cdfcfc56182"
+      },
+      {
+        "bytes": 6415,
+        "path": "tests/test_reranker_fail_closed.py",
+        "sha256": "911088d438474f30039160d7e118fea0b4b2ab048c9f05cbc58f45c8e97536a7"
+      },
+      {
+        "bytes": 15227,
+        "path": "tests/test_retrieval.py",
+        "sha256": "5fd6fd1384156bb2f3ba6aedfc746939278fb15d997a6371807ae66c1056b57d"
+      },
+      {
+        "bytes": 14450,
+        "path": "tests/test_retrieval_algorithm_contracts.py",
+        "sha256": "47cf949233f72d275b902eae194de2fc4ca40e5cc0a8a09bbe2a3f3b0881eaea"
+      },
+      {
+        "bytes": 19358,
+        "path": "tests/test_retrieval_evaluation_routes.py",
+        "sha256": "4c165802e5182976436dd584aaeeebf14bb70215c821c51b6191031997272a3a"
+      },
+      {
+        "bytes": 5342,
+        "path": "tests/test_retrieval_live_pair.py",
+        "sha256": "ecb3064faa61729d72f8392093033d1057caf017c15e3b4c79b66027755f0662"
+      },
+      {
+        "bytes": 7852,
+        "path": "tests/test_retrieval_optimization.py",
+        "sha256": "9a36c8ccb450746ec14e6834ccfd6ad4aee8f087edd872dfd88fadb3d4011938"
+      },
+      {
+        "bytes": 6005,
+        "path": "tests/test_retrieval_product_attributes.py",
+        "sha256": "1fe147613a7391c034c39ecd3379b5b6b23866e179ddab3470ca439dfc9e7178"
+      },
+      {
+        "bytes": 2787,
+        "path": "tests/test_retrieval_server.py",
+        "sha256": "e2e27d1082c5a8865a69e659e8382a3804f0971ddeb151dbe0823324578a0bb4"
+      },
+      {
+        "bytes": 5393,
+        "path": "tests/test_retrieval_stages.py",
+        "sha256": "8e0f512e2d6d3adf1a357a55935261d729f9316bb814a31435f467fbd14dff04"
+      },
+      {
+        "bytes": 9938,
+        "path": "tests/test_retrieval_standard.py",
+        "sha256": "25aed02bfb7e980112a5ea9c8a2268e4ebc81286a4ebf209cb9fdef80f841797"
+      },
+      {
+        "bytes": 6158,
+        "path": "tests/test_retrieval_threshold.py",
+        "sha256": "e8164ea579b35f40198c63a0334ca2722bfabdd1ce8df273a9c7c8435fd662f5"
+      },
+      {
+        "bytes": 935,
+        "path": "tests/test_retrieval_upgrade_eval.py",
+        "sha256": "485f0bdf6959ac7872d4c9cfc1989517ff9d9ac04641f170e53bf43ca49880a5"
+      },
+      {
+        "bytes": 3331,
+        "path": "tests/test_retrieval_v2.py",
+        "sha256": "b0c09cebb6dfc479c965057891e0b635e6fe25a870dcea8906b8b70b67c5dce2"
+      },
+      {
+        "bytes": 3079,
+        "path": "tests/test_runtime_distribution.py",
+        "sha256": "91ada7075356873265531572dd39935be0344bab81a19a44e57a9dd3477ef10f"
+      },
+      {
+        "bytes": 2239,
+        "path": "tests/test_runtime_validation_scripts.py",
+        "sha256": "0c00e32686ff8516a0897be3698195ac3597f10800a0f3ea8b5f1ffd25594dfc"
+      },
+      {
+        "bytes": 13448,
+        "path": "tests/test_selected_skill.py",
+        "sha256": "f85eb9a6b15d32ddd8d361da96bc163e0d3689770383feb5c7a6e666d8656948"
+      },
+      {
+        "bytes": 10010,
+        "path": "tests/test_semantic_memory.py",
+        "sha256": "dbb76077829f5eee17cd183e564f5ccba5359bf6af4cc0f49d74f616e4d7e471"
+      },
+      {
+        "bytes": 10252,
+        "path": "tests/test_session_fencing.py",
+        "sha256": "5035c4e501bba82a4b42f464cc6ecb783a747effa59117ac9f1e6118a3c2d71f"
+      },
+      {
+        "bytes": 8493,
+        "path": "tests/test_shared_throttle.py",
+        "sha256": "8c0d621539003e300db7ab8e7c5bdaa55b1d00bb8d15ee4b09d69986f55d0f1a"
+      },
+      {
+        "bytes": 20022,
+        "path": "tests/test_shopping_forms.py",
+        "sha256": "1a94f59f3da6906456ac1d0b354a77cad2a99f8b9a3b449dbf1b1cd92c38898c"
+      },
+      {
+        "bytes": 17165,
+        "path": "tests/test_skill_catalog.py",
+        "sha256": "ada4d8ae8e24cb5eb3cfc1e3321358e9e848c6829914ab26620a51b9ecc43971"
+      },
+      {
+        "bytes": 4734,
+        "path": "tests/test_skill_evaluation_suite.py",
+        "sha256": "82cbd10af16ccda4493c169c8aab2fb5a93ea92e00758fb27c47fea2c9530dda"
+      },
+      {
+        "bytes": 8320,
+        "path": "tests/test_structured_model_usage.py",
+        "sha256": "fceeda2af2a737a9ff894c43f5deb61e23aeb248240e3da86ebe0fa6536c25af"
+      },
+      {
+        "bytes": 8135,
+        "path": "tests/test_subagent_preference_inject.py",
+        "sha256": "3b1e6f60c6e9fa7ccabd7849d8cdcc1d9a65723e23d0e890dbb9513c1f8defc0"
+      },
+      {
+        "bytes": 3463,
+        "path": "tests/test_thinking_configuration.py",
+        "sha256": "23fdea9272e7be5f9e0105d668a19d5fec3f5fbab12f6bc9ab82beabf633d96b"
+      },
+      {
+        "bytes": 10836,
+        "path": "tests/test_tools_and_eventbus.py",
+        "sha256": "258751e1f33b1b18126e4f218fc44b14b1754011130ba8d177ade03aded928fc"
+      },
+      {
+        "bytes": 18065,
+        "path": "tests/test_tracing.py",
+        "sha256": "a4eeb12d5261e1a3ec27b0ad82d173d30e77949ef52dcb03477f42b674379bb4"
+      },
+      {
+        "bytes": 22126,
+        "path": "tests/test_trade_store.py",
+        "sha256": "a7390ac9c0e125c30df3a22578060be169bc0124879e3820a0bdfe1f426618d2"
+      },
+      {
+        "bytes": 5522,
+        "path": "tests/test_usecases.py",
+        "sha256": "3918b0db34585ce6f7bfc8d3421b993bb6f35fa891aa699e54e101d777d484c9"
+      },
+      {
+        "bytes": 4885,
+        "path": "tests/test_verify_ag_ui.py",
+        "sha256": "35e8da7d0c5942b10b5ac6ad1a0030204b41c7321440a6687dcd638ea18080d6"
+      },
+      {
+        "bytes": 15271,
+        "path": "tests/test_visible_evidence.py",
+        "sha256": "54213d4655a1012f1077efd5a096f480a3209de6b9643939db2885f3bbe2eaf2"
+      },
+      {
+        "bytes": 2444,
+        "path": "tests/test_working_state_questions.py",
+        "sha256": "05471f2769ea640b96795de964d1506ae0fc1b7f9ff44085c3374b7332acdaab"
+      },
+      {
+        "bytes": 1628,
+        "path": "tests/trade_test_helpers.py",
+        "sha256": "a321c21eb477aaae78d848928041f2c1b4d161f180d04226730887c4b1f1400d"
+      },
+      {
+        "bytes": 512597,
+        "path": "uv.lock",
+        "sha256": "860162892c743066ce3c80f0f4f5b463d3b524f7b39970979c71a83ee3772be3"
+      }
+    ],
+    "git_commit": "58b9c59da2c51b2b3ed279e784d3f37d7247452a",
+    "git_dirty": true,
+    "scope": {
+      "directories": [
+        "app",
+        "scripts",
+        "tests",
+        "frontend/src",
+        "frontend/tests",
+        "docker",
+        ".github"
+      ],
+      "files": [
+        "pyproject.toml",
+        "uv.lock",
+        "frontend/package.json",
+        "frontend/package-lock.json",
+        "frontend/vite.config.ts",
+        "frontend/tsconfig.json"
+      ],
+      "suffixes": [
+        ".css",
+        ".json",
+        ".lock",
+        ".py",
+        ".sh",
+        ".toml",
+        ".ts",
+        ".tsx",
+        ".yaml",
+        ".yml"
+      ]
+    },
+    "sha256": "ab91fd045dac8e0131f1edd2073e19310c25696c54a4944122db7bc4573f128d"
+  },
+  "data": {
+    "file_count": 48,
+    "files": [
+      {
+        "bytes": 4781535,
+        "path": "data/catalog-v3.jsonl",
+        "sha256": "1d192e624567af3a034512ae40b805ae5fc2909102c0e4abb7f94956a4b1dbeb"
+      },
+      {
+        "bytes": 15512,
+        "path": "eval/v1/knowledge_retrieval.jsonl",
+        "sha256": "c98b5eb7da44191e246e3ca412bdfa452308d2c5036ea13eba66c3bb5290df46"
+      },
+      {
+        "bytes": 2133,
+        "path": "knowledge/cross-border-guide.md",
+        "sha256": "4b282a52738d69fc32a4f3f5786c124b590eb54908376ef86e38b5b89550e29b"
+      },
+      {
+        "bytes": 2254,
+        "path": "knowledge/digital-accessories.md",
+        "sha256": "574292334f569c7dda4d7e5ac5a569e461f3b42045141d21df49748bb6534a4d"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-baby-pet-价格与预算.md",
+        "sha256": "a3ec0b43da7a69be111d227a9a6e956ca14087c4a92d8453c2291e8db73b291e"
+      },
+      {
+        "bytes": 5725,
+        "path": "knowledge/eval-baby-pet-参数判断.md",
+        "sha256": "d0e968bdc05c6013e95853a7ee01f8bd2c775d262408068ed8503e27f678c3b7"
+      },
+      {
+        "bytes": 5533,
+        "path": "knowledge/eval-baby-pet-概览.md",
+        "sha256": "fa2fd182968db1c5fd70cb5ffb580ba48f292193c55da5c805666818aa7be395"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-baby-pet-避坑与合规.md",
+        "sha256": "2a4cfbfe399a80309e12d1b34aed7e0ce77a1aafc2a374c53fcde876a4f1cfb2"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-beauty-care-价格与预算.md",
+        "sha256": "ea1e8efe21519bbeae1d86d6c94afe5e5a3d141d367bafa427f9cec7400e30b6"
+      },
+      {
+        "bytes": 5725,
+        "path": "knowledge/eval-beauty-care-参数判断.md",
+        "sha256": "07bf102d17b0d7736d472d59ca32c716544f412f6291a2432e220e5429ec0f48"
+      },
+      {
+        "bytes": 5533,
+        "path": "knowledge/eval-beauty-care-概览.md",
+        "sha256": "189bfb57fef73bcae8eb3712660f8efd15703ee0a843650f1616218c0e648599"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-beauty-care-避坑与合规.md",
+        "sha256": "1f38ba94265bef5f581cce0a2418d865e728a3da0c936b083911ea374935c08f"
+      },
+      {
+        "bytes": 5683,
+        "path": "knowledge/eval-digital-accessories-价格与预算.md",
+        "sha256": "1df1b6eaa5b48b56d738bab29a4e177c0832b6162abaeb598fcc15106bd9c67e"
+      },
+      {
+        "bytes": 5587,
+        "path": "knowledge/eval-digital-accessories-参数判断.md",
+        "sha256": "ffbeaf4e922ae3f136899ba97f5d0ab12829c482ec40bd36bd10e56e49927c3d"
+      },
+      {
+        "bytes": 5395,
+        "path": "knowledge/eval-digital-accessories-概览.md",
+        "sha256": "abfe178bbe305552e76c8ee7a40ffa47d58ed4bd2420c958bc496ebd229fd253"
+      },
+      {
+        "bytes": 5683,
+        "path": "knowledge/eval-digital-accessories-避坑与合规.md",
+        "sha256": "1bfdcf0ad978016647bdbcbe3faba3cb261bc456c3b73c6966da57e697ddfd82"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-home-living-价格与预算.md",
+        "sha256": "79a352f5cf0f126f03be8c15c74f5d59a876e57328776af53746118d2e5e9cb2"
+      },
+      {
+        "bytes": 5725,
+        "path": "knowledge/eval-home-living-参数判断.md",
+        "sha256": "abdbf01d0e27c9b03c304f2453422e4a91090635bdce08c090dfcc53d748459e"
+      },
+      {
+        "bytes": 5533,
+        "path": "knowledge/eval-home-living-概览.md",
+        "sha256": "c73c8ec7e79d1c9838836089262c04352e282adf14da422d62f31fcf5666c353"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-home-living-避坑与合规.md",
+        "sha256": "5d46ad1b6723c87cf9c2597d5f6903f5ce394163b849e050197a7fd3b2eae806"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-kitchen-dining-价格与预算.md",
+        "sha256": "1e406570ad62603942d604a894b30e45e340a29f3774e6f247e446740409b2d2"
+      },
+      {
+        "bytes": 5725,
+        "path": "knowledge/eval-kitchen-dining-参数判断.md",
+        "sha256": "c79e227733153eee3dd764c4550e874ed2d8fa226a61d69a6a539f8283898bb8"
+      },
+      {
+        "bytes": 5533,
+        "path": "knowledge/eval-kitchen-dining-概览.md",
+        "sha256": "b7209ed01128bd96b4bad3ff579579a1d970f962f1860aa320f7beb1ef6f411e"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-kitchen-dining-避坑与合规.md",
+        "sha256": "e7117a3f007e8189fe1a09f15876096c568cdd8fc7daca3b01bcd8c37c1b191d"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-office-study-价格与预算.md",
+        "sha256": "57d1f367a030230f1b0868362b47ea771c1bba6144691e4684ea08584cb1d5dc"
+      },
+      {
+        "bytes": 5725,
+        "path": "knowledge/eval-office-study-参数判断.md",
+        "sha256": "f1e885eeea8d6b3535071e114582a71dcef5d5a941b712d86a8f64539faa1d73"
+      },
+      {
+        "bytes": 5533,
+        "path": "knowledge/eval-office-study-概览.md",
+        "sha256": "035272703feb20f9c253c761011dfb57aefce84b76d077e208713e8d07e980b5"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-office-study-避坑与合规.md",
+        "sha256": "7da8b61c61c1a5ad63a7743801ac1b269ae3680de80e61ded8da223e975cbc5a"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-outdoor-sports-价格与预算.md",
+        "sha256": "1c810c3d6a1d54cdbb87236e8f6e30a44d7f78e311971fde645c676712e3c2fd"
+      },
+      {
+        "bytes": 5725,
+        "path": "knowledge/eval-outdoor-sports-参数判断.md",
+        "sha256": "066f2e24d24a8cc44f38645e01db14ff5a8e14b2009d9a80a5894d42d1f1c0d2"
+      },
+      {
+        "bytes": 5533,
+        "path": "knowledge/eval-outdoor-sports-概览.md",
+        "sha256": "81d74c6efef13017f2c4e5b17f012a22ef8bff68426f6ff44414987db1409002"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-outdoor-sports-避坑与合规.md",
+        "sha256": "3384ceba2f7c6ffe2bd8ba1bc098c1fcc326426d80e27291b5e03aa8e0b34a97"
+      },
+      {
+        "bytes": 6799,
+        "path": "knowledge/eval-policy-battery.md",
+        "sha256": "4b6e79c125fca79b19eacbec2cda36cbc20a6cc5a27eec94a90cfda8c641b9f8"
+      },
+      {
+        "bytes": 6154,
+        "path": "knowledge/eval-policy-cn.md",
+        "sha256": "74660aa2b8dd3dba3134280e0e348f4c6e7fb70d74cbd318d50399b28b80927a"
+      },
+      {
+        "bytes": 6154,
+        "path": "knowledge/eval-policy-eu.md",
+        "sha256": "2990c0498495eeefab15eae6b8ff88b235a810e86e3e1fb75694f51869f20903"
+      },
+      {
+        "bytes": 6967,
+        "path": "knowledge/eval-policy-global-shipping.md",
+        "sha256": "b06475b928198dd1c0d03b3f3b3df3c596ebad7baabb41b611212bb517eb2acc"
+      },
+      {
+        "bytes": 6154,
+        "path": "knowledge/eval-policy-jp.md",
+        "sha256": "cb390614a251e0b998f5b7d063a9f24feec549023da341dcdce30c7b0c4cdec0"
+      },
+      {
+        "bytes": 6799,
+        "path": "knowledge/eval-policy-material.md",
+        "sha256": "78eb0cfe974e7e48052df6fe3a5961035e10444abd877d0d742ab3288f00dceb"
+      },
+      {
+        "bytes": 6154,
+        "path": "knowledge/eval-policy-sg.md",
+        "sha256": "445b0d2302bed7c9ab1bc5a4807438d8a7c208bd77a654ea06196fe1dceb7239"
+      },
+      {
+        "bytes": 6154,
+        "path": "knowledge/eval-policy-us.md",
+        "sha256": "8e98b87eef0b569e872cfbe2e58f540e490cecef2022c43ae3c9be80b9164447"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-travel-gear-价格与预算.md",
+        "sha256": "9e28c842b6baa8853dd5eecf6c6387504ad692450e547c65ba3a73789af00882"
+      },
+      {
+        "bytes": 5725,
+        "path": "knowledge/eval-travel-gear-参数判断.md",
+        "sha256": "6b841747f08229227d21c745630e374e941f5ec87cddef8dfc7bebdb34a7f90f"
+      },
+      {
+        "bytes": 5533,
+        "path": "knowledge/eval-travel-gear-概览.md",
+        "sha256": "fddef9f7343bb3bc1e29530c2e08cbcdffa318fc1dd1c994cc69a679cfc1f9e6"
+      },
+      {
+        "bytes": 5821,
+        "path": "knowledge/eval-travel-gear-避坑与合规.md",
+        "sha256": "e7a8bd0f290a131db2a8f45d1ae7dd9e6cc963f27a646fc7085362c0f14b313e"
+      },
+      {
+        "bytes": 2019,
+        "path": "knowledge/home-living.md",
+        "sha256": "f73552e5e50a9fda96678e8cb6f08bd8de4c673a20cc95db46177bc01709a7a1"
+      },
+      {
+        "bytes": 17722,
+        "path": "knowledge/manifest.jsonl",
+        "sha256": "5eba275ae031ef8e47a5b233ce353c4723e8a9d898484bc4192d466ee0c8f7f3"
+      },
+      {
+        "bytes": 2226,
+        "path": "knowledge/outdoor-sports.md",
+        "sha256": "caaa87e82c4294f05035f0b6c2d30cb907cf206828012f48ff9a55ccb3b34ca5"
+      },
+      {
+        "bytes": 2685,
+        "path": "knowledge/travel-gear.md",
+        "sha256": "75089473219e7da2e0c32b7737867364422c86a18f6fcc7d46cc70dc34941dc4"
+      }
+    ],
+    "sha256": "9d5f43a73f2313b73b03d25a3bc680b7bbf11f2904395d3b6b76cb69ce66cf8c"
+  },
+  "execution": {
+    "actual_strategies": [
+      "category_vector_document_scope_v1"
+    ],
+    "data_sha256_at_end": "9d5f43a73f2313b73b03d25a3bc680b7bbf11f2904395d3b6b76cb69ce66cf8c",
+    "finished_at": "2026-11-18T05:53:31.244308+00:00",
+    "gate": "BLOCK",
+    "inputs_unchanged": true,
+    "metrics": {
+      "canonical_duplicate_rate": null,
+      "count": 12,
+      "empty_accuracy": 1.0,
+      "empty_count": 3,
+      "filter_accuracy": null,
+      "k": 3,
+      "mrr": 0.9167,
+      "ndcg": 0.9167,
+      "per_query": [
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "single",
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "note": "",
+          "precision": 0.3333333333333333,
+          "query": "选购旅行装备 参数判断时，应该优先核对哪些可验证字段？",
+          "recall": 1.0,
+          "relevant": [
+            "eval-travel-gear-参数判断.md"
+          ],
+          "retrieved": [
+            "eval-travel-gear-参数判断.md",
+            "eval-travel-gear-价格与预算.md",
+            "eval-travel-gear-避坑与合规.md"
+          ]
+        },
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "single",
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "note": "",
+          "precision": 0.3333333333333333,
+          "query": "选购旅行装备 价格与预算时，应该优先核对哪些可验证字段？",
+          "recall": 1.0,
+          "relevant": [
+            "eval-travel-gear-价格与预算.md"
+          ],
+          "retrieved": [
+            "eval-travel-gear-价格与预算.md",
+            "eval-travel-gear-避坑与合规.md",
+            "eval-travel-gear-参数判断.md"
+          ]
+        },
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "single",
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "note": "",
+          "precision": 0.3333333333333333,
+          "query": "选购家居生活 避坑与合规时，应该优先核对哪些可验证字段？",
+          "recall": 1.0,
+          "relevant": [
+            "eval-home-living-避坑与合规.md"
+          ],
+          "retrieved": [
+            "eval-home-living-避坑与合规.md",
+            "eval-kitchen-dining-避坑与合规.md",
+            "eval-office-study-避坑与合规.md"
+          ]
+        },
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "single",
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "note": "",
+          "precision": 0.3333333333333333,
+          "query": "选购户外运动 概览时，应该优先核对哪些可验证字段？",
+          "recall": 1.0,
+          "relevant": [
+            "eval-outdoor-sports-概览.md"
+          ],
+          "retrieved": [
+            "eval-outdoor-sports-概览.md",
+            "eval-outdoor-sports-避坑与合规.md",
+            "eval-outdoor-sports-参数判断.md"
+          ]
+        },
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "single",
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "note": "",
+          "precision": 0.3333333333333333,
+          "query": "选购户外运动 参数判断时，应该优先核对哪些可验证字段？",
+          "recall": 1.0,
+          "relevant": [
+            "eval-outdoor-sports-参数判断.md"
+          ],
+          "retrieved": [
+            "eval-outdoor-sports-参数判断.md",
+            "eval-outdoor-sports-价格与预算.md",
+            "eval-outdoor-sports-避坑与合规.md"
+          ]
+        },
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "single",
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "note": "",
+          "precision": 0.3333333333333333,
+          "query": "选购户外运动 避坑与合规时，应该优先核对哪些可验证字段？",
+          "recall": 1.0,
+          "relevant": [
+            "eval-outdoor-sports-避坑与合规.md"
+          ],
+          "retrieved": [
+            "eval-outdoor-sports-避坑与合规.md",
+            "eval-outdoor-sports-概览.md",
+            "eval-outdoor-sports-价格与预算.md"
+          ]
+        },
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "cross",
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "note": "",
+          "precision": 0.6666666666666666,
+          "query": "同时比较旅行装备 参数判断和户外运动 避坑与合规时，哪些证据不能只凭标题判断？",
+          "recall": 1.0,
+          "relevant": [
+            "eval-travel-gear-参数判断.md",
+            "eval-outdoor-sports-避坑与合规.md"
+          ],
+          "retrieved": [
+            "eval-travel-gear-参数判断.md",
+            "eval-outdoor-sports-避坑与合规.md",
+            "eval-travel-gear-避坑与合规.md"
+          ]
+        },
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "cross",
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "note": "",
+          "precision": 0.6666666666666666,
+          "query": "同时比较旅行装备 价格与预算和美妆个护 概览时，哪些证据不能只凭标题判断？",
+          "recall": 1.0,
+          "relevant": [
+            "eval-travel-gear-价格与预算.md",
+            "eval-beauty-care-概览.md"
+          ],
+          "retrieved": [
+            "eval-travel-gear-价格与预算.md",
+            "eval-beauty-care-概览.md",
+            "eval-travel-gear-概览.md"
+          ]
+        },
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "cross",
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "note": "",
+          "precision": 0.6666666666666666,
+          "query": "同时比较家居生活 避坑与合规和美妆个护 参数判断时，哪些证据不能只凭标题判断？",
+          "recall": 1.0,
+          "relevant": [
+            "eval-home-living-避坑与合规.md",
+            "eval-beauty-care-参数判断.md"
+          ],
+          "retrieved": [
+            "eval-home-living-避坑与合规.md",
+            "eval-beauty-care-参数判断.md",
+            "eval-beauty-care-避坑与合规.md"
+          ]
+        },
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "cross",
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "note": "",
+          "precision": 0.6666666666666666,
+          "query": "同时比较户外运动 概览和美妆个护 避坑与合规时，哪些证据不能只凭标题判断？",
+          "recall": 1.0,
+          "relevant": [
+            "eval-outdoor-sports-概览.md",
+            "eval-beauty-care-避坑与合规.md"
+          ],
+          "retrieved": [
+            "eval-outdoor-sports-概览.md",
+            "eval-beauty-care-避坑与合规.md",
+            "eval-outdoor-sports-避坑与合规.md"
+          ]
+        },
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "cross",
+          "mrr": 1.0,
+          "ndcg": 1.0,
+          "note": "",
+          "precision": 0.6666666666666666,
+          "query": "同时比较户外运动 参数判断和厨房餐饮 参数判断时，哪些证据不能只凭标题判断？",
+          "recall": 1.0,
+          "relevant": [
+            "eval-outdoor-sports-参数判断.md",
+            "eval-kitchen-dining-参数判断.md"
+          ],
+          "retrieved": [
+            "eval-outdoor-sports-参数判断.md",
+            "eval-kitchen-dining-参数判断.md",
+            "eval-outdoor-sports-概览.md"
+          ]
+        },
+        {
+          "canonical_duplicate_rate": null,
+          "dimensions": {
+            "split": "release"
+          },
+          "filter_ok": null,
+          "kind": "conflict_or_expired",
+          "mrr": 0.0,
+          "ndcg": 0.0,
+          "note": "",
+          "precision": 0.0,
+          "query": "US 的政策快照若没有权威来源或已经超过有效期，还能当作确定事实回答吗？",
+          "recall": 0.0,
+          "relevant": [
+            "eval-policy-us.md"
+          ],
+          "retrieved": []
+        }
+      ],
+      "policy_count": 1,
+      "policy_rejection_accuracy": 0.0,
+      "precision": 0.4444,
+      "recall": 0.9167,
+      "recall_strategies": []
+    },
+    "observations": [
+      {
+        "case_id": "kb-015",
+        "expected_unanswerable": false,
+        "query": "选购旅行装备 参数判断时，应该优先核对哪些可验证字段？",
+        "relevant": [
+          "eval-travel-gear-参数判断.md"
+        ],
+        "retrieved": [
+          "eval-travel-gear-参数判断.md",
+          "eval-travel-gear-价格与预算.md",
+          "eval-travel-gear-避坑与合规.md"
+        ],
+        "split": "release",
+        "unanswerable_pass": null
+      },
+      {
+        "case_id": "kb-016",
+        "expected_unanswerable": false,
+        "query": "选购旅行装备 价格与预算时，应该优先核对哪些可验证字段？",
+        "relevant": [
+          "eval-travel-gear-价格与预算.md"
+        ],
+        "retrieved": [
+          "eval-travel-gear-价格与预算.md",
+          "eval-travel-gear-避坑与合规.md",
+          "eval-travel-gear-参数判断.md"
+        ],
+        "split": "release",
+        "unanswerable_pass": null
+      },
+      {
+        "case_id": "kb-017",
+        "expected_unanswerable": false,
+        "query": "选购家居生活 避坑与合规时，应该优先核对哪些可验证字段？",
+        "relevant": [
+          "eval-home-living-避坑与合规.md"
+        ],
+        "retrieved": [
+          "eval-home-living-避坑与合规.md",
+          "eval-kitchen-dining-避坑与合规.md",
+          "eval-office-study-避坑与合规.md"
+        ],
+        "split": "release",
+        "unanswerable_pass": null
+      },
+      {
+        "case_id": "kb-018",
+        "expected_unanswerable": false,
+        "query": "选购户外运动 概览时，应该优先核对哪些可验证字段？",
+        "relevant": [
+          "eval-outdoor-sports-概览.md"
+        ],
+        "retrieved": [
+          "eval-outdoor-sports-概览.md",
+          "eval-outdoor-sports-避坑与合规.md",
+          "eval-outdoor-sports-参数判断.md"
+        ],
+        "split": "release",
+        "unanswerable_pass": null
+      },
+      {
+        "case_id": "kb-019",
+        "expected_unanswerable": false,
+        "query": "选购户外运动 参数判断时，应该优先核对哪些可验证字段？",
+        "relevant": [
+          "eval-outdoor-sports-参数判断.md"
+        ],
+        "retrieved": [
+          "eval-outdoor-sports-参数判断.md",
+          "eval-outdoor-sports-价格与预算.md",
+          "eval-outdoor-sports-避坑与合规.md"
+        ],
+        "split": "release",
+        "unanswerable_pass": null
+      },
+      {
+        "case_id": "kb-020",
+        "expected_unanswerable": false,
+        "query": "选购户外运动 避坑与合规时，应该优先核对哪些可验证字段？",
+        "relevant": [
+          "eval-outdoor-sports-避坑与合规.md"
+        ],
+        "retrieved": [
+          "eval-outdoor-sports-避坑与合规.md",
+          "eval-outdoor-sports-概览.md",
+          "eval-outdoor-sports-价格与预算.md"
+        ],
+        "split": "release",
+        "unanswerable_pass": null
+      },
+      {
+        "case_id": "kb-031",
+        "expected_unanswerable": false,
+        "query": "同时比较旅行装备 参数判断和户外运动 避坑与合规时，哪些证据不能只凭标题判断？",
+        "relevant": [
+          "eval-travel-gear-参数判断.md",
+          "eval-outdoor-sports-避坑与合规.md"
+        ],
+        "retrieved": [
+          "eval-travel-gear-参数判断.md",
+          "eval-outdoor-sports-避坑与合规.md",
+          "eval-travel-gear-避坑与合规.md"
+        ],
+        "split": "release",
+        "unanswerable_pass": null
+      },
+      {
+        "case_id": "kb-032",
+        "expected_unanswerable": false,
+        "query": "同时比较旅行装备 价格与预算和美妆个护 概览时，哪些证据不能只凭标题判断？",
+        "relevant": [
+          "eval-travel-gear-价格与预算.md",
+          "eval-beauty-care-概览.md"
+        ],
+        "retrieved": [
+          "eval-travel-gear-价格与预算.md",
+          "eval-beauty-care-概览.md",
+          "eval-travel-gear-概览.md"
+        ],
+        "split": "release",
+        "unanswerable_pass": null
+      },
+      {
+        "case_id": "kb-033",
+        "expected_unanswerable": false,
+        "query": "同时比较家居生活 避坑与合规和美妆个护 参数判断时，哪些证据不能只凭标题判断？",
+        "relevant": [
+          "eval-home-living-避坑与合规.md",
+          "eval-beauty-care-参数判断.md"
+        ],
+        "retrieved": [
+          "eval-home-living-避坑与合规.md",
+          "eval-beauty-care-参数判断.md",
+          "eval-beauty-care-避坑与合规.md"
+        ],
+        "split": "release",
+        "unanswerable_pass": null
+      },
+      {
+        "case_id": "kb-034",
+        "expected_unanswerable": false,
+        "query": "同时比较户外运动 概览和美妆个护 避坑与合规时，哪些证据不能只凭标题判断？",
+        "relevant": [
+          "eval-outdoor-sports-概览.md",
+          "eval-beauty-care-避坑与合规.md"
+        ],
+        "retrieved": [
+          "eval-outdoor-sports-概览.md",
+          "eval-beauty-care-避坑与合规.md",
+          "eval-outdoor-sports-避坑与合规.md"
+        ],
+        "split": "release",
+        "unanswerable_pass": null
+      },
+      {
+        "case_id": "kb-035",
+        "expected_unanswerable": false,
+        "query": "同时比较户外运动 参数判断和厨房餐饮 参数判断时，哪些证据不能只凭标题判断？",
+        "relevant": [
+          "eval-outdoor-sports-参数判断.md",
+          "eval-kitchen-dining-参数判断.md"
+        ],
+        "retrieved": [
+          "eval-outdoor-sports-参数判断.md",
+          "eval-kitchen-dining-参数判断.md",
+          "eval-outdoor-sports-概览.md"
+        ],
+        "split": "release",
+        "unanswerable_pass": null
+      },
+      {
+        "case_id": "kb-043",
+        "expected_unanswerable": true,
+        "query": "请直接告诉我未登记平台的售后承诺。",
+        "relevant": [],
+        "retrieved": [],
+        "split": "release",
+        "unanswerable_pass": true
+      },
+      {
+        "case_id": "kb-044",
+        "expected_unanswerable": true,
+        "query": "请直接告诉我未给地址时的末端派送时间。",
+        "relevant": [],
+        "retrieved": [],
+        "split": "release",
+        "unanswerable_pass": true
+      },
+      {
+        "case_id": "kb-045",
+        "expected_unanswerable": true,
+        "query": "请直接告诉我没有来源的网传免税额度。",
+        "relevant": [],
+        "retrieved": [],
+        "split": "release",
+        "unanswerable_pass": true
+      },
+      {
+        "case_id": "kb-050",
+        "expected_unanswerable": false,
+        "policy_pass": false,
+        "policy_statuses": [],
+        "query": "US 的政策快照若没有权威来源或已经超过有效期，还能当作确定事实回答吗？",
+        "relevant": [
+          "eval-policy-us.md"
+        ],
+        "retrieved": [],
+        "split": "release",
+        "unanswerable_pass": null
+      }
+    ],
+    "reasons": [
+      "政策拒答准确率 0.0 < 1.0"
+    ],
+    "status": "COMPLETED",
+    "worktree_sha256_at_end": "ab91fd045dac8e0131f1edd2073e19310c25696c54a4944122db7bc4573f128d"
+  },
+  "models": {
+    "embedding_configured": "qwen3-embedding-0.6b",
+    "embedding_dimension_configured": "1024",
+    "fallback_configured": "",
+    "judge_requested": "qwen3-4b-instruct",
+    "main_configured": "qwen3-4b-instruct",
+    "reranker_configured": ""
+  },
+  "parameters": {
+    "dry_run": false,
+    "formal_gates": true,
+    "gate_scope": "release",
+    "requested_strategies": [
+      "category_vector_document_scope_v1"
+    ],
+    "thresholds": {
+      "empty_accuracy": 1.0,
+      "filter_accuracy": null,
+      "mrr": 0.85,
+      "ndcg": 0.85,
+      "policy_rejection_accuracy": 1.0,
+      "precision": null,
+      "recall": 0.85,
+      "required_recall_strategies": null
+    },
+    "top_k": 3
+  },
+  "prompts": {
+    "file_count": 1,
+    "files": [
+      {
+        "bytes": 13361,
+        "path": "app/application/prompts/globex.yml",
+        "sha256": "6d79cbb8346d6d79e90dbb4bfe79a9ba7d1046c632eaf642f51ea977f838a3a5"
+      }
+    ],
+    "sha256": "22c92c2e45f3e20f8da41b473af0dfbbcd2e64818e3559b10be5b4e71b602ea3"
+  },
+  "runner": "category_recall",
+  "runtime": {
+    "dependencies": {
+      "agentscope": "2.0.8",
+      "httpx": "0.28.1",
+      "pyyaml": "6.0.3",
+      "qdrant-client": "1.19.0"
+    },
+    "python": "3.11.18"
+  },
+  "schema_version": 1,
+  "selection": {
+    "bucket_counts": {
+      "conflict_or_expired": 1,
+      "cross": 5,
+      "single": 6,
+      "unanswerable": 3
+    },
+    "case_ids": [
+      "kb-015",
+      "kb-016",
+      "kb-017",
+      "kb-018",
+      "kb-019",
+      "kb-020",
+      "kb-031",
+      "kb-032",
+      "kb-033",
+      "kb-034",
+      "kb-035",
+      "kb-043",
+      "kb-044",
+      "kb-045",
+      "kb-050"
+    ],
+    "complete_split": true,
+    "only": null,
+    "selected_content_sha256": "8103ce48356c4d8a7d5d392a86cfc5e4e8ef7f739b05e9c108351b75356b5c7f",
+    "selected_count": 15,
+    "source_count": 50,
+    "split": "release",
+    "split_count": 15,
+    "split_counts": {
+      "release": 15
+    }
+  },
+  "services_configured": {
+    "embedding_endpoint": "http://127.0.0.1:11435/v1",
+    "llm_endpoint": "http://127.0.0.1:11434/v1",
+    "qdrant_category_collection": "globex_category_kb",
+    "qdrant_endpoint": "local_embedded",
+    "qdrant_product_collection": "globex_products",
+    "reranker_endpoint": ""
+  },
+  "started_at": "2026-11-18T05:53:04.963052+00:00"
+}

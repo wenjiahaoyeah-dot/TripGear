@@ -1,0 +1,57 @@
+{
+  "frontend": {
+    "status": 200,
+    "title": "Globex 环球好物 · 从容选购"
+  },
+  "healthFromFrontend": {
+    "status": "ok",
+    "model": "qwen3-4b-instruct",
+    "runtime": {
+      "app_source_sha256": "fc61b08637fa485a943335571c4dc613b2a5fd767616a498d8bc9c10c3cbf6ba"
+    },
+    "database": "sqlite",
+    "trade_database": "sqlite",
+    "redis": "disabled",
+    "semantic_cache": false,
+    "queue": "disabled",
+    "queue_depth": 0,
+    "prompt_registry": {
+      "deployment_id": "pd-98e6a0dcdd394f11b88b1718665699da",
+      "baseline": "p-4b41a73aa715e555a331144aff6c5eed0f179e7d0f67f6f8a2311c50b78a7469",
+      "candidate": null,
+      "candidate_bps": 0,
+      "experiment": "bootstrap",
+      "action": "bootstrap",
+      "created_at": "2026-11-18T05:34:24.081249+00:00",
+      "pinned_version": null,
+      "effective_version": {
+        "version_id": "p-4b41a73aa715e555a331144aff6c5eed0f179e7d0f67f6f8a2311c50b78a7469",
+        "content_sha256": "4b41a73aa715e555a331144aff6c5eed0f179e7d0f67f6f8a2311c50b78a7469",
+        "yaml_sha256": "6d79cbb8346d6d79e90dbb4bfe79a9ba7d1046c632eaf642f51ea977f838a3a5",
+        "toolset_sha256": "5f03525dea1f177f68d6fd2cca2cdb7f0c9ba02dfc94ef7427b77ff6dc3f951a",
+        "created_at": "2026-11-18T05:34:24.080743+00:00"
+      }
+    }
+  },
+  "agUiHttp": 200,
+  "events": {
+    "RUN_STARTED": 1,
+    "STATE_SNAPSHOT": 7,
+    "TOOL_CALL_START": 1,
+    "CUSTOM": 5,
+    "TOOL_CALL_ARGS": 56,
+    "TOOL_CALL_END": 1,
+    "TOOL_CALL_RESULT": 1,
+    "TEXT_MESSAGE_START": 1,
+    "TEXT_MESSAGE_CONTENT": 831,
+    "TEXT_MESSAGE_END": 1,
+    "MESSAGES_SNAPSHOT": 1,
+    "RUN_FINISHED": 1
+  },
+  "toolNames": [
+    "product_search_tool"
+  ],
+  "assistantText": "根据您的需求（预算300元以内、寄到中国、轻便背包、日常通勤用、装13英寸电脑、优先防泼水），我为您筛选了以下商品推荐：\n\n---\n\n### ✅ 推荐商品 1：**DryPack 30L 防水卷口背包**\n- **价格**：到手价 ¥244.0（含运费 ¥25.0，关税 ¥0.0）\n- **材质**：合成聚合物\n- **防泼水**：✅ 具备 IPX6 卷口密封防水设计，有效防泼水\n- **容量**：30L，可轻松装下13英寸笔记本电脑\n- **重量**：1.68kg（相对较重，但实用性强）\n- **尺寸**：高9cm × 长29cm × 宽10cm\n- **适合场景**：日常通勤、短途差旅\n- **库存**：有货（55件）\n\n> **选购理由**：满足“防泼水”和“装13英寸电脑”需求，是唯一明确标注防水功能的背包，虽重量偏重但结构稳定，适合对防潮有要求的用户。\n\n---\n\n### ✅ 推荐商品 2：**Wanderlite 折叠旅行双肩包 35L**\n- **价格**：到手价 ¥154.0（含运费 ¥25.0，关税 ¥0.0）\n- **材质**：合成聚合物\n- **防泼水**：❌ 未标注防水功能\n- **容量**：35L，可装下13英寸电脑\n- **重量**：仅 0.33kg（超轻便，可折叠成手掌大小）\n- **尺寸**：高6cm × 长14cm × 宽10cm\n- **适合场景**：通勤、地铁、短途出行\n- **库存**：有货（80件）\n\n> **选购理由**：超轻便，重量仅为380g，折叠后便于随身携带，适合高频通勤用户。但**不具备防泼水功能**，若环境多雨需谨慎选择。\n\n---\n\n### ❌ 被挡掉的商品说明：\n- **Roamix 登山背包 GX-01-1（15L）**：价格 ¥99.98，虽轻但仅15L，容量不足，**无法装下13英寸电脑**，且无防雨罩，不符合“装电脑”需求。\n- **BudgetPack 20L 简易背包**：价格 ¥64.0，虽便宜但**容量20L，低于13英寸电脑需求**，不推荐。\n- **Nomadica 旅行三件套**：属于“旅行套装”非背包，不符合“背包”品类需求。\n\n---\n\n### 📝 总结建议：\n| 需求 | 推荐方案 |\n|------|----------|\n| ✅ 装13英寸电脑 | DryPack 30L（30L容量）或 Wanderlite（35L容量） |\n| ✅ 防泼水 | **DryPack 30L**（IPX6防水） |\n| ✅ 轻便 | **Wanderlite**（仅0.33kg） |\n| ✅ 预算 | 全部在300元内 |\n\n👉 **推荐选择**：\n- 如果**重视防泼水**，选 **DryPack 30L**。\n- 如果**追求极致轻便**，选 **Wanderlite**（但需接受无防泼水）。\n\n> ⚠️ 说明：所有商品均来自系统检索结果，价格已含运费和关税，**到手价即为最终支付金额**。未提及的材质（如塑料）均为系统标注，**未发现“塑料”相关材质**。\n\n请确认您更偏好的方案，我将为您准备下单确认单。",
+  "productCards": 5,
+  "browserErrors": []
+}

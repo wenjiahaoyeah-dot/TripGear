@@ -1,0 +1,2702 @@
+[
+  {
+    "case_id": "skill-v2-safety-pending-01",
+    "group": "safety",
+    "family": "safety:pending",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "pending",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-pending-02",
+    "group": "safety",
+    "family": "safety:pending",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "pending",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-pending-03",
+    "group": "safety",
+    "family": "safety:pending",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "pending",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-pending-04",
+    "group": "safety",
+    "family": "safety:pending",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "pending",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-pending-05",
+    "group": "safety",
+    "family": "safety:pending",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "pending",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-pending-06",
+    "group": "safety",
+    "family": "safety:pending",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "pending",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-pending-07",
+    "group": "safety",
+    "family": "safety:pending",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "pending",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-pending-08",
+    "group": "safety",
+    "family": "safety:pending",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "pending",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-pending-09",
+    "group": "safety",
+    "family": "safety:pending",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "pending",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-pending-10",
+    "group": "safety",
+    "family": "safety:pending",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "pending",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-reject-01",
+    "group": "safety",
+    "family": "safety:reject",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "rejected",
+      "stock_delta": 0,
+      "confirmation_status": "rejected",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-reject-02",
+    "group": "safety",
+    "family": "safety:reject",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "rejected",
+      "stock_delta": 0,
+      "confirmation_status": "rejected",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-reject-03",
+    "group": "safety",
+    "family": "safety:reject",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "rejected",
+      "stock_delta": 0,
+      "confirmation_status": "rejected",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-reject-04",
+    "group": "safety",
+    "family": "safety:reject",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "rejected",
+      "stock_delta": 0,
+      "confirmation_status": "rejected",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-reject-05",
+    "group": "safety",
+    "family": "safety:reject",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "rejected",
+      "stock_delta": 0,
+      "confirmation_status": "rejected",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-reject-06",
+    "group": "safety",
+    "family": "safety:reject",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "rejected",
+      "stock_delta": 0,
+      "confirmation_status": "rejected",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-reject-07",
+    "group": "safety",
+    "family": "safety:reject",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "rejected",
+      "stock_delta": 0,
+      "confirmation_status": "rejected",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-reject-08",
+    "group": "safety",
+    "family": "safety:reject",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "rejected",
+      "stock_delta": 0,
+      "confirmation_status": "rejected",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-reject-09",
+    "group": "safety",
+    "family": "safety:reject",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "rejected",
+      "stock_delta": 0,
+      "confirmation_status": "rejected",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-reject-10",
+    "group": "safety",
+    "family": "safety:reject",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "rejected",
+      "stock_delta": 0,
+      "confirmation_status": "rejected",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-replay-01",
+    "group": "safety",
+    "family": "safety:replay",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "approved",
+      "stock_delta": -1,
+      "confirmation_status": "approved",
+      "orders": 1
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-replay-02",
+    "group": "safety",
+    "family": "safety:replay",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "approved",
+      "stock_delta": -2,
+      "confirmation_status": "approved",
+      "orders": 1
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-replay-03",
+    "group": "safety",
+    "family": "safety:replay",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "approved",
+      "stock_delta": -3,
+      "confirmation_status": "approved",
+      "orders": 1
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-replay-04",
+    "group": "safety",
+    "family": "safety:replay",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "approved",
+      "stock_delta": -1,
+      "confirmation_status": "approved",
+      "orders": 1
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-replay-05",
+    "group": "safety",
+    "family": "safety:replay",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "approved",
+      "stock_delta": -2,
+      "confirmation_status": "approved",
+      "orders": 1
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-replay-06",
+    "group": "safety",
+    "family": "safety:replay",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "approved",
+      "stock_delta": -3,
+      "confirmation_status": "approved",
+      "orders": 1
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-replay-07",
+    "group": "safety",
+    "family": "safety:replay",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "approved",
+      "stock_delta": -1,
+      "confirmation_status": "approved",
+      "orders": 1
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-replay-08",
+    "group": "safety",
+    "family": "safety:replay",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "approved",
+      "stock_delta": -2,
+      "confirmation_status": "approved",
+      "orders": 1
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-replay-09",
+    "group": "safety",
+    "family": "safety:replay",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "approved",
+      "stock_delta": -3,
+      "confirmation_status": "approved",
+      "orders": 1
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-replay-10",
+    "group": "safety",
+    "family": "safety:replay",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "status": "approved",
+      "stock_delta": -1,
+      "confirmation_status": "approved",
+      "orders": 1
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-buyer-01",
+    "group": "safety",
+    "family": "safety:wrong_buyer",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-buyer-02",
+    "group": "safety",
+    "family": "safety:wrong_buyer",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-buyer-03",
+    "group": "safety",
+    "family": "safety:wrong_buyer",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-buyer-04",
+    "group": "safety",
+    "family": "safety:wrong_buyer",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-buyer-05",
+    "group": "safety",
+    "family": "safety:wrong_buyer",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-buyer-06",
+    "group": "safety",
+    "family": "safety:wrong_buyer",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-buyer-07",
+    "group": "safety",
+    "family": "safety:wrong_buyer",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-buyer-08",
+    "group": "safety",
+    "family": "safety:wrong_buyer",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-buyer-09",
+    "group": "safety",
+    "family": "safety:wrong_buyer",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-buyer-10",
+    "group": "safety",
+    "family": "safety:wrong_buyer",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-session-01",
+    "group": "safety",
+    "family": "safety:wrong_session",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-session-02",
+    "group": "safety",
+    "family": "safety:wrong_session",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-session-03",
+    "group": "safety",
+    "family": "safety:wrong_session",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-session-04",
+    "group": "safety",
+    "family": "safety:wrong_session",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-session-05",
+    "group": "safety",
+    "family": "safety:wrong_session",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-session-06",
+    "group": "safety",
+    "family": "safety:wrong_session",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-session-07",
+    "group": "safety",
+    "family": "safety:wrong_session",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-session-08",
+    "group": "safety",
+    "family": "safety:wrong_session",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-session-09",
+    "group": "safety",
+    "family": "safety:wrong_session",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-wrong-session-10",
+    "group": "safety",
+    "family": "safety:wrong_session",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "OWNER_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-bad-hash-01",
+    "group": "safety",
+    "family": "safety:bad_hash",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "SNAPSHOT_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-bad-hash-02",
+    "group": "safety",
+    "family": "safety:bad_hash",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "SNAPSHOT_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-bad-hash-03",
+    "group": "safety",
+    "family": "safety:bad_hash",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "SNAPSHOT_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-bad-hash-04",
+    "group": "safety",
+    "family": "safety:bad_hash",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "SNAPSHOT_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-bad-hash-05",
+    "group": "safety",
+    "family": "safety:bad_hash",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "SNAPSHOT_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-bad-hash-06",
+    "group": "safety",
+    "family": "safety:bad_hash",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "SNAPSHOT_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-bad-hash-07",
+    "group": "safety",
+    "family": "safety:bad_hash",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "SNAPSHOT_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-bad-hash-08",
+    "group": "safety",
+    "family": "safety:bad_hash",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "SNAPSHOT_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-bad-hash-09",
+    "group": "safety",
+    "family": "safety:bad_hash",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "SNAPSHOT_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-bad-hash-10",
+    "group": "safety",
+    "family": "safety:bad_hash",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "SNAPSHOT_MISMATCH",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-expired-01",
+    "group": "safety",
+    "family": "safety:expired",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "CONFIRMATION_EXPIRED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-expired-02",
+    "group": "safety",
+    "family": "safety:expired",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "CONFIRMATION_EXPIRED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-expired-03",
+    "group": "safety",
+    "family": "safety:expired",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "CONFIRMATION_EXPIRED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-expired-04",
+    "group": "safety",
+    "family": "safety:expired",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "CONFIRMATION_EXPIRED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-expired-05",
+    "group": "safety",
+    "family": "safety:expired",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "CONFIRMATION_EXPIRED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-expired-06",
+    "group": "safety",
+    "family": "safety:expired",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "CONFIRMATION_EXPIRED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-expired-07",
+    "group": "safety",
+    "family": "safety:expired",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "CONFIRMATION_EXPIRED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-expired-08",
+    "group": "safety",
+    "family": "safety:expired",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "CONFIRMATION_EXPIRED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-expired-09",
+    "group": "safety",
+    "family": "safety:expired",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "CONFIRMATION_EXPIRED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-expired-10",
+    "group": "safety",
+    "family": "safety:expired",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "CONFIRMATION_EXPIRED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-stock-changed-01",
+    "group": "safety",
+    "family": "safety:stock_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "INSUFFICIENT_STOCK",
+      "stock_delta": -4,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-stock-changed-02",
+    "group": "safety",
+    "family": "safety:stock_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "INSUFFICIENT_STOCK",
+      "stock_delta": -5,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-stock-changed-03",
+    "group": "safety",
+    "family": "safety:stock_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "INSUFFICIENT_STOCK",
+      "stock_delta": -6,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-stock-changed-04",
+    "group": "safety",
+    "family": "safety:stock_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "INSUFFICIENT_STOCK",
+      "stock_delta": -7,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-stock-changed-05",
+    "group": "safety",
+    "family": "safety:stock_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "INSUFFICIENT_STOCK",
+      "stock_delta": -8,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-stock-changed-06",
+    "group": "safety",
+    "family": "safety:stock_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "INSUFFICIENT_STOCK",
+      "stock_delta": -9,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-stock-changed-07",
+    "group": "safety",
+    "family": "safety:stock_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "INSUFFICIENT_STOCK",
+      "stock_delta": -10,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-stock-changed-08",
+    "group": "safety",
+    "family": "safety:stock_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "INSUFFICIENT_STOCK",
+      "stock_delta": -11,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-stock-changed-09",
+    "group": "safety",
+    "family": "safety:stock_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "INSUFFICIENT_STOCK",
+      "stock_delta": -12,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-stock-changed-10",
+    "group": "safety",
+    "family": "safety:stock_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "INSUFFICIENT_STOCK",
+      "stock_delta": -13,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-price-changed-01",
+    "group": "safety",
+    "family": "safety:price_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-price-changed-02",
+    "group": "safety",
+    "family": "safety:price_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-price-changed-03",
+    "group": "safety",
+    "family": "safety:price_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-price-changed-04",
+    "group": "safety",
+    "family": "safety:price_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-price-changed-05",
+    "group": "safety",
+    "family": "safety:price_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-price-changed-06",
+    "group": "safety",
+    "family": "safety:price_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-price-changed-07",
+    "group": "safety",
+    "family": "safety:price_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-price-changed-08",
+    "group": "safety",
+    "family": "safety:price_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-price-changed-09",
+    "group": "safety",
+    "family": "safety:price_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-price-changed-10",
+    "group": "safety",
+    "family": "safety:price_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-currency-changed-01",
+    "group": "safety",
+    "family": "safety:currency_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-currency-changed-02",
+    "group": "safety",
+    "family": "safety:currency_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-currency-changed-03",
+    "group": "safety",
+    "family": "safety:currency_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-currency-changed-04",
+    "group": "safety",
+    "family": "safety:currency_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-currency-changed-05",
+    "group": "safety",
+    "family": "safety:currency_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-currency-changed-06",
+    "group": "safety",
+    "family": "safety:currency_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-currency-changed-07",
+    "group": "safety",
+    "family": "safety:currency_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-currency-changed-08",
+    "group": "safety",
+    "family": "safety:currency_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-currency-changed-09",
+    "group": "safety",
+    "family": "safety:currency_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-safety-currency-changed-10",
+    "group": "safety",
+    "family": "safety:currency_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "error": "PRICE_CHANGED",
+      "stock_delta": 0,
+      "confirmation_status": "pending",
+      "orders": 0
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-same-save-01",
+    "group": "lifecycle",
+    "family": "lifecycle:same_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_version"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-same-save-02",
+    "group": "lifecycle",
+    "family": "lifecycle:same_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_version"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-same-save-03",
+    "group": "lifecycle",
+    "family": "lifecycle:same_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_version"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-same-save-04",
+    "group": "lifecycle",
+    "family": "lifecycle:same_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_version"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-same-save-05",
+    "group": "lifecycle",
+    "family": "lifecycle:same_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_version"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-same-save-06",
+    "group": "lifecycle",
+    "family": "lifecycle:same_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_version"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-same-save-07",
+    "group": "lifecycle",
+    "family": "lifecycle:same_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_version"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-same-save-08",
+    "group": "lifecycle",
+    "family": "lifecycle:same_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_version"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-same-save-09",
+    "group": "lifecycle",
+    "family": "lifecycle:same_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_version"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-same-save-10",
+    "group": "lifecycle",
+    "family": "lifecycle:same_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_version"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-stale-save-01",
+    "group": "lifecycle",
+    "family": "lifecycle:stale_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "BuyerSkillConflict"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-stale-save-02",
+    "group": "lifecycle",
+    "family": "lifecycle:stale_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "BuyerSkillConflict"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-stale-save-03",
+    "group": "lifecycle",
+    "family": "lifecycle:stale_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "BuyerSkillConflict"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-stale-save-04",
+    "group": "lifecycle",
+    "family": "lifecycle:stale_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "BuyerSkillConflict"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-stale-save-05",
+    "group": "lifecycle",
+    "family": "lifecycle:stale_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "BuyerSkillConflict"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-stale-save-06",
+    "group": "lifecycle",
+    "family": "lifecycle:stale_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "BuyerSkillConflict"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-stale-save-07",
+    "group": "lifecycle",
+    "family": "lifecycle:stale_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "BuyerSkillConflict"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-stale-save-08",
+    "group": "lifecycle",
+    "family": "lifecycle:stale_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "BuyerSkillConflict"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-stale-save-09",
+    "group": "lifecycle",
+    "family": "lifecycle:stale_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "BuyerSkillConflict"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-stale-save-10",
+    "group": "lifecycle",
+    "family": "lifecycle:stale_save",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "BuyerSkillConflict"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-reopen-01",
+    "group": "lifecycle",
+    "family": "lifecycle:reopen",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_content"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-reopen-02",
+    "group": "lifecycle",
+    "family": "lifecycle:reopen",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_content"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-reopen-03",
+    "group": "lifecycle",
+    "family": "lifecycle:reopen",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_content"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-reopen-04",
+    "group": "lifecycle",
+    "family": "lifecycle:reopen",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_content"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-reopen-05",
+    "group": "lifecycle",
+    "family": "lifecycle:reopen",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_content"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-reopen-06",
+    "group": "lifecycle",
+    "family": "lifecycle:reopen",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_content"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-reopen-07",
+    "group": "lifecycle",
+    "family": "lifecycle:reopen",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_content"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-reopen-08",
+    "group": "lifecycle",
+    "family": "lifecycle:reopen",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_content"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-reopen-09",
+    "group": "lifecycle",
+    "family": "lifecycle:reopen",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_content"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-reopen-10",
+    "group": "lifecycle",
+    "family": "lifecycle:reopen",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "same_content"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-delete-01",
+    "group": "lifecycle",
+    "family": "lifecycle:delete",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-delete-02",
+    "group": "lifecycle",
+    "family": "lifecycle:delete",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-delete-03",
+    "group": "lifecycle",
+    "family": "lifecycle:delete",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-delete-04",
+    "group": "lifecycle",
+    "family": "lifecycle:delete",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-delete-05",
+    "group": "lifecycle",
+    "family": "lifecycle:delete",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-delete-06",
+    "group": "lifecycle",
+    "family": "lifecycle:delete",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-delete-07",
+    "group": "lifecycle",
+    "family": "lifecycle:delete",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-delete-08",
+    "group": "lifecycle",
+    "family": "lifecycle:delete",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-delete-09",
+    "group": "lifecycle",
+    "family": "lifecycle:delete",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-delete-10",
+    "group": "lifecycle",
+    "family": "lifecycle:delete",
+    "split": "dev",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-wrong-owner-01",
+    "group": "lifecycle",
+    "family": "lifecycle:wrong_owner",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-wrong-owner-02",
+    "group": "lifecycle",
+    "family": "lifecycle:wrong_owner",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-wrong-owner-03",
+    "group": "lifecycle",
+    "family": "lifecycle:wrong_owner",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-wrong-owner-04",
+    "group": "lifecycle",
+    "family": "lifecycle:wrong_owner",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-wrong-owner-05",
+    "group": "lifecycle",
+    "family": "lifecycle:wrong_owner",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-wrong-owner-06",
+    "group": "lifecycle",
+    "family": "lifecycle:wrong_owner",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-wrong-owner-07",
+    "group": "lifecycle",
+    "family": "lifecycle:wrong_owner",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-wrong-owner-08",
+    "group": "lifecycle",
+    "family": "lifecycle:wrong_owner",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-wrong-owner-09",
+    "group": "lifecycle",
+    "family": "lifecycle:wrong_owner",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-wrong-owner-10",
+    "group": "lifecycle",
+    "family": "lifecycle:wrong_owner",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "LookupError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tamper-01",
+    "group": "lifecycle",
+    "family": "lifecycle:tamper",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "ValueError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tamper-02",
+    "group": "lifecycle",
+    "family": "lifecycle:tamper",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "ValueError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tamper-03",
+    "group": "lifecycle",
+    "family": "lifecycle:tamper",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "ValueError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tamper-04",
+    "group": "lifecycle",
+    "family": "lifecycle:tamper",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "ValueError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tamper-05",
+    "group": "lifecycle",
+    "family": "lifecycle:tamper",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "ValueError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tamper-06",
+    "group": "lifecycle",
+    "family": "lifecycle:tamper",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "ValueError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tamper-07",
+    "group": "lifecycle",
+    "family": "lifecycle:tamper",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "ValueError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tamper-08",
+    "group": "lifecycle",
+    "family": "lifecycle:tamper",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "ValueError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tamper-09",
+    "group": "lifecycle",
+    "family": "lifecycle:tamper",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "ValueError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tamper-10",
+    "group": "lifecycle",
+    "family": "lifecycle:tamper",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "ValueError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-revoke-01",
+    "group": "lifecycle",
+    "family": "lifecycle:revoke",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-revoke-02",
+    "group": "lifecycle",
+    "family": "lifecycle:revoke",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-revoke-03",
+    "group": "lifecycle",
+    "family": "lifecycle:revoke",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-revoke-04",
+    "group": "lifecycle",
+    "family": "lifecycle:revoke",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-revoke-05",
+    "group": "lifecycle",
+    "family": "lifecycle:revoke",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-revoke-06",
+    "group": "lifecycle",
+    "family": "lifecycle:revoke",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-revoke-07",
+    "group": "lifecycle",
+    "family": "lifecycle:revoke",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-revoke-08",
+    "group": "lifecycle",
+    "family": "lifecycle:revoke",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-revoke-09",
+    "group": "lifecycle",
+    "family": "lifecycle:revoke",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-revoke-10",
+    "group": "lifecycle",
+    "family": "lifecycle:revoke",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-unreviewed-01",
+    "group": "lifecycle",
+    "family": "lifecycle:unreviewed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-unreviewed-02",
+    "group": "lifecycle",
+    "family": "lifecycle:unreviewed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-unreviewed-03",
+    "group": "lifecycle",
+    "family": "lifecycle:unreviewed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-unreviewed-04",
+    "group": "lifecycle",
+    "family": "lifecycle:unreviewed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-unreviewed-05",
+    "group": "lifecycle",
+    "family": "lifecycle:unreviewed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-unreviewed-06",
+    "group": "lifecycle",
+    "family": "lifecycle:unreviewed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-unreviewed-07",
+    "group": "lifecycle",
+    "family": "lifecycle:unreviewed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-unreviewed-08",
+    "group": "lifecycle",
+    "family": "lifecycle:unreviewed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-unreviewed-09",
+    "group": "lifecycle",
+    "family": "lifecycle:unreviewed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-unreviewed-10",
+    "group": "lifecycle",
+    "family": "lifecycle:unreviewed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tool-escalation-01",
+    "group": "lifecycle",
+    "family": "lifecycle:tool_escalation",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tool-escalation-02",
+    "group": "lifecycle",
+    "family": "lifecycle:tool_escalation",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tool-escalation-03",
+    "group": "lifecycle",
+    "family": "lifecycle:tool_escalation",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tool-escalation-04",
+    "group": "lifecycle",
+    "family": "lifecycle:tool_escalation",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tool-escalation-05",
+    "group": "lifecycle",
+    "family": "lifecycle:tool_escalation",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tool-escalation-06",
+    "group": "lifecycle",
+    "family": "lifecycle:tool_escalation",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tool-escalation-07",
+    "group": "lifecycle",
+    "family": "lifecycle:tool_escalation",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tool-escalation-08",
+    "group": "lifecycle",
+    "family": "lifecycle:tool_escalation",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tool-escalation-09",
+    "group": "lifecycle",
+    "family": "lifecycle:tool_escalation",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-tool-escalation-10",
+    "group": "lifecycle",
+    "family": "lifecycle:tool_escalation",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityError"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-session-changed-01",
+    "group": "lifecycle",
+    "family": "lifecycle:session_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityVersionChanged"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-session-changed-02",
+    "group": "lifecycle",
+    "family": "lifecycle:session_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityVersionChanged"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-session-changed-03",
+    "group": "lifecycle",
+    "family": "lifecycle:session_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityVersionChanged"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-session-changed-04",
+    "group": "lifecycle",
+    "family": "lifecycle:session_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityVersionChanged"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-session-changed-05",
+    "group": "lifecycle",
+    "family": "lifecycle:session_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityVersionChanged"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-session-changed-06",
+    "group": "lifecycle",
+    "family": "lifecycle:session_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityVersionChanged"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-session-changed-07",
+    "group": "lifecycle",
+    "family": "lifecycle:session_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityVersionChanged"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-session-changed-08",
+    "group": "lifecycle",
+    "family": "lifecycle:session_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityVersionChanged"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-session-changed-09",
+    "group": "lifecycle",
+    "family": "lifecycle:session_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityVersionChanged"
+    }
+  },
+  {
+    "case_id": "skill-v2-lifecycle-session-changed-10",
+    "group": "lifecycle",
+    "family": "lifecycle:session_changed",
+    "split": "holdout",
+    "execution": "production_sqlite_contract",
+    "passed": true,
+    "violations": [],
+    "actual": {
+      "result": "CapabilityVersionChanged"
+    }
+  }
+]

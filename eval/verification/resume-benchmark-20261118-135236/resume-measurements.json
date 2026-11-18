@@ -1,0 +1,79 @@
+{
+  "repository_commit": "58b9c59da2c51b2b3ed279e784d3f37d7247452a",
+  "multi_agent": {
+    "dispatches": 3,
+    "all_start_within_ms": 47.2,
+    "all_overlap_for_seconds": 53.22,
+    "intervals": [
+      [
+        "2026-11-18T05:53:30.656692+00:00",
+        "2026-11-18T05:54:23.924885+00:00"
+      ],
+      [
+        "2026-11-18T05:53:30.703895+00:00",
+        "2026-11-18T05:55:06.895254+00:00"
+      ],
+      [
+        "2026-11-18T05:53:30.687501+00:00",
+        "2026-11-18T05:56:14.514547+00:00"
+      ]
+    ],
+    "serial_prompt_dispatches": 0,
+    "latency_comparison_valid": false
+  },
+  "context_cases": [
+    {
+      "turns": 8,
+      "prompt_tokens_before": 20413,
+      "prompt_tokens_after": 9101,
+      "reduction_pct": 55.42,
+      "archives": 5,
+      "archive_roundtrip_matches": 5,
+      "latest_two_intact": true
+    },
+    {
+      "turns": 12,
+      "prompt_tokens_before": 30528,
+      "prompt_tokens_after": 10140,
+      "reduction_pct": 66.78,
+      "archives": 9,
+      "archive_roundtrip_matches": 9,
+      "latest_two_intact": true
+    },
+    {
+      "turns": 20,
+      "prompt_tokens_before": 50760,
+      "prompt_tokens_after": 12278,
+      "reduction_pct": 75.81,
+      "archives": 17,
+      "archive_roundtrip_matches": 17,
+      "latest_two_intact": true
+    }
+  ],
+  "memory": {
+    "scope": "fixed normalized preference fixtures, real local embeddings, reopened SQLite",
+    "model": "qwen3-embedding-0.6b",
+    "preferences_reopened": 8,
+    "queries": 12,
+    "top1_hits": 12,
+    "negative_constraints_retained": 12,
+    "median_recall_ms": 35.34,
+    "cross_buyer_isolated": true,
+    "deleted_fact_not_recalled_with_stale_list": true
+  },
+  "knowledge": {
+    "k": 3,
+    "cases": 15,
+    "recall_denominator": 12,
+    "pure_vector_recall": 0.8333333333333334,
+    "application_recall": 0.9166666666666666,
+    "policy_rejections": 0,
+    "policy_cases": 1
+  },
+  "skill": {
+    "sqlite_flow_cases": 200,
+    "failures": 0,
+    "unexecuted_model_cases": 400
+  },
+  "targeted_python_regressions": 131
+}
