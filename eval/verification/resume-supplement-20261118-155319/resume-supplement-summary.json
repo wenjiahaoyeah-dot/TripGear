@@ -1,0 +1,53 @@
+{
+  "previous_metrics": "eval/verification/resume-benchmark-20261118-135236/resume-measurements.json",
+  "harness_targeted_tests_passed": 77,
+  "harness_contract_gate": {
+    "tests": 848,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 1,
+    "exit_code": 0,
+    "missing_test_modules": [],
+    "passed": false,
+    "passed_count": 847,
+    "elapsed_ms": 12700.592042063363,
+    "skip_reasons": [
+      "Windows chmod 兼容回归"
+    ]
+  },
+  "trace_stream_tests_passed": 113,
+  "otlp_integration_spans": [
+    "HTTP",
+    "queue consumption",
+    "Agent",
+    "model",
+    "tool"
+  ],
+  "otlp_integration_scope": "local HTTP collector with controlled native AgentScope model responses; no live Langfuse export",
+  "agui_live": {
+    "run_id": "resume-agui-6de08584f7bf",
+    "frames": 307,
+    "break_after_frames": 66,
+    "restored_frames": 241,
+    "cursor_positions_verified": 10,
+    "cursor_positions_exact": 10,
+    "duplicate_post_events_equal": true,
+    "initial_model_requests_observed": 2,
+    "duplicate_model_requests_observed": 0,
+    "terminal_event": "RUN_FINISHED",
+    "events_by_type": {
+      "RUN_STARTED": 1,
+      "STATE_SNAPSHOT": 7,
+      "TOOL_CALL_START": 1,
+      "CUSTOM": 5,
+      "TOOL_CALL_ARGS": 50,
+      "TOOL_CALL_END": 1,
+      "TOOL_CALL_RESULT": 1,
+      "TEXT_MESSAGE_START": 1,
+      "TEXT_MESSAGE_CONTENT": 237,
+      "TEXT_MESSAGE_END": 1,
+      "MESSAGES_SNAPSHOT": 1,
+      "RUN_FINISHED": 1
+    }
+  }
+}

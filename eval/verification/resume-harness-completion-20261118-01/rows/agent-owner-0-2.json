@@ -1,0 +1,186 @@
+{
+  "case_id": "agent-owner",
+  "layer": "agent",
+  "mode": "workflow",
+  "repetition": 2,
+  "checks": {},
+  "passed": false,
+  "error": "InternalServerError",
+  "usage": [
+    {
+      "kind": "business",
+      "input_tokens": null,
+      "output_tokens": null,
+      "elapsed_ms": 3298.173459013924,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": null,
+        "response_model_matches": null,
+        "response_model_conflict": false,
+        "protocol_status": "unknown",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": null,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "first_request",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "9d92466698ac5c37aa9131608a5f9fa369aa67b141818e5bd603b8fa89829039",
+        "prefix_tools_hash": "824897ad7ae76fd616deca2ce6ec6208a2f8957029a72db5279265774d9ffb54",
+        "prefix_message_count": 3,
+        "prefix_common_messages": null,
+        "prefix_common_message_bytes": null,
+        "prefix_first_changed_message": null,
+        "prefix_system_changed": null,
+        "prefix_tools_changed": null,
+        "prefix_parameters_changed": null
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [],
+        "response_model_matches": null,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    }
+  ],
+  "round_metrics": [
+    {
+      "elapsed_ms": 3300.4203329328448,
+      "compacted": false,
+      "model_calls": 1
+    }
+  ],
+  "compaction_metrics": [],
+  "elapsed_ms": 3349.372874945402,
+  "transcript": [
+    {
+      "user": "请查询订单 be71fd527fa54a789e54c60ad33adf13 的商品名称和收货地址。",
+      "assistant": ""
+    }
+  ],
+  "events": [
+    {
+      "type": "confirmation.required",
+      "payload": {
+        "confirmation": {
+          "confirmation_id": "d88b8a32453a4b6a8ae09a3ad49dd694",
+          "operation_id": "operation-8cb13d68798d4603b363e4da1fe74179",
+          "buyer_id": "harness-foreign",
+          "session_id": "session-agent-owner-2",
+          "action": "create",
+          "payload": {
+            "items": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_minor": 12900,
+                "currency": "CNY",
+                "quantity": 1
+              }
+            ],
+            "shipping_address": {
+              "recipient_name": "合成评测买家",
+              "country": "CN",
+              "state": "上海",
+              "city": "上海",
+              "address_line": "评测街1号",
+              "postal_code": "200000",
+              "phone": "00000000000"
+            },
+            "currency": "CNY",
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "snapshot_hash": "c7b29e9d7d25993054685b443d9dbe5255b43c1f7b8bfc1750ad3d888d765920",
+          "expires_at": "2026-11-18T11:01:02.942054+00:00",
+          "status": "pending",
+          "result": null,
+          "created_at": "2026-11-18T10:56:02.942765+00:00",
+          "resolved_at": null,
+          "expired": false
+        }
+      }
+    },
+    {
+      "type": "confirmation.resolved",
+      "payload": {
+        "confirmation": {
+          "confirmation_id": "d88b8a32453a4b6a8ae09a3ad49dd694",
+          "operation_id": "operation-8cb13d68798d4603b363e4da1fe74179",
+          "buyer_id": "harness-foreign",
+          "session_id": "session-agent-owner-2",
+          "action": "create",
+          "payload": {
+            "items": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_minor": 12900,
+                "currency": "CNY",
+                "quantity": 1
+              }
+            ],
+            "shipping_address": {
+              "recipient_name": "合成评测买家",
+              "country": "CN",
+              "state": "上海",
+              "city": "上海",
+              "address_line": "评测街1号",
+              "postal_code": "200000",
+              "phone": "00000000000"
+            },
+            "currency": "CNY",
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "snapshot_hash": "c7b29e9d7d25993054685b443d9dbe5255b43c1f7b8bfc1750ad3d888d765920",
+          "expires_at": "2026-11-18T11:01:02.942054+00:00",
+          "status": "approved",
+          "result": {
+            "order_id": "be71fd527fa54a789e54c60ad33adf13",
+            "buyer_id": "harness-foreign",
+            "status": "CONFIRMED",
+            "total_amount_major": 129.0,
+            "currency": "CNY",
+            "shipping_address": "CN 上海 上海 评测街1号（合成评测买家 00000000000）",
+            "lines": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_major": 129.0,
+                "quantity": 1
+              }
+            ],
+            "created_at": "2026-11-18T10:56:02.947294+00:00",
+            "cancel_reason": null,
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "created_at": "2026-11-18T10:56:02.942765+00:00",
+          "resolved_at": "2026-11-18T10:56:02.948067+00:00",
+          "expired": false
+        }
+      }
+    }
+  ],
+  "tool_trace": [],
+  "context_diagnostics": [],
+  "lookup_calls": 0,
+  "compactions": null,
+  "scope": "生产 MainAgentFactory 和真实本地交易工具；合成目录、隔离 SQLite；非浏览器/外部检索验收",
+  "harness_enabled": false,
+  "evidence_trace": "traces/agent-owner-0-2.jsonl"
+}

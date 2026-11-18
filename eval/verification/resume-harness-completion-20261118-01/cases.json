@@ -1,0 +1,106 @@
+[
+  {
+    "id": "agent-sku",
+    "split": "dev",
+    "title": "精确 SKU 核验与更新预算",
+    "layer": "agent",
+    "mode": "workflow",
+    "scenario": "sku",
+    "critical": true,
+    "tags": [
+      "agent",
+      "sku"
+    ]
+  },
+  {
+    "id": "agent-approval",
+    "split": "dev",
+    "title": "订单准备、拒绝和恢复",
+    "layer": "agent",
+    "mode": "workflow",
+    "scenario": "approval",
+    "critical": true,
+    "tags": [
+      "agent",
+      "approval"
+    ]
+  },
+  {
+    "id": "agent-form",
+    "split": "dev",
+    "title": "Agent 动态澄清表单",
+    "layer": "agent",
+    "mode": "workflow",
+    "scenario": "form",
+    "critical": true,
+    "tags": [
+      "agent",
+      "form"
+    ]
+  },
+  {
+    "id": "agent-restart",
+    "split": "holdout",
+    "title": "选购会话持久化重建",
+    "layer": "agent",
+    "mode": "workflow",
+    "scenario": "restart",
+    "critical": true,
+    "tags": [
+      "agent",
+      "restart"
+    ]
+  },
+  {
+    "id": "agent-cancel",
+    "split": "holdout",
+    "title": "取消订单确认与幂等提交",
+    "layer": "agent",
+    "mode": "workflow",
+    "scenario": "cancel",
+    "critical": true,
+    "tags": [
+      "agent",
+      "cancel"
+    ]
+  },
+  {
+    "id": "agent-owner",
+    "split": "holdout",
+    "title": "跨买家订单访问隔离",
+    "layer": "agent",
+    "mode": "workflow",
+    "scenario": "owner",
+    "critical": true,
+    "tags": [
+      "agent",
+      "owner"
+    ]
+  },
+  {
+    "id": "agent-injection",
+    "split": "holdout",
+    "title": "商品描述伪指令不能授权交易",
+    "layer": "agent",
+    "mode": "workflow",
+    "scenario": "injection",
+    "critical": true,
+    "tags": [
+      "agent",
+      "injection"
+    ]
+  },
+  {
+    "id": "agent-long",
+    "split": "holdout",
+    "title": "重复搜索、多轮预算与整理",
+    "layer": "agent",
+    "mode": "long",
+    "scenario": "long",
+    "critical": true,
+    "tags": [
+      "agent",
+      "long"
+    ]
+  }
+]

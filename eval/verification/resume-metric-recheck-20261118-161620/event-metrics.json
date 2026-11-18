@@ -1,0 +1,117 @@
+{
+  "websocket_eventbus_definition_count": 17,
+  "websocket_eventbus_types": [
+    "ui.surface",
+    "agent.dispatch",
+    "tool.invoke",
+    "tool.result",
+    "token.delta",
+    "plan.update",
+    "context.compressed",
+    "model.fallback",
+    "usage.summary",
+    "cache.hit",
+    "task.queued",
+    "task.started",
+    "confirmation.required",
+    "confirmation.resolved",
+    "skill.preload",
+    "final.result",
+    "error"
+  ],
+  "agui_sse_distinct_event_types_in_prior_run": 12,
+  "original_run_frames": 307,
+  "identical_resubmissions": 20,
+  "extra_model_requests": 0,
+  "payload_identical": true,
+  "scope": "repeat POST with same runId and body; counts idempotent reuse, not user behavior",
+  "local_demo_run_rollup": [
+    {
+      "day": "2026-11-18",
+      "distinct_demo_buyer_ids": 2,
+      "runs": 6
+    }
+  ],
+  "attempts": [
+    {
+      "request_id": "b5b1b6c718c34fb197f9e7f072da3a53",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "80480c4c4c2c4e28a11665b2f7e5a861",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "ab33b411b308401ab3b193f918eba6b4",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "abee8f5ba9c1400caecbecfe118f42b2",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "e850e19bee104c2ca07cf84f1a353626",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "846dfbbd446444c6b3fd604a6ba1e5df",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "f8a3d774812044ebb4a2e1c88d8aee09",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "289fab9197004a91b344a1078c661b96",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "583be07f9a804163843afe1b2ac24543",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "33c35e5214dc46e3bdd5f2c4dfdae546",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "04aae15004d84989b7c3bfa0d35a9a87",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "b8e133777e624197a76d246854ee5a86",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "5aa7e9088c1643d1bec526aeb7f4657a",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "e8990f01d1734fbe85fc23de829def57",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "3e24688a92e246c9adf2865bc8c049aa",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "c4b49edb5d3d4d15b72290c149cac86b",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "ac5fc9381039401b9ab251a6a533bf32",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "5938f3e64f4b40e4abf74ed7f67c894b",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "5ee39520111f4bcb951e70db54345009",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    },
+    {
+      "request_id": "5bee114eca934069a263963e4bc4e523",
+      "payload_sha256": "a5511b15f5d65fd173ec26c8d5a543ec221123a28b3de4b1576c9ca432ebcc2d"
+    }
+  ]
+}

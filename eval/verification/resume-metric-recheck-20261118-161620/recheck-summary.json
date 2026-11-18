@@ -1,0 +1,151 @@
+{
+  "rt_same_tasks_single_slot": {
+    "scope": "same three real SearchAgent subtasks with a fixed five-product catalog, single local inference slot, excludes MainAgent planning and synthesis",
+    "pairs": [
+      {
+        "repetition": 1,
+        "comparable": true,
+        "serial_seconds": 23.540083625004627,
+        "parallel_seconds": 23.505412917002104,
+        "reduction_pct": 0.14728370788663625
+      },
+      {
+        "repetition": 2,
+        "comparable": true,
+        "serial_seconds": 22.434659208054654,
+        "parallel_seconds": 23.96692154102493,
+        "reduction_pct": -6.829889051402005
+      }
+    ],
+    "median_reduction_pct": -3.3413026717576844
+  },
+  "context_12_round_total_input": {
+    "scope": "12-round controlled replay from actual emitted product results, one post-tool model input counted per round, using Qwen chat template and tokenizer; no generation or cache metric",
+    "totals": {
+      "baseline": 199458,
+      "archive": 97578
+    },
+    "reduction_pct": 51.07842252504287,
+    "rows": [
+      {
+        "turn": 1,
+        "baseline": 2717,
+        "archive": 2717
+      },
+      {
+        "turn": 2,
+        "baseline": 5245,
+        "archive": 5245
+      },
+      {
+        "turn": 3,
+        "baseline": 7773,
+        "archive": 7773
+      },
+      {
+        "turn": 4,
+        "baseline": 10301,
+        "archive": 8038
+      },
+      {
+        "turn": 5,
+        "baseline": 12829,
+        "archive": 8301
+      },
+      {
+        "turn": 6,
+        "baseline": 15357,
+        "archive": 8563
+      },
+      {
+        "turn": 7,
+        "baseline": 17885,
+        "archive": 8828
+      },
+      {
+        "turn": 8,
+        "baseline": 20413,
+        "archive": 9094
+      },
+      {
+        "turn": 9,
+        "baseline": 22941,
+        "archive": 9356
+      },
+      {
+        "turn": 10,
+        "baseline": 25470,
+        "archive": 9621
+      },
+      {
+        "turn": 11,
+        "baseline": 27999,
+        "archive": 9888
+      },
+      {
+        "turn": 12,
+        "baseline": 30528,
+        "archive": 10154
+      }
+    ]
+  },
+  "harness_task_pass": {
+    "false": {
+      "passed": 1,
+      "total": 3
+    },
+    "true": {
+      "passed": 1,
+      "total": 3
+    }
+  },
+  "retrieval_k": 100,
+  "retrieval": {
+    "overall": {
+      "count": 616,
+      "bm25": 0.5535714285714286,
+      "dense": 1.0,
+      "hybrid": 1.0,
+      "hybrid_vs_dense_pp": 0.0,
+      "hybrid_vs_bm25_pp": 44.64285714285714,
+      "relative_vs_dense_pct": 0.0,
+      "relative_vs_bm25_pct": 80.64516129032258,
+      "precision_at_100": {
+        "bm25": 0.06498682669198665,
+        "dense": 0.04446227939616982,
+        "hybrid": 0.04095906192230953,
+        "relative_vs_bm25_pct": -36.973285191412366
+      }
+    },
+    "cross_language": {
+      "count": 400,
+      "bm25": 0.3125,
+      "dense": 1.0,
+      "hybrid": 1.0,
+      "hybrid_vs_dense_pp": 0.0,
+      "hybrid_vs_bm25_pp": 68.75,
+      "relative_vs_dense_pct": 0.0,
+      "relative_vs_bm25_pct": 220.00000000000003,
+      "precision_at_100": {
+        "bm25": 0.061984686744665334,
+        "dense": 0.04418557734063641,
+        "hybrid": 0.043081092760799244,
+        "relative_vs_bm25_pct": -30.497200158058412
+      }
+    }
+  },
+  "event_metrics": {
+    "websocket_eventbus_definition_count": 17,
+    "agui_sse_distinct_event_types_in_prior_run": 12,
+    "identical_resubmissions": 20,
+    "extra_model_requests": 0,
+    "local_demo_run_rollup": [
+      {
+        "day": "2026-11-18",
+        "distinct_demo_buyer_ids": 2,
+        "runs": 6
+      }
+    ]
+  },
+  "no_production_dau_or_manual_badcase_timing_baseline": true
+}

@@ -1,0 +1,26 @@
+{
+  "run_id": "resume-agui-6de08584f7bf",
+  "frames": 307,
+  "break_after_frames": 66,
+  "restored_frames": 241,
+  "cursor_positions_verified": 10,
+  "cursor_positions_exact": 10,
+  "duplicate_post_events_equal": true,
+  "initial_model_requests_observed": 2,
+  "duplicate_model_requests_observed": 0,
+  "terminal_event": "RUN_FINISHED",
+  "events_by_type": {
+    "RUN_STARTED": 1,
+    "STATE_SNAPSHOT": 7,
+    "TOOL_CALL_START": 1,
+    "CUSTOM": 5,
+    "TOOL_CALL_ARGS": 50,
+    "TOOL_CALL_END": 1,
+    "TOOL_CALL_RESULT": 1,
+    "TEXT_MESSAGE_START": 1,
+    "TEXT_MESSAGE_CONTENT": 237,
+    "TEXT_MESSAGE_END": 1,
+    "MESSAGES_SNAPSHOT": 1,
+    "RUN_FINISHED": 1
+  }
+}

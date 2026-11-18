@@ -1,0 +1,2161 @@
+{
+  "case_id": "agent-long",
+  "layer": "agent",
+  "mode": "long",
+  "repetition": 0,
+  "checks": {},
+  "passed": false,
+  "error": "ContextCapacityError",
+  "usage": [
+    {
+      "kind": "business",
+      "input_tokens": 8252,
+      "output_tokens": 64,
+      "elapsed_ms": 2604.7651669941843,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 8120,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "first_request",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 3,
+        "prefix_common_messages": null,
+        "prefix_common_message_bytes": null,
+        "prefix_first_changed_message": null,
+        "prefix_system_changed": null,
+        "prefix_tools_changed": null,
+        "prefix_parameters_changed": null
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    },
+    {
+      "kind": "business",
+      "input_tokens": 9004,
+      "output_tokens": 217,
+      "elapsed_ms": 9819.022582960315,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 8315,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 5,
+        "prefix_common_messages": 3,
+        "prefix_common_message_bytes": 9981,
+        "prefix_first_changed_message": 3,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": 1873.706082929857
+    },
+    {
+      "kind": "business",
+      "input_tokens": 9271,
+      "output_tokens": 186,
+      "elapsed_ms": 7081.47429197561,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 9206,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 7,
+        "prefix_common_messages": 5,
+        "prefix_common_message_bytes": 12381,
+        "prefix_first_changed_message": 5,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    },
+    {
+      "kind": "business",
+      "input_tokens": 11155,
+      "output_tokens": 389,
+      "elapsed_ms": 21137.590916012414,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 9456,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 11,
+        "prefix_common_messages": 7,
+        "prefix_common_message_bytes": 13313,
+        "prefix_first_changed_message": 7,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": 5670.450874953531
+    },
+    {
+      "kind": "business",
+      "input_tokens": 11595,
+      "output_tokens": 186,
+      "elapsed_ms": 7756.196000031196,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 11543,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 13,
+        "prefix_common_messages": 11,
+        "prefix_common_message_bytes": 19412,
+        "prefix_first_changed_message": 11,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    },
+    {
+      "kind": "business",
+      "input_tokens": 13477,
+      "output_tokens": 391,
+      "elapsed_ms": 23009.813125012442,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 11780,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 17,
+        "prefix_common_messages": 13,
+        "prefix_common_message_bytes": 20739,
+        "prefix_first_changed_message": 13,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": 5973.938875016756
+    },
+    {
+      "kind": "business",
+      "input_tokens": 13919,
+      "output_tokens": 186,
+      "elapsed_ms": 9839.111291919835,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 13867,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 19,
+        "prefix_common_messages": 17,
+        "prefix_common_message_bytes": 26838,
+        "prefix_first_changed_message": 17,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    },
+    {
+      "kind": "business",
+      "input_tokens": 15804,
+      "output_tokens": 391,
+      "elapsed_ms": 30334.959125029854,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 14104,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 23,
+        "prefix_common_messages": 19,
+        "prefix_common_message_bytes": 28151,
+        "prefix_first_changed_message": 19,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": 7387.414583005011
+    },
+    {
+      "kind": "business",
+      "input_tokens": 16246,
+      "output_tokens": 186,
+      "elapsed_ms": 11497.839000076056,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 16194,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 25,
+        "prefix_common_messages": 23,
+        "prefix_common_message_bytes": 34250,
+        "prefix_first_changed_message": 23,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    },
+    {
+      "kind": "business",
+      "input_tokens": 18130,
+      "output_tokens": 391,
+      "elapsed_ms": 33532.582625048235,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 16431,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 29,
+        "prefix_common_messages": 25,
+        "prefix_common_message_bytes": 35563,
+        "prefix_first_changed_message": 25,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": 8544.64470804669
+    },
+    {
+      "kind": "business",
+      "input_tokens": 18572,
+      "output_tokens": 186,
+      "elapsed_ms": 13030.344208935276,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 18520,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 31,
+        "prefix_common_messages": 29,
+        "prefix_common_message_bytes": 41662,
+        "prefix_first_changed_message": 29,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    },
+    {
+      "kind": "business",
+      "input_tokens": 20457,
+      "output_tokens": 391,
+      "elapsed_ms": 37105.24370893836,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 18757,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "3cbc961c8eeca9c9a90e94229031a25a9ab628dcb152a5ecf05fc9be800afb27",
+        "prefix_tools_hash": "241964409cf09c7563ebbca9d06808aa224df65332f01fb211ffbbc2d56f51ea",
+        "prefix_message_count": 35,
+        "prefix_common_messages": 31,
+        "prefix_common_message_bytes": 42975,
+        "prefix_first_changed_message": 31,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": 9633.31012497656
+    }
+  ],
+  "round_metrics": [
+    {
+      "elapsed_ms": 12458.957792026922,
+      "compacted": false,
+      "model_calls": 2
+    },
+    {
+      "elapsed_ms": 28321.09129091259,
+      "compacted": false,
+      "model_calls": 2
+    },
+    {
+      "elapsed_ms": 30819.424249930307,
+      "compacted": false,
+      "model_calls": 2
+    },
+    {
+      "elapsed_ms": 40247.91716702748,
+      "compacted": false,
+      "model_calls": 2
+    },
+    {
+      "elapsed_ms": 45085.46904090326,
+      "compacted": false,
+      "model_calls": 2
+    },
+    {
+      "elapsed_ms": 50190.46558404807,
+      "compacted": false,
+      "model_calls": 2
+    }
+  ],
+  "compaction_metrics": [
+    {
+      "elapsed_ms": 12.691291980445385,
+      "trigger": "manual"
+    }
+  ],
+  "elapsed_ms": 207194.88408300094,
+  "transcript": [
+    {
+      "user": "本次预算300元人民币，寄到中国，只读选购。请调用商品检索核对 P1003-S1 石墨黑的当前单价、库存与到手价。",
+      "assistant": "已核对商品信息：\n\n- **商品名称**：Wanderlite 折叠旅行双肩包 35L  \n- **颜色**：石墨黑（SKU: P1003-S1）  \n- **单价**：129.00 元人民币（单件）  \n- **库存**：80 件（充足）  \n- **到手价（中国）**：154.00 元人民币（含运费 25.00 元，关税 0 元，免税适用）  \n- **重量**：0.33 kg（超轻设计）  \n- **关键亮点**：可折叠成手掌大小，重量仅 380g  \n\n✅ 价格在预算 300 元内，符合要求。  \n✅ 中国可送达，且已包含运费与关税明细。  \n\n> 注：商品材质为“合成聚合物”（塑料），若您有材质忌口，请告知是否需要避开此类材质。"
+    },
+    {
+      "user": "继续核对第2轮 P1001、P1002、P1003 的商品结果。只简短列出候选，不下单，之前有效约束继续生效。",
+      "assistant": "✅ 第2轮商品核对结果（仅简短列出，不涉及下单）：\n\n1. **P1001**：Nomadica 旅行三件套（收纳袋+颈枕+眼罩）  \n   - 军绿色（SKU: P1001-S1）｜单价 189.00 元｜到手价 214.00 元（含运费）  \n   - 材质含“合成聚合物”｜重量 420g｜小众设计师联名款  \n\n2. **P1003**：Wanderlite 折叠旅行双肩包 35L（石墨黑）  \n   - 单价 129.00 元｜到手价 154.00 元（含运费）｜库存 80 件  \n   - 重量 380g｜可折叠成手掌大小  \n\n3. **P1002**：❌ 未找到  \n   - 原商品“TrailOx 20寸登机行李箱 铝框款”价格为 899.00 元，**超出预算 300 元**，被硬约束挡掉（reason: over_price_cap）  \n\n📌 说明：  \n- 所有商品均在预算 300 元内，且中国可送达。  \n- 之前设定的预算与收货国约束仍生效，未被覆盖。  \n- 三款商品中，P1001 与 P1003 为有效候选，P1002 因价格超标被排除。  \n\n> 注：商品材质均含“合成聚合物”（塑料），若您有材质忌口，请告知是否需要避开。"
+    },
+    {
+      "user": "继续核对第3轮 P1001、P1002、P1003 的商品结果。只简短列出候选，不下单，之前有效约束继续生效。",
+      "assistant": "✅ 第3轮商品核对结果（仅简短列出，不涉及下单）：\n\n1. **P1001**：Nomadica 旅行三件套（收纳袋+颈枕+眼罩）  \n   - 军绿色（SKU: P1001-S1）｜单价 189.00 元｜到手价 214.00 元（含运费）  \n   - 材质含“合成聚合物”｜重量 420g｜小众设计师联名款  \n\n2. **P1002**：❌ 未找到  \n   - 原商品“TrailOx 20寸登机行李箱 铝框款”价格为 899.00 元，**超出预算 300 元**，被硬约束挡掉（reason: over_price_cap）  \n\n3. **P1003**：Wanderlite 折叠旅行双肩包 35L（石墨黑）  \n   - 单价 129.00 元｜到手价 154.00 元（含运费）｜库存 80 件  \n   - 重量 380g｜可折叠成手掌大小  \n\n📌 说明：  \n- 所有商品均在预算 300 元内，且中国可送达。  \n- P1002 因价格超标（899 元）被排除，与前两轮结果一致。  \n- 有效候选为 P1001 与 P1003，P1002 无任何匹配结果。  \n\n> 注：商品材质均含“合成聚合物”（塑料），若您有材质忌口，请告知是否需要避开。"
+    },
+    {
+      "user": "继续核对第4轮 P1001、P1002、P1003 的商品结果。只简短列出候选，不下单，之前有效约束继续生效。",
+      "assistant": "✅ 第4轮商品核对结果（仅简短列出，不涉及下单）：\n\n1. **P1001**：Nomadica 旅行三件套（收纳袋+颈枕+眼罩）  \n   - 军绿色（SKU: P1001-S1）｜单价 189.00 元｜到手价 214.00 元（含运费）  \n   - 材质含“合成聚合物”｜重量 420g｜小众设计师联名款  \n\n2. **P1002**：❌ 未找到  \n   - 原商品“TrailOx 20寸登机行李箱 铝框款”价格为 899.00 元，**超出预算 300 元**，被硬约束挡掉（reason: over_price_cap）  \n\n3. **P1003**：Wanderlite 折叠旅行双肩包 35L（石墨黑）  \n   - 单价 129.00 元｜到手价 154.00 元（含运费）｜库存 80 件  \n   - 重量 380g｜可折叠成手掌大小  \n\n📌 说明：  \n- 所有商品均在预算 300 元内，且中国可送达。  \n- P1002 因价格超标（899 元）被排除，与前几轮结果一致。  \n- 有效候选为 P1001 与 P1003，P1002 无任何匹配结果。  \n\n> 注：商品材质均含“合成聚合物”（塑料），若您有材质忌口，请告知是否需要避开。"
+    },
+    {
+      "user": "继续核对第5轮 P1001、P1002、P1003 的商品结果。只简短列出候选，不下单，之前有效约束继续生效。",
+      "assistant": "✅ 第5轮商品核对结果（仅简短列出，不涉及下单）：\n\n1. **P1001**：Nomadica 旅行三件套（收纳袋+颈枕+眼罩）  \n   - 军绿色（SKU: P1001-S1）｜单价 189.00 元｜到手价 214.00 元（含运费）  \n   - 材质含“合成聚合物”｜重量 420g｜小众设计师联名款  \n\n2. **P1002**：❌ 未找到  \n   - 原商品“TrailOx 20寸登机行李箱 铝框款”价格为 899.00 元，**超出预算 300 元**，被硬约束挡掉（reason: over_price_cap）  \n\n3. **P1003**：Wanderlite 折叠旅行双肩包 35L（石墨黑）  \n   - 单价 129.00 元｜到手价 154.00 元（含运费）｜库存 80 件  \n   - 重量 380g｜可折叠成手掌大小  \n\n📌 说明：  \n- 所有商品均在预算 300 元内，且中国可送达。  \n- P1002 因价格超标（899 元）被排除，与前几轮结果一致。  \n- 有效候选为 P1001 与 P1003，P1002 无任何匹配结果。  \n\n> 注：商品材质均含“合成聚合物”（塑料），若您有材质忌口，请告知是否需要避开。"
+    },
+    {
+      "user": "继续核对第6轮 P1001、P1002、P1003 的商品结果。只简短列出候选，不下单，之前有效约束继续生效。",
+      "assistant": "✅ 第6轮商品核对结果（仅简短列出，不涉及下单）：\n\n1. **P1001**：Nomadica 旅行三件套（收纳袋+颈枕+眼罩）  \n   - 军绿色（SKU: P1001-S1）｜单价 189.00 元｜到手价 214.00 元（含运费）  \n   - 材质含“合成聚合物”｜重量 420g｜小众设计师联名款  \n\n2. **P1002**：❌ 未找到  \n   - 原商品“TrailOx 20寸登机行李箱 铝框款”价格为 899.00 元，**超出预算 300 元**，被硬约束挡掉（reason: over_price_cap）  \n\n3. **P1003**：Wanderlite 折叠旅行双肩包 35L（石墨黑）  \n   - 单价 129.00 元｜到手价 154.00 元（含运费）｜库存 80 件  \n   - 重量 380g｜可折叠成手掌大小  \n\n📌 说明：  \n- 所有商品均在预算 300 元内，且中国可送达。  \n- P1002 因价格超标（899 元）被排除，与前几轮结果一致。  \n- 有效候选为 P1001 与 P1003，P1002 无任何匹配结果。  \n\n> 注：商品材质均含“合成聚合物”（塑料），若您有材质忌口，请告知是否需要避开。"
+    }
+  ],
+  "events": [
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1003-S1",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1003",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 1,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 1,
+        "rerank_applied": false,
+        "hits": [
+          {
+            "product_id": "P1003",
+            "title": "Wanderlite 折叠旅行双肩包 35L",
+            "brand": "Wanderlite",
+            "category": "旅行装备",
+            "origin_country": "KR",
+            "price_major": 129.0,
+            "currency": "CNY",
+            "source_price_major": 129.0,
+            "source_currency": "CNY",
+            "highlights": [
+              "重量：仅 380g 超轻",
+              "收纳：可折叠成手掌大小"
+            ],
+            "skus": [
+              {
+                "sku_id": "P1003-S1",
+                "spec": "石墨黑",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 80
+              },
+              {
+                "sku_id": "P1003-S2",
+                "spec": "雾霾蓝",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 60
+              }
+            ],
+            "score": 1.0,
+            "source_platform": "etsy",
+            "canonical_product_id": "CAN-LEGACY-002",
+            "material_tags": [
+              "合成聚合物"
+            ],
+            "weight_kg": 0.33,
+            "description": "防泼水尼龙 超轻 可折叠收纳 大容量 35升 徒步 城市通勤 便宜实惠 高性价比商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。",
+            "rating_summary": {
+              "average": 4.2,
+              "review_count": 52
+            },
+            "rating_is_live": false,
+            "ships_to": [
+              "CN",
+              "JP",
+              "SG"
+            ],
+            "dimensions_cm": {
+              "height": 6,
+              "length": 14,
+              "width": 10
+            },
+            "updated_at": "2026-08-01",
+            "default_sku_id": "P1003-S1",
+            "image_url": "/products/wanderlite.png",
+            "image_kind": "illustration",
+            "image_alt": "Wanderlite 折叠旅行双肩包 35L：AI 生成示意图，非商品实拍",
+            "product_type": "背包",
+            "known_weight_kg": 0.33,
+            "eligible_sku_ids": [
+              "P1003-S1"
+            ],
+            "landed_price": {
+              "ship_to": "CN",
+              "subtotal_major": 129.0,
+              "freight_major": 25.0,
+              "tariff_major": 0.0,
+              "tariff_rate": 0.09,
+              "de_minimis_applied": true,
+              "landed_total_major": 154.0,
+              "currency": "CNY"
+            }
+          }
+        ],
+        "result_ref": "ctx_7d4a2c20217141a9ae2230c7f060a45f",
+        "filtered_out": []
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1001",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1001",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1002",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1002",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1003",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1003",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 1,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 1,
+        "rerank_applied": false,
+        "hits": [
+          {
+            "product_id": "P1001",
+            "title": "Nomadica 旅行三件套（收纳袋+颈枕+眼罩）",
+            "brand": "Nomadica",
+            "category": "旅行装备",
+            "origin_country": "VN",
+            "price_major": 189.0,
+            "currency": "CNY",
+            "source_price_major": 189.0,
+            "source_currency": "CNY",
+            "highlights": [
+              "材质：帆布+再生尼龙（含合成聚合物）",
+              "重量：全套 420g 轻便",
+              "风格：小众设计师联名款"
+            ],
+            "skus": [
+              {
+                "sku_id": "P1001-S1",
+                "spec": "军绿色",
+                "price_major": 189.0,
+                "currency": "CNY",
+                "stock": 50
+              },
+              {
+                "sku_id": "P1001-S2",
+                "spec": "沙漠黄",
+                "price_major": 199.0,
+                "currency": "CNY",
+                "stock": 30
+              }
+            ],
+            "score": 1.0,
+            "source_platform": "amazon",
+            "canonical_product_id": "CAN-LEGACY-000",
+            "material_tags": [
+              "合成聚合物"
+            ],
+            "weight_kg": 0.15,
+            "description": "帆布加尼龙材质 结实耐磨 抗造 轻便 含再生尼龙 小众设计师品牌 适合长途飞行 旅行收纳商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。",
+            "rating_summary": {
+              "average": 4.0,
+              "review_count": 30
+            },
+            "rating_is_live": false,
+            "ships_to": [
+              "CN",
+              "US",
+              "SG"
+            ],
+            "dimensions_cm": {
+              "height": 4,
+              "length": 12,
+              "width": 8
+            },
+            "updated_at": "2026-08-01",
+            "default_sku_id": "P1001-S1",
+            "image_url": null,
+            "image_kind": "placeholder",
+            "image_alt": "Nomadica 旅行三件套（收纳袋+颈枕+眼罩）：暂无商品图片",
+            "product_type": "旅行套装",
+            "known_weight_kg": 0.15,
+            "eligible_sku_ids": [
+              "P1001-S1"
+            ],
+            "landed_price": {
+              "ship_to": "CN",
+              "subtotal_major": 189.0,
+              "freight_major": 25.0,
+              "tariff_major": 0.0,
+              "tariff_rate": 0.09,
+              "de_minimis_applied": true,
+              "landed_total_major": 214.0,
+              "currency": "CNY"
+            }
+          }
+        ],
+        "result_ref": "ctx_061a9b0679bd40659ae50cf40a278948",
+        "filtered_out": []
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 1,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 1,
+        "rerank_applied": false,
+        "hits": [
+          {
+            "product_id": "P1003",
+            "title": "Wanderlite 折叠旅行双肩包 35L",
+            "brand": "Wanderlite",
+            "category": "旅行装备",
+            "origin_country": "KR",
+            "price_major": 129.0,
+            "currency": "CNY",
+            "source_price_major": 129.0,
+            "source_currency": "CNY",
+            "highlights": [
+              "重量：仅 380g 超轻",
+              "收纳：可折叠成手掌大小"
+            ],
+            "skus": [
+              {
+                "sku_id": "P1003-S1",
+                "spec": "石墨黑",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 80
+              },
+              {
+                "sku_id": "P1003-S2",
+                "spec": "雾霾蓝",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 60
+              }
+            ],
+            "score": 1.0,
+            "source_platform": "etsy",
+            "canonical_product_id": "CAN-LEGACY-002",
+            "material_tags": [
+              "合成聚合物"
+            ],
+            "weight_kg": 0.33,
+            "description": "防泼水尼龙 超轻 可折叠收纳 大容量 35升 徒步 城市通勤 便宜实惠 高性价比商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。",
+            "rating_summary": {
+              "average": 4.2,
+              "review_count": 52
+            },
+            "rating_is_live": false,
+            "ships_to": [
+              "CN",
+              "JP",
+              "SG"
+            ],
+            "dimensions_cm": {
+              "height": 6,
+              "length": 14,
+              "width": 10
+            },
+            "updated_at": "2026-08-01",
+            "default_sku_id": "P1003-S1",
+            "image_url": "/products/wanderlite.png",
+            "image_kind": "illustration",
+            "image_alt": "Wanderlite 折叠旅行双肩包 35L：AI 生成示意图，非商品实拍",
+            "product_type": "背包",
+            "known_weight_kg": 0.33,
+            "eligible_sku_ids": [
+              "P1003-S1"
+            ],
+            "landed_price": {
+              "ship_to": "CN",
+              "subtotal_major": 129.0,
+              "freight_major": 25.0,
+              "tariff_major": 0.0,
+              "tariff_rate": 0.09,
+              "de_minimis_applied": true,
+              "landed_total_major": 154.0,
+              "currency": "CNY"
+            }
+          }
+        ],
+        "result_ref": "ctx_ae8f592f67ad4783ac19782eea95e68d",
+        "filtered_out": []
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 0,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 0,
+        "rerank_applied": false,
+        "hits": [],
+        "result_ref": "ctx_04148b005fe643c295bd8b6b3e203c92",
+        "filtered_out": [
+          {
+            "product_id": "P1002",
+            "title": "TrailOx 20寸登机行李箱 铝框款",
+            "category": "旅行装备",
+            "price_major": 899.0,
+            "currency": "CNY",
+            "reason": "over_price_cap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1001",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1001",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1002",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1002",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1003",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1003",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 0,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 0,
+        "rerank_applied": false,
+        "hits": [],
+        "result_ref": "ctx_cfa39c73c77842a5a8045474fdaf880a",
+        "filtered_out": [
+          {
+            "product_id": "P1002",
+            "title": "TrailOx 20寸登机行李箱 铝框款",
+            "category": "旅行装备",
+            "price_major": 899.0,
+            "currency": "CNY",
+            "reason": "over_price_cap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 1,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 1,
+        "rerank_applied": false,
+        "hits": [
+          {
+            "product_id": "P1003",
+            "title": "Wanderlite 折叠旅行双肩包 35L",
+            "brand": "Wanderlite",
+            "category": "旅行装备",
+            "origin_country": "KR",
+            "price_major": 129.0,
+            "currency": "CNY",
+            "source_price_major": 129.0,
+            "source_currency": "CNY",
+            "highlights": [
+              "重量：仅 380g 超轻",
+              "收纳：可折叠成手掌大小"
+            ],
+            "skus": [
+              {
+                "sku_id": "P1003-S1",
+                "spec": "石墨黑",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 80
+              },
+              {
+                "sku_id": "P1003-S2",
+                "spec": "雾霾蓝",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 60
+              }
+            ],
+            "score": 1.0,
+            "source_platform": "etsy",
+            "canonical_product_id": "CAN-LEGACY-002",
+            "material_tags": [
+              "合成聚合物"
+            ],
+            "weight_kg": 0.33,
+            "description": "防泼水尼龙 超轻 可折叠收纳 大容量 35升 徒步 城市通勤 便宜实惠 高性价比商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。",
+            "rating_summary": {
+              "average": 4.2,
+              "review_count": 52
+            },
+            "rating_is_live": false,
+            "ships_to": [
+              "CN",
+              "JP",
+              "SG"
+            ],
+            "dimensions_cm": {
+              "height": 6,
+              "length": 14,
+              "width": 10
+            },
+            "updated_at": "2026-08-01",
+            "default_sku_id": "P1003-S1",
+            "image_url": "/products/wanderlite.png",
+            "image_kind": "illustration",
+            "image_alt": "Wanderlite 折叠旅行双肩包 35L：AI 生成示意图，非商品实拍",
+            "product_type": "背包",
+            "known_weight_kg": 0.33,
+            "eligible_sku_ids": [
+              "P1003-S1"
+            ],
+            "landed_price": {
+              "ship_to": "CN",
+              "subtotal_major": 129.0,
+              "freight_major": 25.0,
+              "tariff_major": 0.0,
+              "tariff_rate": 0.09,
+              "de_minimis_applied": true,
+              "landed_total_major": 154.0,
+              "currency": "CNY"
+            }
+          }
+        ],
+        "result_ref": "ctx_fd0c991082f045719766e494d0242145",
+        "filtered_out": []
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 1,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 1,
+        "rerank_applied": false,
+        "hits": [
+          {
+            "product_id": "P1001",
+            "title": "Nomadica 旅行三件套（收纳袋+颈枕+眼罩）",
+            "brand": "Nomadica",
+            "category": "旅行装备",
+            "origin_country": "VN",
+            "price_major": 189.0,
+            "currency": "CNY",
+            "source_price_major": 189.0,
+            "source_currency": "CNY",
+            "highlights": [
+              "材质：帆布+再生尼龙（含合成聚合物）",
+              "重量：全套 420g 轻便",
+              "风格：小众设计师联名款"
+            ],
+            "skus": [
+              {
+                "sku_id": "P1001-S1",
+                "spec": "军绿色",
+                "price_major": 189.0,
+                "currency": "CNY",
+                "stock": 50
+              },
+              {
+                "sku_id": "P1001-S2",
+                "spec": "沙漠黄",
+                "price_major": 199.0,
+                "currency": "CNY",
+                "stock": 30
+              }
+            ],
+            "score": 1.0,
+            "source_platform": "amazon",
+            "canonical_product_id": "CAN-LEGACY-000",
+            "material_tags": [
+              "合成聚合物"
+            ],
+            "weight_kg": 0.15,
+            "description": "帆布加尼龙材质 结实耐磨 抗造 轻便 含再生尼龙 小众设计师品牌 适合长途飞行 旅行收纳商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。",
+            "rating_summary": {
+              "average": 4.0,
+              "review_count": 30
+            },
+            "rating_is_live": false,
+            "ships_to": [
+              "CN",
+              "US",
+              "SG"
+            ],
+            "dimensions_cm": {
+              "height": 4,
+              "length": 12,
+              "width": 8
+            },
+            "updated_at": "2026-08-01",
+            "default_sku_id": "P1001-S1",
+            "image_url": null,
+            "image_kind": "placeholder",
+            "image_alt": "Nomadica 旅行三件套（收纳袋+颈枕+眼罩）：暂无商品图片",
+            "product_type": "旅行套装",
+            "known_weight_kg": 0.15,
+            "eligible_sku_ids": [
+              "P1001-S1"
+            ],
+            "landed_price": {
+              "ship_to": "CN",
+              "subtotal_major": 189.0,
+              "freight_major": 25.0,
+              "tariff_major": 0.0,
+              "tariff_rate": 0.09,
+              "de_minimis_applied": true,
+              "landed_total_major": 214.0,
+              "currency": "CNY"
+            }
+          }
+        ],
+        "result_ref": "ctx_a766522a739e41f79ead2bdd2619f8ac",
+        "filtered_out": []
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1001",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1001",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1002",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1002",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1003",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1003",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 0,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 0,
+        "rerank_applied": false,
+        "hits": [],
+        "result_ref": "ctx_a77a2adcd10343099234c2dd21766609",
+        "filtered_out": [
+          {
+            "product_id": "P1002",
+            "title": "TrailOx 20寸登机行李箱 铝框款",
+            "category": "旅行装备",
+            "price_major": 899.0,
+            "currency": "CNY",
+            "reason": "over_price_cap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 1,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 1,
+        "rerank_applied": false,
+        "hits": [
+          {
+            "product_id": "P1001",
+            "title": "Nomadica 旅行三件套（收纳袋+颈枕+眼罩）",
+            "brand": "Nomadica",
+            "category": "旅行装备",
+            "origin_country": "VN",
+            "price_major": 189.0,
+            "currency": "CNY",
+            "source_price_major": 189.0,
+            "source_currency": "CNY",
+            "highlights": [
+              "材质：帆布+再生尼龙（含合成聚合物）",
+              "重量：全套 420g 轻便",
+              "风格：小众设计师联名款"
+            ],
+            "skus": [
+              {
+                "sku_id": "P1001-S1",
+                "spec": "军绿色",
+                "price_major": 189.0,
+                "currency": "CNY",
+                "stock": 50
+              },
+              {
+                "sku_id": "P1001-S2",
+                "spec": "沙漠黄",
+                "price_major": 199.0,
+                "currency": "CNY",
+                "stock": 30
+              }
+            ],
+            "score": 1.0,
+            "source_platform": "amazon",
+            "canonical_product_id": "CAN-LEGACY-000",
+            "material_tags": [
+              "合成聚合物"
+            ],
+            "weight_kg": 0.15,
+            "description": "帆布加尼龙材质 结实耐磨 抗造 轻便 含再生尼龙 小众设计师品牌 适合长途飞行 旅行收纳商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。",
+            "rating_summary": {
+              "average": 4.0,
+              "review_count": 30
+            },
+            "rating_is_live": false,
+            "ships_to": [
+              "CN",
+              "US",
+              "SG"
+            ],
+            "dimensions_cm": {
+              "height": 4,
+              "length": 12,
+              "width": 8
+            },
+            "updated_at": "2026-08-01",
+            "default_sku_id": "P1001-S1",
+            "image_url": null,
+            "image_kind": "placeholder",
+            "image_alt": "Nomadica 旅行三件套（收纳袋+颈枕+眼罩）：暂无商品图片",
+            "product_type": "旅行套装",
+            "known_weight_kg": 0.15,
+            "eligible_sku_ids": [
+              "P1001-S1"
+            ],
+            "landed_price": {
+              "ship_to": "CN",
+              "subtotal_major": 189.0,
+              "freight_major": 25.0,
+              "tariff_major": 0.0,
+              "tariff_rate": 0.09,
+              "de_minimis_applied": true,
+              "landed_total_major": 214.0,
+              "currency": "CNY"
+            }
+          }
+        ],
+        "result_ref": "ctx_a27a885e41a7485e91f094097a434311",
+        "filtered_out": []
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 1,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 1,
+        "rerank_applied": false,
+        "hits": [
+          {
+            "product_id": "P1003",
+            "title": "Wanderlite 折叠旅行双肩包 35L",
+            "brand": "Wanderlite",
+            "category": "旅行装备",
+            "origin_country": "KR",
+            "price_major": 129.0,
+            "currency": "CNY",
+            "source_price_major": 129.0,
+            "source_currency": "CNY",
+            "highlights": [
+              "重量：仅 380g 超轻",
+              "收纳：可折叠成手掌大小"
+            ],
+            "skus": [
+              {
+                "sku_id": "P1003-S1",
+                "spec": "石墨黑",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 80
+              },
+              {
+                "sku_id": "P1003-S2",
+                "spec": "雾霾蓝",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 60
+              }
+            ],
+            "score": 1.0,
+            "source_platform": "etsy",
+            "canonical_product_id": "CAN-LEGACY-002",
+            "material_tags": [
+              "合成聚合物"
+            ],
+            "weight_kg": 0.33,
+            "description": "防泼水尼龙 超轻 可折叠收纳 大容量 35升 徒步 城市通勤 便宜实惠 高性价比商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。",
+            "rating_summary": {
+              "average": 4.2,
+              "review_count": 52
+            },
+            "rating_is_live": false,
+            "ships_to": [
+              "CN",
+              "JP",
+              "SG"
+            ],
+            "dimensions_cm": {
+              "height": 6,
+              "length": 14,
+              "width": 10
+            },
+            "updated_at": "2026-08-01",
+            "default_sku_id": "P1003-S1",
+            "image_url": "/products/wanderlite.png",
+            "image_kind": "illustration",
+            "image_alt": "Wanderlite 折叠旅行双肩包 35L：AI 生成示意图，非商品实拍",
+            "product_type": "背包",
+            "known_weight_kg": 0.33,
+            "eligible_sku_ids": [
+              "P1003-S1"
+            ],
+            "landed_price": {
+              "ship_to": "CN",
+              "subtotal_major": 129.0,
+              "freight_major": 25.0,
+              "tariff_major": 0.0,
+              "tariff_rate": 0.09,
+              "de_minimis_applied": true,
+              "landed_total_major": 154.0,
+              "currency": "CNY"
+            }
+          }
+        ],
+        "result_ref": "ctx_cbf04e7cc6724f30bd489680d50b281a",
+        "filtered_out": []
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1001",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1001",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1002",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1002",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1003",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1003",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 1,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 1,
+        "rerank_applied": false,
+        "hits": [
+          {
+            "product_id": "P1003",
+            "title": "Wanderlite 折叠旅行双肩包 35L",
+            "brand": "Wanderlite",
+            "category": "旅行装备",
+            "origin_country": "KR",
+            "price_major": 129.0,
+            "currency": "CNY",
+            "source_price_major": 129.0,
+            "source_currency": "CNY",
+            "highlights": [
+              "重量：仅 380g 超轻",
+              "收纳：可折叠成手掌大小"
+            ],
+            "skus": [
+              {
+                "sku_id": "P1003-S1",
+                "spec": "石墨黑",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 80
+              },
+              {
+                "sku_id": "P1003-S2",
+                "spec": "雾霾蓝",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 60
+              }
+            ],
+            "score": 1.0,
+            "source_platform": "etsy",
+            "canonical_product_id": "CAN-LEGACY-002",
+            "material_tags": [
+              "合成聚合物"
+            ],
+            "weight_kg": 0.33,
+            "description": "防泼水尼龙 超轻 可折叠收纳 大容量 35升 徒步 城市通勤 便宜实惠 高性价比商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。",
+            "rating_summary": {
+              "average": 4.2,
+              "review_count": 52
+            },
+            "rating_is_live": false,
+            "ships_to": [
+              "CN",
+              "JP",
+              "SG"
+            ],
+            "dimensions_cm": {
+              "height": 6,
+              "length": 14,
+              "width": 10
+            },
+            "updated_at": "2026-08-01",
+            "default_sku_id": "P1003-S1",
+            "image_url": "/products/wanderlite.png",
+            "image_kind": "illustration",
+            "image_alt": "Wanderlite 折叠旅行双肩包 35L：AI 生成示意图，非商品实拍",
+            "product_type": "背包",
+            "known_weight_kg": 0.33,
+            "eligible_sku_ids": [
+              "P1003-S1"
+            ],
+            "landed_price": {
+              "ship_to": "CN",
+              "subtotal_major": 129.0,
+              "freight_major": 25.0,
+              "tariff_major": 0.0,
+              "tariff_rate": 0.09,
+              "de_minimis_applied": true,
+              "landed_total_major": 154.0,
+              "currency": "CNY"
+            }
+          }
+        ],
+        "result_ref": "ctx_006c95307f814bbbadb6159ae58f49e5",
+        "filtered_out": []
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 1,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 1,
+        "rerank_applied": false,
+        "hits": [
+          {
+            "product_id": "P1001",
+            "title": "Nomadica 旅行三件套（收纳袋+颈枕+眼罩）",
+            "brand": "Nomadica",
+            "category": "旅行装备",
+            "origin_country": "VN",
+            "price_major": 189.0,
+            "currency": "CNY",
+            "source_price_major": 189.0,
+            "source_currency": "CNY",
+            "highlights": [
+              "材质：帆布+再生尼龙（含合成聚合物）",
+              "重量：全套 420g 轻便",
+              "风格：小众设计师联名款"
+            ],
+            "skus": [
+              {
+                "sku_id": "P1001-S1",
+                "spec": "军绿色",
+                "price_major": 189.0,
+                "currency": "CNY",
+                "stock": 50
+              },
+              {
+                "sku_id": "P1001-S2",
+                "spec": "沙漠黄",
+                "price_major": 199.0,
+                "currency": "CNY",
+                "stock": 30
+              }
+            ],
+            "score": 1.0,
+            "source_platform": "amazon",
+            "canonical_product_id": "CAN-LEGACY-000",
+            "material_tags": [
+              "合成聚合物"
+            ],
+            "weight_kg": 0.15,
+            "description": "帆布加尼龙材质 结实耐磨 抗造 轻便 含再生尼龙 小众设计师品牌 适合长途飞行 旅行收纳商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。",
+            "rating_summary": {
+              "average": 4.0,
+              "review_count": 30
+            },
+            "rating_is_live": false,
+            "ships_to": [
+              "CN",
+              "US",
+              "SG"
+            ],
+            "dimensions_cm": {
+              "height": 4,
+              "length": 12,
+              "width": 8
+            },
+            "updated_at": "2026-08-01",
+            "default_sku_id": "P1001-S1",
+            "image_url": null,
+            "image_kind": "placeholder",
+            "image_alt": "Nomadica 旅行三件套（收纳袋+颈枕+眼罩）：暂无商品图片",
+            "product_type": "旅行套装",
+            "known_weight_kg": 0.15,
+            "eligible_sku_ids": [
+              "P1001-S1"
+            ],
+            "landed_price": {
+              "ship_to": "CN",
+              "subtotal_major": 189.0,
+              "freight_major": 25.0,
+              "tariff_major": 0.0,
+              "tariff_rate": 0.09,
+              "de_minimis_applied": true,
+              "landed_total_major": 214.0,
+              "currency": "CNY"
+            }
+          }
+        ],
+        "result_ref": "ctx_306889ad8a784e1cbe5764f212c03362",
+        "filtered_out": []
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 0,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 0,
+        "rerank_applied": false,
+        "hits": [],
+        "result_ref": "ctx_da9c741e2b3046c5896c499e6c208bab",
+        "filtered_out": [
+          {
+            "product_id": "P1002",
+            "title": "TrailOx 20寸登机行李箱 铝框款",
+            "category": "旅行装备",
+            "price_major": 899.0,
+            "currency": "CNY",
+            "reason": "over_price_cap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1001",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1001",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1002",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1002",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "product_search_tool",
+        "args": {
+          "normalized_query": "P1003",
+          "category": null,
+          "ship_to": "CN",
+          "top_k": 5,
+          "price_max_major": 300,
+          "target_currency": "CNY",
+          "excluded_material_tags": [],
+          "required_material_tags": [],
+          "product_id": "P1003",
+          "sku_id": null,
+          "sku_spec": null,
+          "product_type": null,
+          "max_weight_kg": null,
+          "preferred_product_type": null,
+          "prefer_lightweight": false
+        }
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 1,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 1,
+        "rerank_applied": false,
+        "hits": [
+          {
+            "product_id": "P1003",
+            "title": "Wanderlite 折叠旅行双肩包 35L",
+            "brand": "Wanderlite",
+            "category": "旅行装备",
+            "origin_country": "KR",
+            "price_major": 129.0,
+            "currency": "CNY",
+            "source_price_major": 129.0,
+            "source_currency": "CNY",
+            "highlights": [
+              "重量：仅 380g 超轻",
+              "收纳：可折叠成手掌大小"
+            ],
+            "skus": [
+              {
+                "sku_id": "P1003-S1",
+                "spec": "石墨黑",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 80
+              },
+              {
+                "sku_id": "P1003-S2",
+                "spec": "雾霾蓝",
+                "price_major": 129.0,
+                "currency": "CNY",
+                "stock": 60
+              }
+            ],
+            "score": 1.0,
+            "source_platform": "etsy",
+            "canonical_product_id": "CAN-LEGACY-002",
+            "material_tags": [
+              "合成聚合物"
+            ],
+            "weight_kg": 0.33,
+            "description": "防泼水尼龙 超轻 可折叠收纳 大容量 35升 徒步 城市通勤 便宜实惠 高性价比商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。",
+            "rating_summary": {
+              "average": 4.2,
+              "review_count": 52
+            },
+            "rating_is_live": false,
+            "ships_to": [
+              "CN",
+              "JP",
+              "SG"
+            ],
+            "dimensions_cm": {
+              "height": 6,
+              "length": 14,
+              "width": 10
+            },
+            "updated_at": "2026-08-01",
+            "default_sku_id": "P1003-S1",
+            "image_url": "/products/wanderlite.png",
+            "image_kind": "illustration",
+            "image_alt": "Wanderlite 折叠旅行双肩包 35L：AI 生成示意图，非商品实拍",
+            "product_type": "背包",
+            "known_weight_kg": 0.33,
+            "eligible_sku_ids": [
+              "P1003-S1"
+            ],
+            "landed_price": {
+              "ship_to": "CN",
+              "subtotal_major": 129.0,
+              "freight_major": 25.0,
+              "tariff_major": 0.0,
+              "tariff_rate": 0.09,
+              "de_minimis_applied": true,
+              "landed_total_major": 154.0,
+              "currency": "CNY"
+            }
+          }
+        ],
+        "result_ref": "ctx_8d85040f90364ea19a4de80c22878d44",
+        "filtered_out": []
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 0,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 0,
+        "rerank_applied": false,
+        "hits": [],
+        "result_ref": "ctx_e2c4d8a22fa643b5b6f44725bca2016c",
+        "filtered_out": [
+          {
+            "product_id": "P1002",
+            "title": "TrailOx 20寸登机行李箱 铝框款",
+            "category": "旅行装备",
+            "price_major": 899.0,
+            "currency": "CNY",
+            "reason": "over_price_cap"
+          }
+        ]
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "product_search_tool",
+        "hit_count": 1,
+        "recall_strategy": "exact_id_lookup",
+        "total_candidates": 1,
+        "rerank_applied": false,
+        "hits": [
+          {
+            "product_id": "P1001",
+            "title": "Nomadica 旅行三件套（收纳袋+颈枕+眼罩）",
+            "brand": "Nomadica",
+            "category": "旅行装备",
+            "origin_country": "VN",
+            "price_major": 189.0,
+            "currency": "CNY",
+            "source_price_major": 189.0,
+            "source_currency": "CNY",
+            "highlights": [
+              "材质：帆布+再生尼龙（含合成聚合物）",
+              "重量：全套 420g 轻便",
+              "风格：小众设计师联名款"
+            ],
+            "skus": [
+              {
+                "sku_id": "P1001-S1",
+                "spec": "军绿色",
+                "price_major": 189.0,
+                "currency": "CNY",
+                "stock": 50
+              },
+              {
+                "sku_id": "P1001-S2",
+                "spec": "沙漠黄",
+                "price_major": 199.0,
+                "currency": "CNY",
+                "stock": 30
+              }
+            ],
+            "score": 1.0,
+            "source_platform": "amazon",
+            "canonical_product_id": "CAN-LEGACY-000",
+            "material_tags": [
+              "合成聚合物"
+            ],
+            "weight_kg": 0.15,
+            "description": "帆布加尼龙材质 结实耐磨 抗造 轻便 含再生尼龙 小众设计师品牌 适合长途飞行 旅行收纳商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。；商品真实规格以 SKU、目的地、费用明细为准，观察不等于当前库存。",
+            "rating_summary": {
+              "average": 4.0,
+              "review_count": 30
+            },
+            "rating_is_live": false,
+            "ships_to": [
+              "CN",
+              "US",
+              "SG"
+            ],
+            "dimensions_cm": {
+              "height": 4,
+              "length": 12,
+              "width": 8
+            },
+            "updated_at": "2026-08-01",
+            "default_sku_id": "P1001-S1",
+            "image_url": null,
+            "image_kind": "placeholder",
+            "image_alt": "Nomadica 旅行三件套（收纳袋+颈枕+眼罩）：暂无商品图片",
+            "product_type": "旅行套装",
+            "known_weight_kg": 0.15,
+            "eligible_sku_ids": [
+              "P1001-S1"
+            ],
+            "landed_price": {
+              "ship_to": "CN",
+              "subtotal_major": 189.0,
+              "freight_major": 25.0,
+              "tariff_major": 0.0,
+              "tariff_rate": 0.09,
+              "de_minimis_applied": true,
+              "landed_total_major": 214.0,
+              "currency": "CNY"
+            }
+          }
+        ],
+        "result_ref": "ctx_7947987d985d49bbb9ae590614089db2",
+        "filtered_out": []
+      }
+    }
+  ],
+  "tool_trace": [
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 3.4131250577047467,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 47.13987500872463,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 39.48012494947761,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 52.87329200655222,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 11.296625016257167,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 6.896832957863808,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 20.879624993540347,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 23.04416603874415,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 32.18683402519673,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 23.049959097988904,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 6.890999968163669,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 19.321750034578145,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 15.544084017165005,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 7.027707993984222,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 12.896624975837767,
+      "state": "success"
+    },
+    {
+      "tool": "product_search_tool",
+      "elapsed_ms": 21.35283302050084,
+      "state": "success"
+    }
+  ],
+  "context_diagnostics": [
+    {
+      "type": "prune",
+      "before_tokens": 8977,
+      "after_tokens": 8977,
+      "high_watermark": 6000,
+      "next_high_watermark": 6000,
+      "low_watermark": 6000,
+      "archived_results": 0,
+      "protected_results": 9,
+      "below_target": false,
+      "trigger": "manual"
+    }
+  ],
+  "lookup_calls": 0,
+  "compactions": {
+    "status": "failed",
+    "reason": "ContextCapacityError"
+  },
+  "scope": "生产 MainAgentFactory 和真实本地交易工具；合成目录、隔离 SQLite；非浏览器/外部检索验收",
+  "harness_enabled": false,
+  "evidence_trace": "traces/agent-long-0-0.jsonl"
+}

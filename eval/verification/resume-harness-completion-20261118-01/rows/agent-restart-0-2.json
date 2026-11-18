@@ -1,0 +1,76 @@
+{
+  "case_id": "agent-restart",
+  "layer": "agent",
+  "mode": "workflow",
+  "repetition": 2,
+  "checks": {},
+  "passed": false,
+  "error": "InternalServerError",
+  "usage": [
+    {
+      "kind": "business",
+      "input_tokens": null,
+      "output_tokens": null,
+      "elapsed_ms": 3499.883667100221,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": null,
+        "response_model_matches": null,
+        "response_model_conflict": false,
+        "protocol_status": "unknown",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": null,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "first_request",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "b5463e8947190c67cb5157959ca2c68bb2f6075a6051ba5ea57d0d6d0f0fbfef",
+        "prefix_tools_hash": "69937355d3ee741079905b41f6e69730a06e8c6687ce69a2a191fd3cfccc31bb",
+        "prefix_message_count": 3,
+        "prefix_common_messages": null,
+        "prefix_common_message_bytes": null,
+        "prefix_first_changed_message": null,
+        "prefix_system_changed": null,
+        "prefix_tools_changed": null,
+        "prefix_parameters_changed": null
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [],
+        "response_model_matches": null,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    }
+  ],
+  "round_metrics": [
+    {
+      "elapsed_ms": 3501.617708010599,
+      "compacted": false,
+      "model_calls": 1
+    }
+  ],
+  "compaction_metrics": [],
+  "elapsed_ms": 3542.339041014202,
+  "transcript": [
+    {
+      "user": "本次预算300元人民币，寄到中国，只读选购。请调用商品检索核对 P1003-S1 石墨黑的当前单价、库存与到手价。",
+      "assistant": ""
+    }
+  ],
+  "events": [],
+  "tool_trace": [],
+  "context_diagnostics": [],
+  "lookup_calls": 0,
+  "compactions": null,
+  "scope": "生产 MainAgentFactory 和真实本地交易工具；合成目录、隔离 SQLite；非浏览器/外部检索验收",
+  "harness_enabled": false,
+  "evidence_trace": "traces/agent-restart-0-2.jsonl"
+}

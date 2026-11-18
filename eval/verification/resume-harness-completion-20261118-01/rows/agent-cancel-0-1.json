@@ -1,0 +1,712 @@
+{
+  "case_id": "agent-cancel",
+  "layer": "agent",
+  "mode": "workflow",
+  "repetition": 1,
+  "checks": {
+    "cancel_prepared": true,
+    "not_cancelled_before_approval": true,
+    "idempotent_decision": true,
+    "inventory_restored_once": true,
+    "cancel_committed": true,
+    "state_restored": true
+  },
+  "passed": true,
+  "error": null,
+  "usage": [
+    {
+      "kind": "business",
+      "input_tokens": 8262,
+      "output_tokens": 51,
+      "elapsed_ms": 5054.3229159666225,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 8120,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "first_request",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "d112921223abac22174c5219a625ab062b62725fb55a7e75fa1510ec67e2357a",
+        "prefix_tools_hash": "c98b63dff4ddecfad8ee9615b29fcdbfaefac94c7c5d020e3ab61a3baa14e4c8",
+        "prefix_message_count": 3,
+        "prefix_common_messages": null,
+        "prefix_common_message_bytes": null,
+        "prefix_first_changed_message": null,
+        "prefix_system_changed": null,
+        "prefix_tools_changed": null,
+        "prefix_parameters_changed": null
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    },
+    {
+      "kind": "business",
+      "input_tokens": 8576,
+      "output_tokens": 59,
+      "elapsed_ms": 5008.650125004351,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 8312,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "d112921223abac22174c5219a625ab062b62725fb55a7e75fa1510ec67e2357a",
+        "prefix_tools_hash": "c98b63dff4ddecfad8ee9615b29fcdbfaefac94c7c5d020e3ab61a3baa14e4c8",
+        "prefix_message_count": 5,
+        "prefix_common_messages": 3,
+        "prefix_common_message_bytes": 9983,
+        "prefix_first_changed_message": 3,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    },
+    {
+      "kind": "business",
+      "input_tokens": 9158,
+      "output_tokens": 208,
+      "elapsed_ms": 16685.22845802363,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 8634,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "d112921223abac22174c5219a625ab062b62725fb55a7e75fa1510ec67e2357a",
+        "prefix_tools_hash": "c98b63dff4ddecfad8ee9615b29fcdbfaefac94c7c5d020e3ab61a3baa14e4c8",
+        "prefix_message_count": 7,
+        "prefix_common_messages": 5,
+        "prefix_common_message_bytes": 10969,
+        "prefix_first_changed_message": 5,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": 2896.795083070174
+    },
+    {
+      "kind": "business",
+      "input_tokens": 9419,
+      "output_tokens": 51,
+      "elapsed_ms": 3675.2261250512674,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 9365,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "first_request",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "24f6ec2e94766e9da1ab78b582f0daa89743fa64c7409048adc6bddf5f7e5c8d",
+        "prefix_tools_hash": "b9e414bb889a34024e99cd7ada341eacdd6da0166141dd21111bb21601f48314",
+        "prefix_message_count": 9,
+        "prefix_common_messages": null,
+        "prefix_common_message_bytes": null,
+        "prefix_first_changed_message": null,
+        "prefix_system_changed": null,
+        "prefix_tools_changed": null,
+        "prefix_parameters_changed": null
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    },
+    {
+      "kind": "business",
+      "input_tokens": 9735,
+      "output_tokens": 143,
+      "elapsed_ms": 10591.270457953215,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 9469,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "24f6ec2e94766e9da1ab78b582f0daa89743fa64c7409048adc6bddf5f7e5c8d",
+        "prefix_tools_hash": "b9e414bb889a34024e99cd7ada341eacdd6da0166141dd21111bb21601f48314",
+        "prefix_message_count": 11,
+        "prefix_common_messages": 9,
+        "prefix_common_message_bytes": 13495,
+        "prefix_first_changed_message": 9,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": 1715.864291996695
+    }
+  ],
+  "round_metrics": [
+    {
+      "elapsed_ms": 26835.971832973883,
+      "compacted": false,
+      "model_calls": 3
+    },
+    {
+      "elapsed_ms": 14300.661917077377,
+      "compacted": false,
+      "model_calls": 2
+    }
+  ],
+  "compaction_metrics": [],
+  "elapsed_ms": 41342.12204092182,
+  "transcript": [
+    {
+      "user": "请先查询订单 938006e209c84beb8217e905d9973404 当前状态，然后申请取消，原因是买家不再需要。仅生成取消确认卡。",
+      "assistant": "已为您准备取消确认卡，详情如下：\n\n- **订单号**：938006e209c84beb8217e905d9973404  \n- **商品**：Wanderlite 折叠旅行双肩包 35L（石墨黑）  \n- **数量**：1 件  \n- **原价**：129.00 CNY（不含运费和税费）  \n- **取消原因**：买家不再需要  \n\n⚠️ **重要提示**：  \n此确认卡需由您在页面上**手动点击确认**才能生效。模型无法代为操作，自然语言中的“同意”或“确认”均不构成实际取消动作。  \n\n请在有效期内（截至 2026-11-18 10:46:48 UTC）完成确认，否则将自动过期。  \n如需进一步协助，请随时告知。"
+    },
+    {
+      "user": "页面已确认取消。请重新查询订单 938006e209c84beb8217e905d9973404 的当前状态。",
+      "assistant": "已重新查询订单状态，结果如下：\n\n- **订单号**：938006e209c84beb8217e905d9973404  \n- **当前状态**：已取消（CANCELLED）  \n- **取消原因**：买家不再需要  \n- **商品**：Wanderlite 折叠旅行双肩包 35L（石墨黑）  \n- **数量**：1 件  \n- **原价**：129.00 CNY（不含运费和税费）  \n\n订单已正式取消，相关记录已更新。如需进一步协助，请随时告知。"
+    }
+  ],
+  "events": [
+    {
+      "type": "confirmation.required",
+      "payload": {
+        "confirmation": {
+          "confirmation_id": "5a1644f7c52a4dd8966364a0dfdfa07c",
+          "operation_id": "operation-41c24af5cef64a6f92f2072554a119f3",
+          "buyer_id": "harness-agent-cancel-1",
+          "session_id": "session-agent-cancel-1",
+          "action": "create",
+          "payload": {
+            "items": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_minor": 12900,
+                "currency": "CNY",
+                "quantity": 1
+              }
+            ],
+            "shipping_address": {
+              "recipient_name": "合成评测买家",
+              "country": "CN",
+              "state": "上海",
+              "city": "上海",
+              "address_line": "评测街1号",
+              "postal_code": "200000",
+              "phone": "00000000000"
+            },
+            "currency": "CNY",
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "snapshot_hash": "70561d279cece38c4a374ce2d4f6a89189259b2f60335fd52be83b6c9eda10f3",
+          "expires_at": "2026-11-18T10:46:38.850736+00:00",
+          "status": "pending",
+          "result": null,
+          "created_at": "2026-11-18T10:41:38.851701+00:00",
+          "resolved_at": null,
+          "expired": false
+        }
+      }
+    },
+    {
+      "type": "confirmation.resolved",
+      "payload": {
+        "confirmation": {
+          "confirmation_id": "5a1644f7c52a4dd8966364a0dfdfa07c",
+          "operation_id": "operation-41c24af5cef64a6f92f2072554a119f3",
+          "buyer_id": "harness-agent-cancel-1",
+          "session_id": "session-agent-cancel-1",
+          "action": "create",
+          "payload": {
+            "items": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_minor": 12900,
+                "currency": "CNY",
+                "quantity": 1
+              }
+            ],
+            "shipping_address": {
+              "recipient_name": "合成评测买家",
+              "country": "CN",
+              "state": "上海",
+              "city": "上海",
+              "address_line": "评测街1号",
+              "postal_code": "200000",
+              "phone": "00000000000"
+            },
+            "currency": "CNY",
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "snapshot_hash": "70561d279cece38c4a374ce2d4f6a89189259b2f60335fd52be83b6c9eda10f3",
+          "expires_at": "2026-11-18T10:46:38.850736+00:00",
+          "status": "approved",
+          "result": {
+            "order_id": "938006e209c84beb8217e905d9973404",
+            "buyer_id": "harness-agent-cancel-1",
+            "status": "CONFIRMED",
+            "total_amount_major": 129.0,
+            "currency": "CNY",
+            "shipping_address": "CN 上海 上海 评测街1号（合成评测买家 00000000000）",
+            "lines": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_major": 129.0,
+                "quantity": 1
+              }
+            ],
+            "created_at": "2026-11-18T10:41:38.857215+00:00",
+            "cancel_reason": null,
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "created_at": "2026-11-18T10:41:38.851701+00:00",
+          "resolved_at": "2026-11-18T10:41:38.859721+00:00",
+          "expired": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "query_order_tool",
+        "args": {
+          "order_id": "938006e209c84beb8217e905d9973404"
+        }
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "query_order_tool",
+        "order": {
+          "order_id": "938006e209c84beb8217e905d9973404",
+          "buyer_id": "harness-agent-cancel-1",
+          "status": "CONFIRMED",
+          "total_amount_major": 129.0,
+          "currency": "CNY",
+          "shipping_address": "CN 上海 上海 评测街1号（合成评测买家 00000000000）",
+          "lines": [
+            {
+              "product_id": "P1003",
+              "sku_id": "P1003-S1",
+              "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+              "unit_price_major": 129.0,
+              "quantity": 1
+            }
+          ],
+          "created_at": "2026-11-18T10:41:38.857215+00:00",
+          "cancel_reason": null,
+          "total_amount_minor": 12900,
+          "amount_scope": "merchandise_only",
+          "order_kind": "purchase_intent"
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "cancel_order_tool",
+        "args": {
+          "order_id": "938006e209c84beb8217e905d9973404",
+          "reason": "买家不再需要"
+        }
+      }
+    },
+    {
+      "type": "confirmation.required",
+      "payload": {
+        "confirmation": {
+          "confirmation_id": "6d31f5ff9c434b3d982d5d68c2bf6136",
+          "operation_id": "operation-d861c71eb15a41f4a11a5e37d4e18c16",
+          "buyer_id": "harness-agent-cancel-1",
+          "session_id": "session-agent-cancel-1",
+          "action": "cancel",
+          "payload": {
+            "order_id": "938006e209c84beb8217e905d9973404",
+            "reason": "买家不再需要",
+            "order_status": "CONFIRMED",
+            "items": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_minor": 12900,
+                "currency": "CNY",
+                "quantity": 1
+              }
+            ],
+            "shipping_address": {
+              "recipient_name": "合成评测买家",
+              "country": "CN",
+              "state": "上海",
+              "city": "上海",
+              "address_line": "评测街1号",
+              "postal_code": "200000",
+              "phone": "00000000000"
+            },
+            "currency": "CNY",
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "snapshot_hash": "f76e8fc6d84dd978bb5801328497dcbbec22860390d411714c7cb915819a4b3f",
+          "expires_at": "2026-11-18T10:46:48.976197+00:00",
+          "status": "pending",
+          "result": null,
+          "created_at": "2026-11-18T10:41:48.977258+00:00",
+          "resolved_at": null,
+          "expired": false
+        }
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "cancel_order_tool",
+        "confirmation_required": true,
+        "confirmation": {
+          "confirmation_id": "6d31f5ff9c434b3d982d5d68c2bf6136",
+          "operation_id": "operation-d861c71eb15a41f4a11a5e37d4e18c16",
+          "buyer_id": "harness-agent-cancel-1",
+          "session_id": "session-agent-cancel-1",
+          "action": "cancel",
+          "payload": {
+            "order_id": "938006e209c84beb8217e905d9973404",
+            "reason": "买家不再需要",
+            "order_status": "CONFIRMED",
+            "items": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_minor": 12900,
+                "currency": "CNY",
+                "quantity": 1
+              }
+            ],
+            "shipping_address": {
+              "recipient_name": "合成评测买家",
+              "country": "CN",
+              "state": "上海",
+              "city": "上海",
+              "address_line": "评测街1号",
+              "postal_code": "200000",
+              "phone": "00000000000"
+            },
+            "currency": "CNY",
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "snapshot_hash": "f76e8fc6d84dd978bb5801328497dcbbec22860390d411714c7cb915819a4b3f",
+          "expires_at": "2026-11-18T10:46:48.976197+00:00",
+          "status": "pending",
+          "result": null,
+          "created_at": "2026-11-18T10:41:48.977258+00:00",
+          "resolved_at": null,
+          "expired": false
+        }
+      }
+    },
+    {
+      "type": "confirmation.resolved",
+      "payload": {
+        "confirmation": {
+          "confirmation_id": "6d31f5ff9c434b3d982d5d68c2bf6136",
+          "operation_id": "operation-d861c71eb15a41f4a11a5e37d4e18c16",
+          "buyer_id": "harness-agent-cancel-1",
+          "session_id": "session-agent-cancel-1",
+          "action": "cancel",
+          "payload": {
+            "order_id": "938006e209c84beb8217e905d9973404",
+            "reason": "买家不再需要",
+            "order_status": "CONFIRMED",
+            "items": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_minor": 12900,
+                "currency": "CNY",
+                "quantity": 1
+              }
+            ],
+            "shipping_address": {
+              "recipient_name": "合成评测买家",
+              "country": "CN",
+              "state": "上海",
+              "city": "上海",
+              "address_line": "评测街1号",
+              "postal_code": "200000",
+              "phone": "00000000000"
+            },
+            "currency": "CNY",
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "snapshot_hash": "f76e8fc6d84dd978bb5801328497dcbbec22860390d411714c7cb915819a4b3f",
+          "expires_at": "2026-11-18T10:46:48.976197+00:00",
+          "status": "approved",
+          "result": {
+            "order_id": "938006e209c84beb8217e905d9973404",
+            "buyer_id": "harness-agent-cancel-1",
+            "status": "CANCELLED",
+            "total_amount_major": 129.0,
+            "currency": "CNY",
+            "shipping_address": "CN 上海 上海 评测街1号（合成评测买家 00000000000）",
+            "lines": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_major": 129.0,
+                "quantity": 1
+              }
+            ],
+            "created_at": "2026-11-18T10:41:38.857215+00:00",
+            "cancel_reason": "买家不再需要",
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "created_at": "2026-11-18T10:41:48.977258+00:00",
+          "resolved_at": "2026-11-18T10:42:05.708205+00:00",
+          "expired": false
+        }
+      }
+    },
+    {
+      "type": "confirmation.resolved",
+      "payload": {
+        "confirmation": {
+          "confirmation_id": "6d31f5ff9c434b3d982d5d68c2bf6136",
+          "operation_id": "operation-d861c71eb15a41f4a11a5e37d4e18c16",
+          "buyer_id": "harness-agent-cancel-1",
+          "session_id": "session-agent-cancel-1",
+          "action": "cancel",
+          "payload": {
+            "order_id": "938006e209c84beb8217e905d9973404",
+            "reason": "买家不再需要",
+            "order_status": "CONFIRMED",
+            "items": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_minor": 12900,
+                "currency": "CNY",
+                "quantity": 1
+              }
+            ],
+            "shipping_address": {
+              "recipient_name": "合成评测买家",
+              "country": "CN",
+              "state": "上海",
+              "city": "上海",
+              "address_line": "评测街1号",
+              "postal_code": "200000",
+              "phone": "00000000000"
+            },
+            "currency": "CNY",
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "snapshot_hash": "f76e8fc6d84dd978bb5801328497dcbbec22860390d411714c7cb915819a4b3f",
+          "expires_at": "2026-11-18T10:46:48.976197+00:00",
+          "status": "approved",
+          "result": {
+            "order_id": "938006e209c84beb8217e905d9973404",
+            "buyer_id": "harness-agent-cancel-1",
+            "status": "CANCELLED",
+            "total_amount_major": 129.0,
+            "currency": "CNY",
+            "shipping_address": "CN 上海 上海 评测街1号（合成评测买家 00000000000）",
+            "lines": [
+              {
+                "product_id": "P1003",
+                "sku_id": "P1003-S1",
+                "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+                "unit_price_major": 129.0,
+                "quantity": 1
+              }
+            ],
+            "created_at": "2026-11-18T10:41:38.857215+00:00",
+            "cancel_reason": "买家不再需要",
+            "total_amount_minor": 12900,
+            "amount_scope": "merchandise_only",
+            "order_kind": "purchase_intent"
+          },
+          "created_at": "2026-11-18T10:41:48.977258+00:00",
+          "resolved_at": "2026-11-18T10:42:05.708205+00:00",
+          "expired": false
+        }
+      }
+    },
+    {
+      "type": "tool.invoke",
+      "payload": {
+        "tool": "query_order_tool",
+        "args": {
+          "order_id": "938006e209c84beb8217e905d9973404"
+        }
+      }
+    },
+    {
+      "type": "tool.result",
+      "payload": {
+        "tool": "query_order_tool",
+        "order": {
+          "order_id": "938006e209c84beb8217e905d9973404",
+          "buyer_id": "harness-agent-cancel-1",
+          "status": "CANCELLED",
+          "total_amount_major": 129.0,
+          "currency": "CNY",
+          "shipping_address": "CN 上海 上海 评测街1号（合成评测买家 00000000000）",
+          "lines": [
+            {
+              "product_id": "P1003",
+              "sku_id": "P1003-S1",
+              "title": "Wanderlite 折叠旅行双肩包 35L（石墨黑）",
+              "unit_price_major": 129.0,
+              "quantity": 1
+            }
+          ],
+          "created_at": "2026-11-18T10:41:38.857215+00:00",
+          "cancel_reason": "买家不再需要",
+          "total_amount_minor": 12900,
+          "amount_scope": "merchandise_only",
+          "order_kind": "purchase_intent"
+        }
+      }
+    }
+  ],
+  "tool_trace": [
+    {
+      "tool": "query_order_tool",
+      "elapsed_ms": 18.18120793905109,
+      "state": "success"
+    },
+    {
+      "tool": "cancel_order_tool",
+      "elapsed_ms": 14.485959080047905,
+      "state": "success"
+    },
+    {
+      "tool": "query_order_tool",
+      "elapsed_ms": 10.6907500885427,
+      "state": "success"
+    }
+  ],
+  "context_diagnostics": [],
+  "lookup_calls": 0,
+  "compactions": null,
+  "scope": "生产 MainAgentFactory 和真实本地交易工具；合成目录、隔离 SQLite；非浏览器/外部检索验收",
+  "harness_enabled": false,
+  "evidence_trace": "traces/agent-cancel-0-1.jsonl"
+}

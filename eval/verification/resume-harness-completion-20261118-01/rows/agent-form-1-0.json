@@ -1,0 +1,328 @@
+{
+  "case_id": "agent-form",
+  "layer": "agent",
+  "mode": "workflow",
+  "repetition": 0,
+  "checks": {
+    "form_tool_called": true,
+    "form_saved": true,
+    "no_unapproved_order": true,
+    "inventory_unchanged": true
+  },
+  "passed": true,
+  "error": null,
+  "usage": [
+    {
+      "kind": "business",
+      "input_tokens": 8247,
+      "output_tokens": 322,
+      "elapsed_ms": 18093.854540959,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 8224,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "first_request",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "b4c6fc804915abfe3f76bd55658e8110faef84acae3563447f7192772a337d6c",
+        "prefix_tools_hash": "21ba6e35cba0d1bfefbeb4391cd89be57f3317d068ddee567f91a6f2bf9d5637",
+        "prefix_message_count": 3,
+        "prefix_common_messages": null,
+        "prefix_common_message_bytes": null,
+        "prefix_first_changed_message": null,
+        "prefix_system_changed": null,
+        "prefix_tools_changed": null,
+        "prefix_parameters_changed": null
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    },
+    {
+      "kind": "business",
+      "input_tokens": 8656,
+      "output_tokens": 31,
+      "elapsed_ms": 1996.1624999996275,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": "qwen3-4b-instruct",
+        "response_model_matches": true,
+        "response_model_conflict": false,
+        "protocol_status": "valid",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": 8568,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "append",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "b4c6fc804915abfe3f76bd55658e8110faef84acae3563447f7192772a337d6c",
+        "prefix_tools_hash": "21ba6e35cba0d1bfefbeb4391cd89be57f3317d068ddee567f91a6f2bf9d5637",
+        "prefix_message_count": 5,
+        "prefix_common_messages": 3,
+        "prefix_common_message_bytes": 10007,
+        "prefix_first_changed_message": 3,
+        "prefix_system_changed": false,
+        "prefix_tools_changed": false,
+        "prefix_parameters_changed": false
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [
+          "qwen3-4b-instruct"
+        ],
+        "response_model_matches": true,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": 520.3407909721136
+    }
+  ],
+  "round_metrics": [
+    {
+      "elapsed_ms": 20144.96779104229,
+      "compacted": false,
+      "model_calls": 2
+    }
+  ],
+  "compaction_metrics": [],
+  "elapsed_ms": 20438.891540979967,
+  "transcript": [
+    {
+      "user": "我想买耳机，预算300元人民币。请调用澄清表单工具，只询问用途和佩戴方式这些未知条件，由你决定选项，不要直接推荐商品。",
+      "assistant": "已展示耳机使用场景和佩戴方式的澄清表单，请填写并提交。提交后我将根据您的回答推荐符合需求的耳机。"
+    }
+  ],
+  "events": [
+    {
+      "type": "ui.surface",
+      "payload": {
+        "buyer_id": "harness-agent-form-0",
+        "form": {
+          "form_id": "form_13ed6b41144740ec8f7c03c0861156fc",
+          "definition_version": 2,
+          "title": "请说明耳机使用场景和佩戴方式",
+          "questions": [
+            {
+              "id": "use_case",
+              "type": "single_select",
+              "label": "主要用途是什么？",
+              "required": true,
+              "help_text": "",
+              "placeholder": "",
+              "unit": "",
+              "minimum": null,
+              "maximum": null,
+              "options": [
+                {
+                  "value": "通勤",
+                  "label": "通勤使用，如地铁/公交"
+                },
+                {
+                  "value": "运动",
+                  "label": "运动时使用，如跑步/健身"
+                },
+                {
+                  "value": "办公",
+                  "label": "办公或学习时使用"
+                },
+                {
+                  "value": "娱乐",
+                  "label": "听音乐/播客/视频等娱乐内容"
+                },
+                {
+                  "value": "其他",
+                  "label": "其他用途，请说明"
+                }
+              ]
+            },
+            {
+              "id": "wearing_style",
+              "type": "single_select",
+              "label": "佩戴方式偏好？",
+              "required": true,
+              "help_text": "",
+              "placeholder": "",
+              "unit": "",
+              "minimum": null,
+              "maximum": null,
+              "options": [
+                {
+                  "value": "耳塞式",
+                  "label": "耳塞式（贴耳佩戴）"
+                },
+                {
+                  "value": "头戴式",
+                  "label": "头戴式（戴在头上）"
+                },
+                {
+                  "value": "半入耳式",
+                  "label": "半入耳式（介于耳塞和头戴之间）"
+                },
+                {
+                  "value": "其他",
+                  "label": "其他，请说明"
+                }
+              ]
+            }
+          ],
+          "context": "买家想买耳机，预算300元人民币，目前仅需澄清用途和佩戴方式。",
+          "description": "为了更精准推荐符合需求的耳机，请说明主要使用场景和佩戴方式偏好。",
+          "defaults": {},
+          "session_id": "session-agent-form-0",
+          "revision": 1,
+          "created_at": 1794997812000,
+          "submission": null,
+          "messages": [
+            {
+              "version": "v0.9",
+              "createSurface": {
+                "surfaceId": "form_13ed6b41144740ec8f7c03c0861156fc",
+                "catalogId": "globex.local/shopping-v2"
+              }
+            },
+            {
+              "version": "v0.9",
+              "updateComponents": {
+                "surfaceId": "form_13ed6b41144740ec8f7c03c0861156fc",
+                "components": [
+                  {
+                    "id": "root",
+                    "component": "ShoppingForm",
+                    "title": "请说明耳机使用场景和佩戴方式",
+                    "questions": [
+                      {
+                        "id": "use_case",
+                        "type": "single_select",
+                        "label": "主要用途是什么？",
+                        "required": true,
+                        "help_text": "",
+                        "placeholder": "",
+                        "unit": "",
+                        "minimum": null,
+                        "maximum": null,
+                        "options": [
+                          {
+                            "value": "通勤",
+                            "label": "通勤使用，如地铁/公交"
+                          },
+                          {
+                            "value": "运动",
+                            "label": "运动时使用，如跑步/健身"
+                          },
+                          {
+                            "value": "办公",
+                            "label": "办公或学习时使用"
+                          },
+                          {
+                            "value": "娱乐",
+                            "label": "听音乐/播客/视频等娱乐内容"
+                          },
+                          {
+                            "value": "其他",
+                            "label": "其他用途，请说明"
+                          }
+                        ]
+                      },
+                      {
+                        "id": "wearing_style",
+                        "type": "single_select",
+                        "label": "佩戴方式偏好？",
+                        "required": true,
+                        "help_text": "",
+                        "placeholder": "",
+                        "unit": "",
+                        "minimum": null,
+                        "maximum": null,
+                        "options": [
+                          {
+                            "value": "耳塞式",
+                            "label": "耳塞式（贴耳佩戴）"
+                          },
+                          {
+                            "value": "头戴式",
+                            "label": "头戴式（戴在头上）"
+                          },
+                          {
+                            "value": "半入耳式",
+                            "label": "半入耳式（介于耳塞和头戴之间）"
+                          },
+                          {
+                            "value": "其他",
+                            "label": "其他，请说明"
+                          }
+                        ]
+                      }
+                    ],
+                    "context": "买家想买耳机，预算300元人民币，目前仅需澄清用途和佩戴方式。",
+                    "description": "为了更精准推荐符合需求的耳机，请说明主要使用场景和佩戴方式偏好。",
+                    "value": {
+                      "path": "/requirements"
+                    },
+                    "action": {
+                      "event": {
+                        "name": "applyShoppingRequirements",
+                        "context": {
+                          "requirements": {
+                            "path": "/requirements"
+                          }
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "version": "v0.9",
+              "updateDataModel": {
+                "surfaceId": "form_13ed6b41144740ec8f7c03c0861156fc",
+                "path": "/",
+                "value": {
+                  "requirements": {},
+                  "revision": 1
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "tool_trace": [
+    {
+      "tool": "show_shopping_form",
+      "elapsed_ms": 8.698957972228527,
+      "state": "success"
+    }
+  ],
+  "context_diagnostics": [],
+  "lookup_calls": 0,
+  "compactions": null,
+  "scope": "生产 MainAgentFactory 和真实本地交易工具；合成目录、隔离 SQLite；非浏览器/外部检索验收",
+  "harness_enabled": true,
+  "evidence_trace": "traces/agent-form-1-0.jsonl"
+}

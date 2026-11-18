@@ -1,0 +1,66 @@
+{
+  "all": {
+    "bm25": {
+      "queries": 616,
+      "empty_results": 222,
+      "mean_candidates_at_100": 29.26461038961039,
+      "matching_positions_at_100": 1127,
+      "recall_at_100": 0.5535714285714286,
+      "precision_at_100_actual_return_count": 0.06498682669198665,
+      "precision_at_100_fixed_denominator": 0.018295454545454545,
+      "recall_at_5": 0.4366883116883117
+    },
+    "dense": {
+      "queries": 616,
+      "empty_results": 0,
+      "mean_candidates_at_100": 76.04545454545455,
+      "matching_positions_at_100": 2010,
+      "recall_at_100": 1.0,
+      "precision_at_100_actual_return_count": 0.04446227939616982,
+      "precision_at_100_fixed_denominator": 0.03262987012987013,
+      "recall_at_5": 0.9577922077922078
+    },
+    "hybrid": {
+      "queries": 616,
+      "empty_results": 0,
+      "mean_candidates_at_100": 81.89448051948052,
+      "matching_positions_at_100": 2010,
+      "recall_at_100": 1.0,
+      "precision_at_100_actual_return_count": 0.04095906192230953,
+      "precision_at_100_fixed_denominator": 0.03262987012987013,
+      "recall_at_5": 0.8671536796536796
+    }
+  },
+  "cross_language": {
+    "bm25": {
+      "queries": 400,
+      "empty_results": 222,
+      "mean_candidates_at_100": 10.805,
+      "matching_positions_at_100": 421,
+      "recall_at_100": 0.3125,
+      "precision_at_100_actual_return_count": 0.061984686744665334,
+      "precision_at_100_fixed_denominator": 0.010525,
+      "recall_at_5": 0.16791666666666666
+    },
+    "dense": {
+      "queries": 400,
+      "empty_results": 0,
+      "mean_candidates_at_100": 76.44,
+      "matching_positions_at_100": 1304,
+      "recall_at_100": 1.0,
+      "precision_at_100_actual_return_count": 0.04418557734063641,
+      "precision_at_100_fixed_denominator": 0.0326,
+      "recall_at_5": 0.9445833333333333
+    },
+    "hybrid": {
+      "queries": 400,
+      "empty_results": 0,
+      "mean_candidates_at_100": 78.01,
+      "matching_positions_at_100": 1304,
+      "recall_at_100": 1.0,
+      "precision_at_100_actual_return_count": 0.043081092760799244,
+      "precision_at_100_fixed_denominator": 0.0326,
+      "recall_at_5": 0.805625
+    }
+  }
+}

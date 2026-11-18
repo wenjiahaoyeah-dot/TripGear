@@ -1,0 +1,5 @@
+{
+  "case_id": "agent-restart",
+  "repetition": 2,
+  "harness_enabled": false
+}

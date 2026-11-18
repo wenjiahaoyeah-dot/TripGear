@@ -1,0 +1,70 @@
+{
+  "scope": "12-round controlled replay from actual emitted product results, one post-tool model input counted per round, using Qwen chat template and tokenizer; no generation or cache metric",
+  "totals": {
+    "baseline": 199458,
+    "archive": 97578
+  },
+  "reduction_pct": 51.07842252504287,
+  "rows": [
+    {
+      "turn": 1,
+      "baseline": 2717,
+      "archive": 2717
+    },
+    {
+      "turn": 2,
+      "baseline": 5245,
+      "archive": 5245
+    },
+    {
+      "turn": 3,
+      "baseline": 7773,
+      "archive": 7773
+    },
+    {
+      "turn": 4,
+      "baseline": 10301,
+      "archive": 8038
+    },
+    {
+      "turn": 5,
+      "baseline": 12829,
+      "archive": 8301
+    },
+    {
+      "turn": 6,
+      "baseline": 15357,
+      "archive": 8563
+    },
+    {
+      "turn": 7,
+      "baseline": 17885,
+      "archive": 8828
+    },
+    {
+      "turn": 8,
+      "baseline": 20413,
+      "archive": 9094
+    },
+    {
+      "turn": 9,
+      "baseline": 22941,
+      "archive": 9356
+    },
+    {
+      "turn": 10,
+      "baseline": 25470,
+      "archive": 9621
+    },
+    {
+      "turn": 11,
+      "baseline": 27999,
+      "archive": 9888
+    },
+    {
+      "turn": 12,
+      "baseline": 30528,
+      "archive": 10154
+    }
+  ]
+}

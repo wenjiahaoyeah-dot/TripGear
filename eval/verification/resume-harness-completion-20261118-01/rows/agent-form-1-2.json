@@ -1,0 +1,76 @@
+{
+  "case_id": "agent-form",
+  "layer": "agent",
+  "mode": "workflow",
+  "repetition": 2,
+  "checks": {},
+  "passed": false,
+  "error": "InternalServerError",
+  "usage": [
+    {
+      "kind": "business",
+      "input_tokens": null,
+      "output_tokens": null,
+      "elapsed_ms": 2688.991333008744,
+      "prompt_cache": {
+        "model": "qwen3-4b-instruct",
+        "response_model": null,
+        "response_model_matches": null,
+        "response_model_conflict": false,
+        "protocol_status": "unknown",
+        "cache_mode": "passthrough",
+        "cache_policy": "static",
+        "cache_marker_count": 0,
+        "cache_reason": "passthrough",
+        "cache_retry_without_markers": false,
+        "cache_read_tokens": null,
+        "cache_write_tokens": null,
+        "cache_usage_invalid": false,
+        "reported_cost": null,
+        "prefix_comparison": "first_request",
+        "prefix_scope_known": true,
+        "prefix_system_hash": "f5427dc6b2fbcfdc7d2b2bd052603bed2ed202b6008d32dffbe0a65d0c9bd2e6",
+        "prefix_tools_hash": "005597c99369aff2e4eef54f52f42d6f91eca05570f5e777e3527b6b48e83cc7",
+        "prefix_message_count": 3,
+        "prefix_common_messages": null,
+        "prefix_common_message_bytes": null,
+        "prefix_first_changed_message": null,
+        "prefix_system_changed": null,
+        "prefix_tools_changed": null,
+        "prefix_parameters_changed": null
+      },
+      "model_execution": {
+        "identity": "qwen3-4b-instruct|http://127.0.0.1:11434/v1/",
+        "requested_model": "qwen3-4b-instruct",
+        "response_models": [],
+        "response_model_matches": null,
+        "profile_id": null,
+        "profile_revision": null
+      },
+      "ttft_ms": null
+    }
+  ],
+  "round_metrics": [
+    {
+      "elapsed_ms": 2690.7543749548495,
+      "compacted": false,
+      "model_calls": 1
+    }
+  ],
+  "compaction_metrics": [],
+  "elapsed_ms": 2729.648999986239,
+  "transcript": [
+    {
+      "user": "我想买耳机，预算300元人民币。请调用澄清表单工具，只询问用途和佩戴方式这些未知条件，由你决定选项，不要直接推荐商品。",
+      "assistant": ""
+    }
+  ],
+  "events": [],
+  "tool_trace": [],
+  "context_diagnostics": [],
+  "lookup_calls": 0,
+  "compactions": null,
+  "scope": "生产 MainAgentFactory 和真实本地交易工具；合成目录、隔离 SQLite；非浏览器/外部检索验收",
+  "harness_enabled": true,
+  "evidence_trace": "traces/agent-form-1-2.jsonl"
+}

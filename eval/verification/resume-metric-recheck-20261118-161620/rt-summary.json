@@ -1,0 +1,20 @@
+{
+  "scope": "same three real SearchAgent subtasks with a fixed five-product catalog, single local inference slot, excludes MainAgent planning and synthesis",
+  "pairs": [
+    {
+      "repetition": 1,
+      "comparable": true,
+      "serial_seconds": 23.540083625004627,
+      "parallel_seconds": 23.505412917002104,
+      "reduction_pct": 0.14728370788663625
+    },
+    {
+      "repetition": 2,
+      "comparable": true,
+      "serial_seconds": 22.434659208054654,
+      "parallel_seconds": 23.96692154102493,
+      "reduction_pct": -6.829889051402005
+    }
+  ],
+  "median_reduction_pct": -3.3413026717576844
+}

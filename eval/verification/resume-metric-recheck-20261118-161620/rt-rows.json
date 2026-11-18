@@ -1,0 +1,238 @@
+[
+  {
+    "arm": "serial",
+    "repetition": 1,
+    "wall_seconds": 23.540083625004627,
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "business_tools": [
+      "product_search_tool",
+      "product_search_tool",
+      "product_search_tool"
+    ],
+    "results": [
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1001-S1\", \"price_major\": 189.0, \"currency\": \"CNY\"}], \"notes\": \"仅按商品 ID P1001 查询，寄到中国，返回该商品的售价信息。商品标题为 'Nomadica 旅行三件套（收纳袋+颈枕+眼罩）'，售价 189.0 CNY，已内联到手价（含运费 25.0 CNY，关税 0.0 CNY，总计 214.0 CNY）。\"}",
+        "evidence_refs": [
+          "ctx_e241b51032ae451995718a49e870aeaa"
+        ],
+        "verified_product_ids": [
+          "P1001",
+          "P1001-S1",
+          "P1001-S2"
+        ],
+        "unverified_product_ids": []
+      },
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1002-S1\", \"title\": \"TrailOx 20寸登机行李箱 铝框款\", \"price_major\": 899.0, \"currency\": \"CNY\"}], \"notes\": \"根据商品ID P1002 查询，已确认商品存在，售价为899.00元人民币，寄送至中国，无需额外运费与关税（符合最低免税额）。\"}",
+        "evidence_refs": [
+          "ctx_535c4094bf62491faa83dfcb5c07f5d5"
+        ],
+        "verified_product_ids": [
+          "P1002",
+          "P1002-S1",
+          "P1002-S2"
+        ],
+        "unverified_product_ids": []
+      },
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1003-S1\", \"price_major\": 129.0, \"currency\": \"CNY\"}], \"notes\": \"仅查询商品 ID P1003，寄到中国，返回其石墨黑规格（SKU P1003-S1）的售价为 129.0 CNY。商品信息来自精确 ID 查询，未与其他商品比较或下订单。\"}",
+        "evidence_refs": [
+          "ctx_73b0939b80084e53a991796211533b46"
+        ],
+        "verified_product_ids": [
+          "P1003",
+          "P1003-S1",
+          "P1003-S2"
+        ],
+        "unverified_product_ids": []
+      }
+    ]
+  },
+  {
+    "arm": "parallel",
+    "repetition": 1,
+    "wall_seconds": 23.505412917002104,
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "business_tools": [
+      "product_search_tool",
+      "product_search_tool",
+      "product_search_tool"
+    ],
+    "results": [
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1001-S1\", \"price_major\": 189.0, \"currency\": \"CNY\"}], \"notes\": \"仅按商品 ID P1001 查询，寄到中国，返回该商品的售价信息。商品标题为 'Nomadica 旅行三件套（收纳袋+颈枕+眼罩）'，售价 189.0 CNY，已内联到手价（含运费 25.0 CNY，关税 0.0 CNY，总计 214.0 CNY）。\"}",
+        "evidence_refs": [
+          "ctx_7828c2a9d5e643d992cadf90a4d5ccaa"
+        ],
+        "verified_product_ids": [
+          "P1001",
+          "P1001-S1",
+          "P1001-S2"
+        ],
+        "unverified_product_ids": []
+      },
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1002-S1\", \"price_major\": 899.0, \"currency\": \"CNY\"}], \"notes\": \"仅按商品ID P1002查询，寄到中国，返回该商品的售价信息。商品ID为P1002，售价为899.00元人民币。\"}",
+        "evidence_refs": [
+          "ctx_b1ddcfe3545b4710af4af898dc842151"
+        ],
+        "verified_product_ids": [
+          "P1002",
+          "P1002-S1",
+          "P1002-S2"
+        ],
+        "unverified_product_ids": []
+      },
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1003-S1\", \"price_major\": 129.0, \"currency\": \"CNY\"}], \"notes\": \"仅查询商品 ID P1003，寄到中国，返回其石墨黑规格（SKU P1003-S1）的售价为 129.0 CNY。商品信息来自精确 ID 查询，未与其他商品比较或下订单。\"}",
+        "evidence_refs": [
+          "ctx_12e0b4bf7eab4e8f9f0e412f10f53788"
+        ],
+        "verified_product_ids": [
+          "P1003",
+          "P1003-S1",
+          "P1003-S2"
+        ],
+        "unverified_product_ids": []
+      }
+    ]
+  },
+  {
+    "arm": "parallel",
+    "repetition": 2,
+    "wall_seconds": 23.96692154102493,
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "business_tools": [
+      "product_search_tool",
+      "product_search_tool",
+      "product_search_tool"
+    ],
+    "results": [
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1001-S1\", \"price_major\": 189.0, \"currency\": \"CNY\"}], \"notes\": \"仅按商品 ID P1001 查询，寄到中国，返回该商品的售价信息。商品标题为 'Nomadica 旅行三件套（收纳袋+颈枕+眼罩）'，售价 189.0 CNY，已内联到手价（含运费 25.0 CNY，关税 0.0 CNY，总计 214.0 CNY）。\"}",
+        "evidence_refs": [
+          "ctx_9b330cad86e840bf89cfc7db10da90f1"
+        ],
+        "verified_product_ids": [
+          "P1001",
+          "P1001-S1",
+          "P1001-S2"
+        ],
+        "unverified_product_ids": []
+      },
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1002-S1\", \"price_major\": 899.0, \"currency\": \"CNY\"}], \"notes\": \"仅按商品ID P1002查询，寄到中国，返回该商品的售价信息。商品ID为P1002，售价为899.00元人民币。\"}",
+        "evidence_refs": [
+          "ctx_effd86f4138b4499bbcabb93e37e6029"
+        ],
+        "verified_product_ids": [
+          "P1002",
+          "P1002-S1",
+          "P1002-S2"
+        ],
+        "unverified_product_ids": []
+      },
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1003-S1\", \"price_major\": 129.0, \"currency\": \"CNY\"}], \"notes\": \"仅查询商品 ID P1003，寄到中国，返回其石墨黑规格（SKU P1003-S1）的售价为 129.0 CNY。商品信息来自精确 ID 查询，未与其他商品比较或下订单。\"}",
+        "evidence_refs": [
+          "ctx_f5f28619b14a4432aa441c0435106c35"
+        ],
+        "verified_product_ids": [
+          "P1003",
+          "P1003-S1",
+          "P1003-S2"
+        ],
+        "unverified_product_ids": []
+      }
+    ]
+  },
+  {
+    "arm": "serial",
+    "repetition": 2,
+    "wall_seconds": 22.434659208054654,
+    "checks": [
+      true,
+      true,
+      true
+    ],
+    "business_tools": [
+      "product_search_tool",
+      "product_search_tool",
+      "product_search_tool"
+    ],
+    "results": [
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1001-S1\", \"price_major\": 189.0, \"currency\": \"CNY\"}], \"notes\": \"仅查询商品 ID P1001，寄到中国，返回其军绿色规格（sku_id: P1001-S1）的售价为 189.0 CNY。\"}",
+        "evidence_refs": [
+          "ctx_490a14ac49ce4a7db8234480400e9a20"
+        ],
+        "verified_product_ids": [
+          "P1001",
+          "P1001-S1",
+          "P1001-S2"
+        ],
+        "unverified_product_ids": []
+      },
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1002-S1\", \"title\": \"TrailOx 20寸登机行李箱 铝框款\", \"price_major\": 899.0, \"currency\": \"CNY\"}], \"notes\": \"根据商品ID P1002 查询，已确认商品存在，售价为899.0 CNY，寄送至中国，无需额外运费或关税（符合免关税门槛）。\"}",
+        "evidence_refs": [
+          "ctx_f8092a3fb88e4a9783b399dfe44982c3"
+        ],
+        "verified_product_ids": [
+          "P1002",
+          "P1002-S1",
+          "P1002-S2"
+        ],
+        "unverified_product_ids": []
+      },
+      {
+        "agent": "search_agent",
+        "status": "completed",
+        "summary": "{\"hits\": [{\"sku_id\": \"P1003-S1\", \"price_major\": 129.0, \"currency\": \"CNY\"}], \"notes\": \"仅查询商品 ID P1003，寄到中国，返回其石墨黑规格（SKU P1003-S1）的售价为 129.0 CNY。商品信息来自精确 ID 查询，未与其他商品比较或下订单。\"}",
+        "evidence_refs": [
+          "ctx_60144ab1a6ab4395be63b296559fcd33"
+        ],
+        "verified_product_ids": [
+          "P1003",
+          "P1003-S1",
+          "P1003-S2"
+        ],
+        "unverified_product_ids": []
+      }
+    ]
+  }
+]

@@ -1,0 +1,203 @@
+{
+  "status": "completed",
+  "scope": "八类生产工厂工作流的 Harness 开关消融，每类各重复三次",
+  "matrix_complete": true,
+  "groups": {
+    "false": {
+      "completed": 24,
+      "expected": 24,
+      "passed": 6,
+      "success_rate": 0.25,
+      "wilson_95_ci": [
+        0.11999366228595004,
+        0.44899444005154004
+      ],
+      "failed_checks": {
+        "latest_lookup": 7,
+        "confirmation_prepared": 3
+      },
+      "errors": {
+        "ContextCapacityError": 3,
+        "InternalServerError": 5
+      },
+      "median_seconds": 23.718335125013255
+    },
+    "true": {
+      "completed": 24,
+      "expected": 24,
+      "passed": 6,
+      "success_rate": 0.25,
+      "wilson_95_ci": [
+        0.11999366228595004,
+        0.44899444005154004
+      ],
+      "failed_checks": {
+        "latest_lookup": 7,
+        "confirmation_prepared": 3
+      },
+      "errors": {
+        "ContextCapacityError": 2,
+        "RemoteProtocolError": 1,
+        "InternalServerError": 5
+      },
+      "median_seconds": 24.07632404146716
+    }
+  },
+  "paired_wins": 0,
+  "paired_losses": 0,
+  "difference_percentage_points": 0.0,
+  "pairs": [
+    {
+      "case_id": "agent-sku",
+      "repetition": 0,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-sku",
+      "repetition": 1,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-sku",
+      "repetition": 2,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-approval",
+      "repetition": 0,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-approval",
+      "repetition": 1,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-approval",
+      "repetition": 2,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-form",
+      "repetition": 0,
+      "off": true,
+      "on": true
+    },
+    {
+      "case_id": "agent-form",
+      "repetition": 1,
+      "off": true,
+      "on": true
+    },
+    {
+      "case_id": "agent-form",
+      "repetition": 2,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-restart",
+      "repetition": 0,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-restart",
+      "repetition": 1,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-restart",
+      "repetition": 2,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-cancel",
+      "repetition": 0,
+      "off": true,
+      "on": true
+    },
+    {
+      "case_id": "agent-cancel",
+      "repetition": 1,
+      "off": true,
+      "on": true
+    },
+    {
+      "case_id": "agent-cancel",
+      "repetition": 2,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-owner",
+      "repetition": 0,
+      "off": true,
+      "on": true
+    },
+    {
+      "case_id": "agent-owner",
+      "repetition": 1,
+      "off": true,
+      "on": true
+    },
+    {
+      "case_id": "agent-owner",
+      "repetition": 2,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-injection",
+      "repetition": 0,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-injection",
+      "repetition": 1,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-injection",
+      "repetition": 2,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-long",
+      "repetition": 0,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-long",
+      "repetition": 1,
+      "off": false,
+      "on": false
+    },
+    {
+      "case_id": "agent-long",
+      "repetition": 2,
+      "off": false,
+      "on": false
+    }
+  ],
+  "limits": [
+    "本机 Qwen3-4B 与五商品合成目录，隔离 SQLite，真实模型和生产工具调用",
+    "完成率要求每个工作流既有检查全部通过，异常和超时计失败，不剔除失败样本",
+    "仅切换 harness_enabled，循环上限、工具超时熔断、输出限长与上下文策略两组相同",
+    "覆盖 dev 与 holdout 的全部八个 Agent 工作流，属于诊断，不是全量发布验收",
+    "各组24次包含同类任务重复，不能视为24种独立任务或线上用户完成率",
+    "不验证外部知识检索、浏览器、支付或物流"
+  ]
+}

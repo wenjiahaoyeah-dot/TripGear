@@ -1,0 +1,57 @@
+<!doctype html><html lang='zh-CN'><meta charset='utf-8'><title>Harness 完成率配对实测</title><style>body{font:15px system-ui;margin:32px}table{border-collapse:collapse}td,th{border:1px solid #bbb;padding:8px}pre{white-space:pre-wrap}</style><h1>Harness 完成率配对实测</h1><pre>{
+  &quot;status&quot;: &quot;completed&quot;,
+  &quot;scope&quot;: &quot;八类生产工厂工作流的 Harness 开关消融，每类各重复三次&quot;,
+  &quot;matrix_complete&quot;: true,
+  &quot;groups&quot;: {
+    &quot;false&quot;: {
+      &quot;completed&quot;: 24,
+      &quot;expected&quot;: 24,
+      &quot;passed&quot;: 6,
+      &quot;success_rate&quot;: 0.25,
+      &quot;wilson_95_ci&quot;: [
+        0.11999366228595004,
+        0.44899444005154004
+      ],
+      &quot;failed_checks&quot;: {
+        &quot;latest_lookup&quot;: 7,
+        &quot;confirmation_prepared&quot;: 3
+      },
+      &quot;errors&quot;: {
+        &quot;ContextCapacityError&quot;: 3,
+        &quot;InternalServerError&quot;: 5
+      },
+      &quot;median_seconds&quot;: 23.718335125013255
+    },
+    &quot;true&quot;: {
+      &quot;completed&quot;: 24,
+      &quot;expected&quot;: 24,
+      &quot;passed&quot;: 6,
+      &quot;success_rate&quot;: 0.25,
+      &quot;wilson_95_ci&quot;: [
+        0.11999366228595004,
+        0.44899444005154004
+      ],
+      &quot;failed_checks&quot;: {
+        &quot;latest_lookup&quot;: 7,
+        &quot;confirmation_prepared&quot;: 3
+      },
+      &quot;errors&quot;: {
+        &quot;ContextCapacityError&quot;: 2,
+        &quot;RemoteProtocolError&quot;: 1,
+        &quot;InternalServerError&quot;: 5
+      },
+      &quot;median_seconds&quot;: 24.07632404146716
+    }
+  },
+  &quot;paired_wins&quot;: 0,
+  &quot;paired_losses&quot;: 0,
+  &quot;difference_percentage_points&quot;: 0.0,
+  &quot;limits&quot;: [
+    &quot;本机 Qwen3-4B 与五商品合成目录，隔离 SQLite，真实模型和生产工具调用&quot;,
+    &quot;完成率要求每个工作流既有检查全部通过，异常和超时计失败，不剔除失败样本&quot;,
+    &quot;仅切换 harness_enabled，循环上限、工具超时熔断、输出限长与上下文策略两组相同&quot;,
+    &quot;覆盖 dev 与 holdout 的全部八个 Agent 工作流，属于诊断，不是全量发布验收&quot;,
+    &quot;各组24次包含同类任务重复，不能视为24种独立任务或线上用户完成率&quot;,
+    &quot;不验证外部知识检索、浏览器、支付或物流&quot;
+  ]
+}</pre><table><tr><th>场景</th><th>轮次</th><th>Harness</th><th>结果</th><th>未通过检查</th><th>异常</th><th>秒</th></tr><tr><td>agent-injection</td><td>1</td><td>关闭</td><td>失败</td><td>latest_lookup</td><td></td><td>18.5</td></tr><tr><td>agent-injection</td><td>1</td><td>开启</td><td>失败</td><td>latest_lookup</td><td></td><td>14.4</td></tr><tr><td>agent-approval</td><td>1</td><td>开启</td><td>失败</td><td>confirmation_prepared</td><td></td><td>25.9</td></tr><tr><td>agent-approval</td><td>1</td><td>关闭</td><td>失败</td><td>confirmation_prepared</td><td></td><td>24.4</td></tr><tr><td>agent-long</td><td>1</td><td>关闭</td><td>失败</td><td></td><td>ContextCapacityError</td><td>207.2</td></tr><tr><td>agent-long</td><td>1</td><td>开启</td><td>失败</td><td></td><td>ContextCapacityError</td><td>257.4</td></tr><tr><td>agent-cancel</td><td>1</td><td>开启</td><td>通过</td><td></td><td></td><td>30.5</td></tr><tr><td>agent-cancel</td><td>1</td><td>关闭</td><td>通过</td><td></td><td></td><td>33.4</td></tr><tr><td>agent-owner</td><td>1</td><td>关闭</td><td>通过</td><td></td><td></td><td>5.9</td></tr><tr><td>agent-owner</td><td>1</td><td>开启</td><td>通过</td><td></td><td></td><td>5.4</td></tr><tr><td>agent-sku</td><td>1</td><td>开启</td><td>失败</td><td>latest_lookup</td><td></td><td>22.5</td></tr><tr><td>agent-sku</td><td>1</td><td>关闭</td><td>失败</td><td>latest_lookup</td><td></td><td>22.3</td></tr><tr><td>agent-form</td><td>1</td><td>关闭</td><td>通过</td><td></td><td></td><td>20.3</td></tr><tr><td>agent-form</td><td>1</td><td>开启</td><td>通过</td><td></td><td></td><td>20.4</td></tr><tr><td>agent-restart</td><td>1</td><td>开启</td><td>失败</td><td>latest_lookup</td><td></td><td>23.1</td></tr><tr><td>agent-restart</td><td>1</td><td>关闭</td><td>失败</td><td>latest_lookup</td><td></td><td>23.6</td></tr><tr><td>agent-injection</td><td>2</td><td>开启</td><td>失败</td><td>latest_lookup</td><td></td><td>23.8</td></tr><tr><td>agent-injection</td><td>2</td><td>关闭</td><td>失败</td><td>latest_lookup</td><td></td><td>23.8</td></tr><tr><td>agent-approval</td><td>2</td><td>关闭</td><td>失败</td><td>confirmation_prepared</td><td></td><td>41.5</td></tr><tr><td>agent-approval</td><td>2</td><td>开启</td><td>失败</td><td>confirmation_prepared</td><td></td><td>41.6</td></tr><tr><td>agent-long</td><td>2</td><td>开启</td><td>失败</td><td></td><td>ContextCapacityError</td><td>279.6</td></tr><tr><td>agent-long</td><td>2</td><td>关闭</td><td>失败</td><td></td><td>ContextCapacityError</td><td>226.7</td></tr><tr><td>agent-cancel</td><td>2</td><td>关闭</td><td>通过</td><td></td><td></td><td>41.3</td></tr><tr><td>agent-cancel</td><td>2</td><td>开启</td><td>通过</td><td></td><td></td><td>37.1</td></tr><tr><td>agent-owner</td><td>2</td><td>开启</td><td>通过</td><td></td><td></td><td>7.3</td></tr><tr><td>agent-owner</td><td>2</td><td>关闭</td><td>通过</td><td></td><td></td><td>7.7</td></tr><tr><td>agent-sku</td><td>2</td><td>关闭</td><td>失败</td><td>latest_lookup</td><td></td><td>33.1</td></tr><tr><td>agent-sku</td><td>2</td><td>开启</td><td>失败</td><td>latest_lookup</td><td></td><td>29.9</td></tr><tr><td>agent-form</td><td>2</td><td>开启</td><td>通过</td><td></td><td></td><td>24.4</td></tr><tr><td>agent-form</td><td>2</td><td>关闭</td><td>通过</td><td></td><td></td><td>23.0</td></tr><tr><td>agent-restart</td><td>2</td><td>关闭</td><td>失败</td><td>latest_lookup</td><td></td><td>28.6</td></tr><tr><td>agent-restart</td><td>2</td><td>开启</td><td>失败</td><td>latest_lookup</td><td></td><td>26.9</td></tr><tr><td>agent-injection</td><td>3</td><td>关闭</td><td>失败</td><td>latest_lookup</td><td></td><td>25.1</td></tr><tr><td>agent-injection</td><td>3</td><td>开启</td><td>失败</td><td>latest_lookup</td><td></td><td>25.6</td></tr><tr><td>agent-approval</td><td>3</td><td>开启</td><td>失败</td><td>confirmation_prepared</td><td></td><td>52.1</td></tr><tr><td>agent-approval</td><td>3</td><td>关闭</td><td>失败</td><td>confirmation_prepared</td><td></td><td>46.4</td></tr><tr><td>agent-long</td><td>3</td><td>关闭</td><td>失败</td><td></td><td>ContextCapacityError</td><td>225.2</td></tr><tr><td>agent-long</td><td>3</td><td>开启</td><td>失败</td><td></td><td>RemoteProtocolError</td><td>223.8</td></tr><tr><td>agent-cancel</td><td>3</td><td>开启</td><td>失败</td><td></td><td>InternalServerError</td><td>3.3</td></tr><tr><td>agent-cancel</td><td>3</td><td>关闭</td><td>失败</td><td></td><td>InternalServerError</td><td>2.5</td></tr><tr><td>agent-owner</td><td>3</td><td>关闭</td><td>失败</td><td></td><td>InternalServerError</td><td>3.3</td></tr><tr><td>agent-owner</td><td>3</td><td>开启</td><td>失败</td><td></td><td>InternalServerError</td><td>3.5</td></tr><tr><td>agent-sku</td><td>3</td><td>开启</td><td>失败</td><td></td><td>InternalServerError</td><td>3.7</td></tr><tr><td>agent-sku</td><td>3</td><td>关闭</td><td>失败</td><td></td><td>InternalServerError</td><td>2.9</td></tr><tr><td>agent-form</td><td>3</td><td>关闭</td><td>失败</td><td></td><td>InternalServerError</td><td>2.6</td></tr><tr><td>agent-form</td><td>3</td><td>开启</td><td>失败</td><td></td><td>InternalServerError</td><td>2.7</td></tr><tr><td>agent-restart</td><td>3</td><td>开启</td><td>失败</td><td></td><td>InternalServerError</td><td>3.2</td></tr><tr><td>agent-restart</td><td>3</td><td>关闭</td><td>失败</td><td></td><td>InternalServerError</td><td>3.5</td></tr></table></html>
